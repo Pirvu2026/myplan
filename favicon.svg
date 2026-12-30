@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .foaie{fill:#ffffff;stroke:#161616}
+    .linie{stroke:#c9c9c9}
+    .banda{fill:#1f3d6b}
+    @media (prefers-color-scheme: dark){
+      .foaie{fill:#1e1e1e;stroke:#ececec}
+      .linie{stroke:#4a4a4a}
+      .banda{fill:#7fa3d8}
+    }
+  </style>
+  <rect class="foaie" x="8" y="4" width="48" height="56" rx="4" stroke-width="4"/>
+  <rect class="banda" x="8" y="4" width="12" height="56" rx="2"/>
+  <g class="linie" stroke-width="3" stroke-linecap="round">
+    <line x1="27" y1="20" x2="48" y2="20"/>
+    <line x1="27" y1="31" x2="48" y2="31"/>
+    <line x1="27" y1="42" x2="42" y2="42"/>
+  </g>
+</svg>
