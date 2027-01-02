@@ -1174,8 +1174,17 @@ body.se-intinde,body.se-intinde *{ cursor:ns-resize !important; user-select:none
 .as-jos{ flex:none; display:flex; gap:8px; align-items:flex-end; margin:0 -24px; padding:12px 24px 18px; border-top:1px solid var(--rule); background:var(--sheet); } .as-jos[hidden]{ display:none; }
 .as-jos textarea{ flex:1; min-width:0; resize:none; max-height:160px; min-height:38px; padding:8px 10px; border:1px solid var(--rule); background:var(--sheet); font-size:14.5px; line-height:1.4; border-radius:0; } .as-jos textarea:focus{ border-color:var(--ink); outline:none; } .as-jos .btn{ flex:none; min-height:38px; }
 .as-pasi p{ margin-bottom:8px; }
+.fant{ cursor:pointer; } .blk.fant{ background:color-mix(in srgb, var(--lc) 10%, var(--sheet)); border:1.5px dashed var(--lc); padding:2px 4px 1px; } .blk.fant .bt{ font-weight:600; } .it.fant{ border:1.5px dashed var(--lc); background:color-mix(in srgb, var(--lc) 10%, var(--sheet)); padding:1px 3px; } .it.fant small{ color:var(--ink-soft); }
+.fb{ display:inline-grid; place-items:center; flex:none; width:12px; height:12px; margin-right:4px; border:1.5px solid var(--lc); background:var(--lc); color:var(--sheet); font-size:9px; line-height:1; font-weight:700; vertical-align:-1px; } .it.fant .fb{ margin:2px 0 0; } .fant.fara .fb{ background:none; color:transparent; } .blk.fant.fara,.it.fant.fara{ background:none; border-color:var(--ink-faint); --lc:var(--ink-faint) !important; color:var(--ink-faint); } .blk.fant.fara .bt{ font-weight:400; }
+.fant:hover,.fant.arat{ box-shadow:0 0 0 1.5px var(--lc); z-index:4; } .fant:focus-visible{ outline:2px solid var(--ink); outline-offset:1px; z-index:4; } .pleaca{ opacity:.4; } .blk.pleaca .bt,.it.pleaca span{ text-decoration:line-through; } .tl .it.fant > span:last-child{ -webkit-line-clamp:2; } .pl-sub{ margin-bottom:10px; }
+.pl-bara{ position:fixed; left:50%; bottom:18px; transform:translateX(-50%); z-index:21; width:min(560px,calc(100% - 24px)); display:flex; align-items:center; gap:8px; padding:10px 12px; background:var(--sheet); border:1px solid var(--ink); box-shadow:0 6px 22px rgba(0,0,0,.2); font-size:14px; } .pl-bara[hidden]{ display:none; } .pl-bara > span{ flex:1; min-width:0; } .pl-bara b{ display:block; font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; } .pl-bara small{ display:block; font-size:12.5px; color:var(--ink-soft); } .pl-bara .btn[disabled]{ opacity:.4; }
+@media (min-width:1100px){ body.cu-plan .fundal{ display:none; } body.cu-plan .app{ width:calc(100% - min(var(--lp,440px),100%)); } body.cu-plan #pAsistent{ box-shadow:none; } body.cu-plan .principal .foaie{ max-width:none; } body.cu-plan .foaie .tl-scroll{ overflow:visible; } body.cu-plan .foaie .tl{ min-width:0; } body.cu-plan .blk.cls .it > span{ -webkit-line-clamp:1; } body.cu-plan .foaie .tl-cap{ position:sticky; top:-20px; z-index:6; background:var(--sheet); } }
+.as-md{ margin-top:6px !important; } .as-sc{ display:none; }
+.as-ist{ display:flex; flex-direction:column; border-top:1px solid var(--rule-soft); } .as-c{ display:flex; align-items:stretch; border-bottom:1px solid var(--rule-soft); } .as-c:hover{ background:var(--sheet-2); } .as-c > [data-c]{ flex:1; min-width:0; text-align:left; padding:9px 2px; } .as-c b{ display:block; font-weight:400; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; } .as-c.acum b{ font-weight:600; } .as-c small{ display:block; font-size:12.5px; color:var(--ink-soft); } .as-c .x{ flex:none; width:34px; color:var(--ink-faint); font-size:17px; } .as-c .x:hover{ color:var(--alert); }
 @media (max-width:760px){
   .ab-m{ grid-template-columns:12px minmax(0,1fr) auto 28px; } .cop-r .btn{ min-height:44px; } .ct-leg summary{ min-height:44px; display:flex; align-items:center; font-size:14px; } .camp .ct-leg select{ min-height:44px; } #psCatalog .chipuri button,#psGoogle .chipuri button,#psAsist .seg button,#pAsistent .chipuri button{ min-height:44px; } .cat-t{ min-height:44px; } .bifa-l{ min-height:44px; } #catNou .btn{ min-height:44px; padding:8px 14px; font-size:14px; }
+  .pl-bara{ left:0; right:0; bottom:var(--nav); transform:none; width:auto; border-width:1px 0 0; box-shadow:none; padding:8px 12px; } .pl-bara .btn{ min-height:44px; padding:6px 12px; font-size:14px; } .it.fant,.blk.fant{ min-height:0; } .as-pb{ flex-wrap:wrap; }
+  .as-lat{ display:none; } .as-sc{ display:inline; } .as-c > [data-c]{ padding:11px 0; } .as-c .x{ width:48px; } #asMod button{ min-height:44px; padding:0 18px; font-size:15px; }
   #pAsistent{ padding-bottom:0; bottom:var(--kb,0px); } #pAsistent .as-corp{ flex:1 1 auto; margin:0 -16px; padding:16px 16px 20px; font-size:16px; } #pAsistent .p-cap{ margin-bottom:0; padding-bottom:0; } #asCe{ padding:0; } body:has(#pAsistent:not([hidden])) #toast{ bottom:calc(78px + env(safe-area-inset-bottom,0px) + var(--kb,0px)); } .as-cb{ gap:0; } .as-id button{ min-height:48px; } .as-s{ padding:9px 0; } .as-s input{ width:20px; height:20px; margin:1px 0 0; } .as-pb .btn,.as-pb .leg,.as-r button,.as-corp .leg{ min-height:44px; } .as-pb .btn{ padding:0 18px; font-size:15px; }
   #pAsistent .as-jos{ margin:0 -16px; padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px)) 16px; } body.tast .as-jos{ padding-bottom:10px; } .as-jos textarea{ font-size:16px; min-height:46px; padding:11px 12px; } .as-jos .btn{ min-height:46px; }
   .camp .ai-l input[type="text"]{ min-height:44px; font-size:16px; } 
@@ -1215,6 +1224,7 @@ body.se-intinde,body.se-intinde *{ cursor:ns-resize !important; user-select:none
 </div>
 
 <div class="fundal" id="fundal" hidden></div>
+<div class="pl-bara" id="plBara" role="group" aria-label="Propunerile asistentului" hidden><span></span><button type="button" class="btn mic" id="asPlDa">Aplică</button><button type="button" class="btn mic sec" id="asPlAs">Înapoi la asistent</button></div>
 
 <aside class="panou" id="pElement" hidden aria-label="Element">
   <div class="p-cap"><button type="button" class="pe-gata" id="peGata" aria-pressed="false"><span class="bifa" aria-hidden="true"></span><span id="peCap">Terminat</span></button><button id="peInchide">Închide</button></div>
@@ -1291,7 +1301,7 @@ body.se-intinde,body.se-intinde *{ cursor:ns-resize !important; user-select:none
 </aside>
 
 <aside class="panou" id="pAsistent" hidden aria-label="Asistent">
-  <div class="p-cap"><h3>Asistent</h3><span class="as-cb"><button type="button" id="asNou" hidden>Conversație nouă</button><button type="button" id="asInchide">Închide</button></span></div>
+  <div class="p-cap"><h3>Asistent</h3><span class="as-cb"><button type="button" id="asIstB" hidden>Istoric</button><button type="button" id="asNou" aria-label="Conversație nouă" hidden><span class="as-lat">Conversație nouă</span><span class="as-sc">Nouă</span></button><button type="button" id="asInchide">Închide</button></span></div>
   <div class="as-corp" id="asCorp" aria-live="polite"></div>
   <div class="as-jos" id="asJos"><textarea id="asText" rows="1" placeholder="Întreabă ceva" aria-label="Mesajul tău" enterkeyhint="send" maxlength="4000"></textarea><button type="button" class="btn" id="asTrim">Trimite</button></div>
 </aside>
@@ -1753,7 +1763,7 @@ function migreaza(){
   stare.liste.sort((a,b)=>a.ordine-b.ordine); renumeroteazaListe();
   migreazaNote(); migreazaStare();
   stare.catalog=Object.assign({leg:{},vazut:null},eObiect(stare.catalog)?stare.catalog:{}); if(!eObiect(stare.catalog.leg)) stare.catalog.leg={};
-  stare.asistent=Object.assign({model:"rapid",limita:2,note:true,stari:false,despre:""},eObiect(stare.asistent)?stare.asistent:{});
+  stare.asistent=Object.assign({model:"rapid",limita:2,note:true,stari:false,despre:""},eObiect(stare.asistent)?stare.asistent:{}); if(!AS_MOD[stare.asistent.model]) stare.asistent.model="rapid";
   stare.elemente.forEach(e=>{
     if(e.materie===undefined) e.materie=null; if(e.lucru===undefined) e.lucru=null;
     e.subpasi=(e.subpasi||[]).map(s=>Object.assign({lucru:null,durata:0,gataLa:null},s));
@@ -1907,7 +1917,7 @@ function elementeAzi(){
 }
 
 function panouriPermise(){ return !mobil()&&window.innerWidth>=1200?1:0; }
-function panouVizibil(){ return !stare.panouAscuns&&panouriPermise()>0; }
+function panouVizibil(){ return !stare.panouAscuns&&!asPl&&panouriPermise()>0; }
 const VEDERI_CAL=["sapt","luna","orar"];
 function comutaPanou(){
   if(!stare.panouAscuns){ stare.panouAscuns=true; panouActiv=null; salveaza(); deseneaza(); return; }
@@ -1925,7 +1935,7 @@ function intervalText(v,data){
   return "";
 }
 function deseneaza(){
-  const tel=mobil(); if(tel&&amanaDesen()) return;
+  const tel=mobil(); if(tel&&amanaDesen()) return; if(asPl&&(vedere.tip!=="sapt"||(asPl.tel&&!asPlanul()))) asPlGata(); aratPlBara();
   if(panouVizibil()&&VEDERI_CAL.includes(vedere.tip)&&!(vedere.tip==="orar"&&editOrar)){
     stare.lateral[0]=vedere.tip; if(!panouri[0]) panouri[0]={v:vedere.tip,data:null}; panouri[0].v=vedere.tip; panouri[0].data=vedere.data;
     vedere={tip:"azi",id:null,q:"",data:null}; salveaza();
@@ -2831,13 +2841,17 @@ function deseneazaSapt(anc){
       (e.subpasi||[]).forEach(s=>{ if(!s.lucru||s.gata||s.ora) return; const i=zile.indexOf(s.lucru); if(i>=0) perZi[i].lucru.push({e:e,s:s}); });
     }
   });
+  const F=ctx.main&&asPl?asFant(asPlanul()):[], pleaca=(b,d)=>b.tip==="lucru"&&!b.s&&F.some(f=>f.bif&&f.e&&f.e.id===b.e.id&&f.d===d&&(f.tip==="scos"||f.tip==="ora"));
+  F.forEach(f=>{ const i=zile.indexOf(f.d); if(i<0) return; if(f.tip==="ora") perZi[i].blk.push({tip:"fant",f:f,de:f.de,la:f.la}); else if(f.tip!=="scos") (perZi[i][f.tip]=perZi[i][f.tip]||[]).push(f); }); if(F.length) perZi.forEach(z=>z.blk.sort((a,b)=>a.de-b.de||a.la-b.la));
   let H0=Math.floor(minute(stare.plan.saptDe)/60), H1=Math.max(H0+1,Math.ceil(minute(stare.plan.saptPana)/60)); perZi.forEach(z=>z.blk.forEach(b=>{ H0=Math.min(H0,Math.floor(b.de/60)); H1=Math.max(H1,Math.ceil(b.la/60)); })); H1=Math.min(24,H1);
+  if(F.length){ const t=[].concat(...perZi.map(z=>z.blk)); H0=Math.max(H0,Math.floor(Math.min.apply(null,t.map(b=>b.de).concat([H1*60-60]))/60)); }
   const minAcum=acumMin(), lat=ctx.main||(ctx.lat||0)>=820;
   let out=tel?capZile(anc,nz):capCalendar("Săptămâna","sapt",anc);
-  if(ctx.main) out+=rapidHtml(null,{});
+  if(F.length&&!asPl.tel) out+='<div class="subcap pl-sub"><span>Cu contur întrerupt sunt propunerile. Click pe una ca s-o scoți sau s-o pui la loc.</span></div>';
+  else if(ctx.main&&!asPl) out+=rapidHtml(null,{});
   out+='<div class="tl-scroll"><div class="tl" data-h0="'+H0+'" data-h1="'+H1+'"'+(tel?' style="--nz:'+nz+';--nt:'+3*nz+';--dx:-'+nz*100+'%"':'')+'><div class="tl-cap"><div title="Săptămâna '+nrSapt(luni)+' din an">săpt.<span class="sn">'+nrSapt(luni)+'</span></div>'+zile.map((d,i)=>'<div class="'+(d===h?'azi':'')+(tel?' zt'+af(i)+'" data-z="'+d:'')+'"><div class="nume">'+ZILE[ziSapt(d)].slice(0,3)+(tel?' <small>'+LUNI_SCURT[dinYmd(d).getMonth()]+'</small>':'')+'</div><div class="nr">'+dinYmd(d).getDate()+'</div>'+etichetaPerioada(d,i?zile[i-1]:null)+'</div>').join("")+'</div>';
-  out+='<div class="tl-alld"><div>termene</div>'+zile.map((d,i)=>'<div'+(tel?' class="zt'+af(i)+'"':'')+'>'+perZi[i].sus.map(v=>chipEv(v,d)).join("")+perZi[i].termene.map(e=>chipIt(e,null,{oraTermen:true,termen:true})).join("")+'</div>').join("")+'</div>';
-  out+='<div class="tl-alld lucru"><div>lucru</div>'+zile.map((d,i)=>'<div'+(tel?' class="zt'+af(i)+'"':'')+' data-data="'+d+'">'+perZi[i].lucru.map(x=>chipIt(x.e,x.s,{lucru:true,zi:d})).join("")+'</div>').join("")+'</div>';
+  out+='<div class="tl-alld"><div>termene</div>'+zile.map((d,i)=>'<div'+(tel?' class="zt'+af(i)+'"':'')+'>'+perZi[i].sus.map(v=>chipEv(v,d)).join("")+perZi[i].termene.map(e=>chipIt(e,null,{oraTermen:true,termen:true})).join("")+(perZi[i].term||[]).map(fantHtml).join("")+'</div>').join("")+'</div>';
+  out+='<div class="tl-alld lucru"><div>lucru</div>'+zile.map((d,i)=>'<div'+(tel?' class="zt'+af(i)+'"':'')+' data-data="'+d+'">'+perZi[i].lucru.map(x=>chipIt(x.e,x.s,{lucru:true,zi:d}).replace('class="it',!x.s&&F.some(f=>f.bif&&f.e&&f.e.id===x.e.id&&f.d===d&&(f.tip==="ora"||f.tip==="scos"))?'class="it pleaca':'class="it')).join("")+(perZi[i].zi||[]).map(fantHtml).join("")+'</div>').join("")+'</div>';
   out+='<div class="tl-corp"><div class="tl-ore">';
   for(let o=H0;o<=H1;o++) out+='<span data-m="'+o*60+'">'+o+':00</span>';
   out+='</div>';
@@ -2850,9 +2864,10 @@ function deseneazaSapt(anc){
         const c=b.c, m=materie(c.m), items=perZi[i].laOra[c.s]||[], test=items.some(e=>rol(e)==="test"&&!e.gata), sf=oraText(b.la);
         col+='<div class="blk cls pozat'+(test?' test':'')+'"'+masura+(m?' data-tema="'+m.id+'" data-zi="'+d+'"':'')+' style="'+poz+';--lc:var(--c-'+(m?m.culoare:'grey')+');--lt:var(--t-'+(m?m.culoare:'grey')+')" title="'+esc((m?m.nume:'?')+' '+SLOTURI[c.s][0]+'–'+sf)+'"><div class="bn">'+esc(numeScurt(m))+'<small>'+(lat?SLOTURI[c.s][0]+'–'+sf:SLOTURI[c.s][0])+'</small></div>'+items.slice(0,maxChips).map(e=>chipIt(e,null,{faraMaterie:true})).join("")+(items.length>maxChips?'<div class="mai">+'+(items.length-maxChips)+'</div>':'')+'</div>'; return;
       }
+      if(b.tip==="fant"){ const f=b.f; col+='<div class="blk pozat fant'+(f.bif?'':' fara')+(lat&&dur<50?' scurt':'')+'" role="checkbox" aria-checked="'+f.bif+'" tabindex="0" data-f="'+f.i+'"'+masura+' style="'+poz+';--lc:var(--c-'+f.cul+')" title="'+esc(f.t+", "+intervalOre(b.de,dur)+(f.motiv?": "+f.motiv:"")+(f.bif?". Click ca s-o scoți.":". Click ca s-o pui la loc."))+'"><div class="bt"><span class="fb" aria-hidden="true">✓</span>'+esc(f.t)+'</div>'+(lat||dur>=90?'<div class="bo">'+(lat?intervalOre(b.de,dur):oraText(b.de))+'</div>':'')+'</div>'; return; }
       const ev=b.tip==="ev", m=!ev&&b.e.materie?materie(b.e.materie):null, cul=ev?b.v.culoare||"purple":m?m.culoare:(lista(b.e.lista)||{}).culoare||"grey", scurt=lat&&dur<50, cuOra=(lat&&!(scurt&&b.benzi>1))||dur>=90;
       const tit=numeBloc(b)+", "+intervalOre(b.de,dur)+(ev?(b.v.loc?", "+b.v.loc:""):b.s?", din „"+b.e.titlu+"”":m?", "+m.nume:"");
-      col+='<div class="blk pozat '+(ev?b.v.g?'ev goo':'ev':'tk')+(b.gata?' gata':'')+(!ev&&!b.gata&&d===h&&b.la<=minAcum?' trecut':'')+(scurt?' scurt':'')+'" role="button" tabindex="0" data-id="'+esc(b.id)+'"'+masura+' style="'+poz+';--lc:var(--c-'+cul+')" title="'+esc(tit)+'"><div class="bt">'+esc(numeBloc(b))+(!ev&&!b.s&&areCant(b.e)&&cotaPe(b.e,d)?', '+cateText(cotaPe(b.e,d),b.e.cant.u||"pagini"):'')+'</div>'+(!cuOra?'':'<div class="bo">'+(lat?intervalOre(b.de,dur):oraText(b.de))+'</div>')+(b.gata||(ev&&b.v.g)?'':'<span class="rz" aria-hidden="true"></span>')+'</div>';
+      col+='<div class="blk pozat '+(ev?b.v.g?'ev goo':'ev':'tk')+(b.gata?' gata':'')+(F.length&&pleaca(b,d)?' pleaca':'')+(!ev&&!b.gata&&d===h&&b.la<=minAcum?' trecut':'')+(scurt?' scurt':'')+'" role="button" tabindex="0" data-id="'+esc(b.id)+'"'+masura+' style="'+poz+';--lc:var(--c-'+cul+')" title="'+esc(tit)+'"><div class="bt">'+esc(numeBloc(b))+(!ev&&!b.s&&areCant(b.e)&&cotaPe(b.e,d)?', '+cateText(cotaPe(b.e,d),b.e.cant.u||"pagini"):'')+'</div>'+(!cuOra?'':'<div class="bo">'+(lat?intervalOre(b.de,dur):oraText(b.de))+'</div>')+(b.gata||(ev&&b.v.g)?'':'<span class="rz" aria-hidden="true"></span>')+'</div>';
     });
     if(d===h&&minAcum>=H0*60&&minAcum<=H1*60) col+='<div class="acum"></div>';
     out+=col+'</div>';
@@ -2860,7 +2875,7 @@ function deseneazaSapt(anc){
   out+='</div></div></div>';
   if(!ctx.main) out+=taste('');
   termina(out);
-  ajusteazaTl(ctx.cont);
+  ajusteazaTl(ctx.cont); if(F.length) legaFant(ctx.cont);
   if(tel){ legaZile(); return; }
   const sc=ctx.main?ctx.cont.querySelector(".tl-scroll"):null;
   if(sc&&sc.scrollWidth>sc.clientWidth+4){
@@ -2881,7 +2896,7 @@ function ajusteazaTl(cont){
     if(!mobil()){
       const jos=box.getBoundingClientRect().bottom-(lat?20:50), sus=corp.getBoundingClientRect().top+8+box.scrollTop;
       let extra=0, el=(tl.parentElement.classList.contains("tl-scroll")?tl.parentElement:tl).nextElementSibling; while(el){ extra+=el.offsetHeight; el=el.nextElementSibling; }
-      px=Math.max(lat?32:42,Math.min(120,Math.floor((jos-sus-extra)/n)));
+      px=Math.max(lat?32:asPl?26:42,Math.min(120,Math.floor((jos-sus-extra)/n)));
     }
     const ore=Array(n).fill(px), blk=Array.from(corp.querySelectorAll(".blk.pozat"));
     tl.classList.add("masoara"); const nevoie=blk.map(b=>b.parentNode.classList.contains("af")?0:b.offsetHeight); tl.classList.remove("masoara");
@@ -3107,7 +3122,7 @@ function inchidePanouri(){
   inchideCal(false);
   inchidePop();
   PANOURI.forEach(id=>{ const p=$(id); if(p.contains(document.activeElement)) document.activeElement.blur(); p.hidden=true; });
-  inchideAp(); if(evDeschis){ const v=eveniment(evDeschis); if(v&&!v.titlu.trim()){ v.titlu="Fără titlu"; salveaza(); } } evDeschis=null; evCiorna=null; evDupaCiorna=[];
+  if(asPl&&!asPl.tel){ asPlGata(); deseneaza(); } inchideAp(); if(evDeschis){ const v=eveniment(evDeschis); if(v&&!v.titlu.trim()){ v.titlu="Fără titlu"; salveaza(); } } evDeschis=null; evCiorna=null; evDupaCiorna=[];
   $("fundal").hidden=true; elementDeschis=null; listaDeschisa=null; listaNoua=false; materieDeschisa=null; materieNoua=false;
   $("plConfirm").hidden=true; $("psConfirm").hidden=true; $("pmConfirm").hidden=true;
   dupaOverlay();
@@ -5536,7 +5551,7 @@ function deseneazaCatalogSetari(mesaj){
   c.querySelectorAll("[data-cop]").forEach(b=>b.onclick=()=>{ const i=$(b.dataset.cop); i.select(); copiaza(i.value,"Copiat."); }); c.querySelectorAll("select[data-i]").forEach(s=>s.onchange=()=>{ stare.catalog.leg[norm(catalog.d.materii[+s.dataset.i].n)]=s.value; salveaza(); deseneaza(); });
   on("ctAcum",async b=>{ b.textContent="se citește…"; const ok=await citesteCatalog(true); deseneazaCatalogSetari(ok?"":"Serverul nu a răspuns. Mai încearcă o dată."); }); on("ctVerif",async b=>{ b.textContent="se verifică…"; const ok=await citesteCatalog(true); if(catalog.d) catForm=null; deseneazaCatalogSetari(!ok?"Serverul nu a răspuns. Mai încearcă o dată.":catalog.d?"":"Încă n-a ajuns nimic de la extensie. Apasă în ea pe actualizare, apoi mai verifică o dată."); });
   on("ctExt",b=>{ catForm="ext"; cere({},b); }); on("ctCod",b=>{ catForm=catForm==="ext"?null:"ext"; if(catCod||!catForm) deseneazaCatalogSetari(); else cere({},b); }); on("ctNou",b=>cere({nou:true},b)); on("ctSite",()=>{ catForm="site"; deseneazaCatalogSetari(); if(!mobil()) $("ctSAdr").focus(); }); on("ctInapoi",()=>{ catForm=null; catalog.eroare=""; deseneazaCatalogSetari(); });
-  if($("ctSAdr")){ $("ctSAdr").value=ad[0]; $("ctSCod").value=ad[1]; ascundeCheia($("ctSCod")); const ok=()=>{ const a=$("ctSAdr").value.trim(), k=$("ctSCod").value.trim(); if(!a||!k){ deseneazaCatalogSetari("Pune adresa și codul."); return; } cere({site:a,acces:k},$("ctSOk")); }; on("ctSOk",ok); [$("ctSAdr"),$("ctSCod")].forEach(i=>i.addEventListener("keydown",ev=>{ if(ev.key==="Enter"){ ev.preventDefault(); ev.stopPropagation(); ok(); } })); }
+  if($("ctSAdr")){ $("ctSAdr").value=ad[0]; $("ctSCod").value=ad[1]; ascundeCheia($("ctSCod")); const ok=()=>{ const a=$("ctSAdr").value.trim(), k=$("ctSCod").value.trim(); if(a.replace(/\/+$/,"").replace(/^https?:\/\//,"")===origine.replace(/^https?:\/\//,"")){ deseneazaCatalogSetari("Asta e adresa Caietului. Apasă Înapoi, apoi „Leagă extensia”."); return; } if(!a||!k){ deseneazaCatalogSetari("Pune adresa și codul."); return; } cere({site:a,acces:k},$("ctSOk")); }; on("ctSOk",ok); [$("ctSAdr"),$("ctSCod")].forEach(i=>i.addEventListener("keydown",ev=>{ if(ev.key==="Enter"){ ev.preventDefault(); ev.stopPropagation(); ok(); } })); }
   on("ctStop",()=>{ $("ctSigur").hidden=false; $("ctDa").focus(); }); on("ctNu",()=>{ $("ctSigur").hidden=true; }); on("ctDa",async b=>{ catForm=null; catCod=null; if(await cere({sterge:true},b)) deseneaza(); });
 }
 const CHEIE_GO="caiet-google"; let goog={la:0,conectat:null,ce:{},link:false,linkCe:{},ts:0,eroare:"",semn:""}, googScript=null, googTimer=null, googIn=false, fluxArata=false;
@@ -5605,11 +5620,51 @@ function deseneazaGoogleSetari(mesaj){
   on("goCop",()=>{ $("goCod").select(); copiaza(googScript,"Script copiat."); }); on("goLeaga",ok); on("goInapoi",()=>{ googScript=null; deseneazaGoogleSetari(); }); $("goUrl").addEventListener("keydown",ev=>{ if(ev.key==="Enter"){ ev.preventDefault(); ev.stopPropagation(); ok(); } });
 }
 const CHEIE_A="caiet-asistent", AS_IDEI=["Organizează-mi ziua","Ce e cel mai important acum?","Planifică-mi săptămâna","Cât îmi ia tot ce am până vineri?"];
+const AS_MOD={rapid:{n:"Haiku",d:"Haiku 5.5 e rapid și ieftin. Un mesaj costă sub un cent."},atent:{n:"Sonnet",d:"Sonnet 5.6 e mai atent. Un mesaj costă cam 2–5 cenți."},opus:{n:"Opus",d:"Opus 5.6 e cel mai bun la planuri complicate. Un mesaj costă cam 4–10 cenți."}};
+let asPl=null, asIst=null, asTura=null, asSalv=null, asSalvIn=false;
 let asC=null, asIn=null, asStat={conectat:null,mesaje:0,cost:0,azi:0,peZi:80,la:0}, asFaza="", asCadru=0;
-function asGol(){ return {m:[],v:[],al:{},nr:0,sig:"",sigLa:0,model:stare.asistent.model}; }
-function asIncarca(){ try{ const o=JSON.parse(localStorage.getItem(CHEIE_A)||"null"); if(eObiect(o)){ if(eObiect(o.c)&&Array.isArray(o.c.m)&&Array.isArray(o.c.v)) asC=o.c; if(eObiect(o.s)) asStat=Object.assign(asStat,o.s); } }catch(e){} if(!asC||asC.model!==stare.asistent.model) asC=asGol(); }
+function asGol(){ return {id:idNou(),la:0,m:[],v:[],al:{},nr:0,sig:"",sigLa:0,model:stare.asistent.model}; }
+function asIncarca(){ try{ const o=JSON.parse(localStorage.getItem(CHEIE_A)||"null"); if(eObiect(o)){ if(eObiect(o.c)&&Array.isArray(o.c.m)&&Array.isArray(o.c.v)) asC=o.c; if(eObiect(o.s)) asStat=Object.assign(asStat,o.s); } }catch(e){} if(!asC) asC=asGol(); if(!asC.id){ asC.id=idNou(); asC.la=0; } if(!AS_MOD[asC.model]) asC.model="rapid"; }
 function asRetine(){ if(faraSalvare) return; try{ localStorage.setItem(CHEIE_A,JSON.stringify({c:asC,s:asStat})); }catch(e){} }
-function asSterge(){ if(asIn) asIn.abort(); asC=asGol(); asStat={conectat:null,mesaje:0,cost:0,azi:0,peZi:80,la:0}; try{ localStorage.removeItem(CHEIE_A); }catch(e){} }
+function asSterge(){ if(asIn) asIn.abort(); clearTimeout(asSalv); asIst=null; asC=asGol(); asStat={conectat:null,mesaje:0,cost:0,azi:0,peZi:80,la:0}; try{ localStorage.removeItem(CHEIE_A); }catch(e){} }
+function asTitlu(c){ const x=c.v.find(y=>y.r==="eu"); return x?x.t.replace(/\s+/g," ").trim().slice(0,90):"Conversație"; }
+async function asScrie(c){
+  if(!syncActiv()||faraSalvare||!c.v.some(x=>x.r==="eu")) return false; let r=null; const ver=c.ver;
+  for(let k=0;k<2;k++){
+    try{ r=await cerereLa("chat","PUT",{conv:{id:c.id,titlu:asTitlu(c),model:c.model,n:c.v.filter(x=>x.r==="eu").length,c:c},baza:c.la||0}); }catch(e){ return false; }
+    if(r.status===409){ c.id=idNou(); c.la=0; continue; } break;
+  }
+  if(r.status!==200||!r.j) return false; c.la=r.j.la; if(c.ver===ver) c.nes=false; if(c===asC) asRetine(); return true;
+}
+function asSalveaza(){ asC.nes=true; asC.ver=(asC.ver||0)+1; asRetine(); if(!syncActiv()) return; clearTimeout(asSalv); asSalv=setTimeout(asSalveazaAcum,1200); }
+async function asSalveazaAcum(){ clearTimeout(asSalv); if(asSalvIn) await asSalvIn; const c=asC; if(asIn||!c.v.some(x=>x.r==="eu")||(!c.nes&&c.la)) return true; asSalvIn=asScrie(c); const ok=await asSalvIn; asSalvIn=null; return ok; }
+async function asLaZi(){
+  const c=asC; if(!syncActiv()||asIn) return; if(c.nes||(!c.la&&c.v.length)){ await asSalveazaAcum(); return; } if(!c.la) return;
+  let r=null; try{ r=await cerereLa("chat?conv=lista"); }catch(e){} if(!r||r.status!==200||asC!==c||asIn||c.nes) return; const x=r.j.l.find(y=>y.id===c.id); if(x&&x.la>c.la) await asDeschide(c.id,x.la);
+}
+async function asOpreste(){ if(asIn){ asIn.abort(); try{ await asTura; }catch(e){} } }
+async function asDeschide(id,la){
+  let r=null; try{ r=await cerereLa("chat?conv="+encodeURIComponent(id)); }catch(e){} if(!r||r.status!==200||!r.j||!r.j.c){ arataToast(r&&r.status===404?"Conversația nu mai există.":"Nu am putut deschide conversația. Verifică internetul."); return false; }
+  const c=Object.assign(asGol(),r.j.c,{id:id,la:la,nes:false}); if(!AS_MOD[c.model]) c.model="rapid"; asC=c; asIst=null; asRetine(); if(!$("pAsistent").hidden){ asPagina(); const b=$("asCorp"); b.scrollTop=b.scrollHeight; } return true;
+}
+async function asIstoric(){
+  if(asIst){ asIst=null; asPagina(); return; } asIst={l:null}; asPagina(); if(!asIn) await asSalveazaAcum(); if(!asIst) return; let r=null; try{ r=await cerereLa("chat?conv=lista"); }catch(e){} if(!asIst) return;
+  asIst=r&&r.status===200&&r.j?{l:r.j.l}:{l:null,rau:true}; asPagina();
+}
+async function asStergeConv(id){
+  const x=asIst&&asIst.l.find(y=>y.id===id); if(!x) return; let r=null; try{ r=await cerereLa("chat?conv="+encodeURIComponent(id)); if(r.status===200||r.status===404){ const q=await cerereLa("chat?conv="+encodeURIComponent(id),"DELETE"); if(q.status!==200) r=null; } else r=null; }catch(e){ r=null; }
+  if(!r){ arataToast("Nu am putut șterge. Verifică internetul."); return; } const c=r.j&&r.j.c; if(asIst&&asIst.l) asIst.l=asIst.l.filter(y=>y.id!==id); const eCur=asC.id===id; if(eCur){ await asOpreste(); clearTimeout(asSalv); asC=asGol(); asRetine(); } asPagina();
+  arataToast("Am șters „"+x.titlu+"”.",c?async()=>{ let q=null; try{ q=await cerereLa("chat","PUT",{conv:{id:id,titlu:x.titlu,model:x.model,n:x.n,c:c},baza:0}); }catch(e){} if(!q||q.status!==200){ arataToast("Nu am putut-o aduce înapoi."); return; } if(asIst){ asIst=null; asIstoric(); } }:null,"Anulează");
+}
+function asIstHtml(){
+  if(asIst.rau) return '<p class="nota-mica">Serverul nu a răspuns. <button type="button" class="leg" id="asIar">Încearcă din nou</button></p>'; if(!asIst.l) return '<p class="as-f">Se încarcă…</p>'; if(!asIst.l.length) return '<p class="nota-mica">Nicio conversație încă. Apar aici singure, după primul mesaj.</p>';
+  return '<div class="as-ist">'+asIst.l.map(x=>'<div class="as-c'+(x.id===asC.id?' acum':'')+'"><button type="button" data-c="'+esc(x.id)+'"><b>'+esc(x.titlu)+'</b><small>'+esc(textCand(x.la)+", "+(x.n===1?"un mesaj":cateText(x.n,"mesaje"))+(AS_MOD[x.model]?", "+AS_MOD[x.model].n:""))+(x.id===asC.id?', deschisă acum':'')+'</small></button><button type="button" class="x" data-x="'+esc(x.id)+'" aria-label="Șterge „'+esc(x.titlu)+'”">×</button></div>').join("")+'</div><p class="nota-mica">Se păstrează ultimele 100, pe toate dispozitivele.</p>';
+}
+function legaAsIst(b){
+  b.querySelectorAll("[data-c]").forEach(x=>x.onclick=async()=>{ const id=x.dataset.c, y=asIst.l.find(z=>z.id===id); if(id===asC.id){ asIst=null; asPagina(); b.scrollTop=b.scrollHeight; return; } await asOpreste(); await asSalveazaAcum(); if(await asDeschide(id,y.la)&&!mobil()) $("asText").focus(); });
+  b.querySelectorAll("[data-x]").forEach(x=>x.onclick=()=>{ x.disabled=true; asStergeConv(x.dataset.x); }); if($("asIar")) $("asIar").onclick=()=>{ asIst=null; asIstoric(); };
+}
+function asAlegeModel(m){ if(!AS_MOD[m]||stare.asistent.model===m) return; const avea=asC.v.length; stare.asistent.model=m; salveaza(); if(avea){ asNoua(); arataToast("Începe o conversație nouă, cu "+AS_MOD[m].n+". Cea veche e la Istoric."); } else { asC.model=m; asRetine(); asPagina(); } }
 function asMerge(){ return syncActiv()&&asStat.conectat===true; }
 async function asVerifica(){ if(!syncActiv()) return false; let r=null; try{ r=await cerereLa("chat"); }catch(e){} if(!r||r.status!==200||!r.j||faraSalvare||!syncActiv()) return false; const v=asStat.conectat; asStat=Object.assign({},asStat,r.j,{la:Date.now()}); asRetine(); aratAsist(); if(v!==asStat.conectat){ deseneazaCandPoti(); if(!$("pAsistent").hidden) asPagina(); } if(!$("pSetari").hidden) deseneazaAsistSetari(); return true; }
 function aratAsist(){ const d=syncActiv(); $("bAsist").hidden=!d; $("bAsistSus").hidden=!d; }
@@ -5680,6 +5735,39 @@ function asSchimbare(s,toate){
   } else return nu("schimbare necunoscută");
   r.motiv=String(s.motiv||"").trim().slice(0,120); return r;
 }
+function asPlanul(){ const p=asPl&&asPl.c===asC?asC.v[asPl.k]:null; return p&&p.r==="prop"&&p.st==="noua"?p:null; }
+function asFant(p){
+  const h=azi(), r=[]; if(!p) return r;
+  p.S.forEach((s,i)=>{
+    if(p.l[i].rau||asSchimbare(s,p.S).rau) return; const e=s.id?asElement(s.id):null, d=asData(s.zi), o=asOra(s.ora), n=asMin(s.minute), f=s.fel, x={i:i,bif:!!p.l[i].bif,e:e,motiv:String(s.motiv||"").trim()};
+    if(f==="scoate"){ r.push(Object.assign(x,{tip:"scos",d:d})); return; } if(!/^(pune|nou|eveniment|termen)$/.test(f)) return;
+    const l=e?lista(e.lista):f==="nou"?stare.liste.find(y=>norm(y.nume)===norm(s.lista))||lista(listaImplicitaQa()):null, g=!e&&s.materie?gasesteMaterie(String(s.materie).split(/\s+/)):null, m=e?materie(e.materie):g?materie(g.id):null;
+    x.t=e?e.titlu:String(s.titlu||"").trim(); x.cul=f==="eveniment"?culoareEvNoua():m?m.culoare:(l||{}).culoare||"grey"; x.nou=!e; x.ev=f==="eveniment";
+    const te=f==="termen"?d:f==="nou"?asData(s.termen):null; if(te) r.push(Object.assign({},x,{tip:"term",d:te,o:f==="termen"?o:null})); if(f==="termen"||!d) return;
+    if(o===null){ r.push(Object.assign(x,{tip:x.ev?"term":"zi",d:d,o:null})); return; } const k=n||(e?durataPentru(e,null,d):x.ev?60:(l||{}).durata||30); r.push(Object.assign(x,{tip:"ora",d:d,de:o,la:Math.min(1440,o+k)}));
+  }); return r;
+}
+function asZile(p){ return asFant(p).filter(f=>f.d).map(f=>f.d).sort(); }
+function fantHtml(f){ const t=esc(f.t), a=' role="checkbox" aria-checked="'+f.bif+'" data-f="'+f.i+'" style="--lc:var(--c-'+f.cul+')" title="'+esc(f.t+(f.motiv?": "+f.motiv:"")+(f.bif?". Click ca s-o scoți.":". Click ca s-o pui la loc."))+'"'; return '<button type="button" class="it fant'+(f.bif?'':' fara')+'"'+a+'><span class="fb" aria-hidden="true">✓</span><span>'+(f.o!==null&&f.o!==undefined?'<span class="io">'+oraText(f.o)+'</span> ':'')+t+(f.tip==="term"&&!f.ev?' <small>–&nbsp;termen</small>':'')+'</span></button>'; }
+function asComuta(i){ const p=asPlanul(); if(!p||!p.l[i]||p.l[i].rau) return; p.l[i].bif=!p.l[i].bif; asSalveaza(); deseneaza(); if(!$("pAsistent").hidden) asPagina(); const q=$("foaie").querySelector('[data-f="'+i+'"]'); if(q) q.focus({preventScroll:true}); }
+function legaFant(c){ c.querySelectorAll("[data-f]").forEach(b=>{ b.addEventListener("click",ev=>{ ev.stopPropagation(); asComuta(+b.dataset.f); }); b.addEventListener("keydown",ev=>{ if(ev.key==="Enter"||ev.key===" "){ ev.preventDefault(); ev.stopPropagation(); asComuta(+b.dataset.f); } }); }); }
+function asPeLat(){ return !mobil()&&window.innerWidth>=1100; }
+function asPlDeschide(k){
+  const p=asC.v[k], z=asZile(p); if(!z.length) return; const lat=asPeLat(), v0=asPl?asPl.v0:Object.assign({},vedere), d=z.find(x=>x>=azi())||z[0]; if(!lat) inchidePanouri();
+  asPl={c:asC,k:k,v0:v0,tel:!lat}; document.body.classList.toggle("cu-plan",lat); if(vedere.tip!=="sapt"||mobil()||luniDin(vedere.data||azi())!==luniDin(d)) vedere={tip:"sapt",id:null,q:"",data:d}; if(lat){ document.querySelector(".principal").classList.remove("split"); $("lateral").innerHTML=""; } deseneaza(); if(!$("pAsistent").hidden) asPagina(); asPlArata();
+}
+function asPlArata(){
+  const l=Array.from($("foaie").querySelectorAll(".blk.fant")).filter(x=>!x.closest(".af")).sort((a,b)=>a.dataset.de-b.dataset.de); if(!l.length) return;
+  if(asPl&&asPl.tel){ const q=l[0].getBoundingClientRect(); if(q.top<150||q.bottom>window.innerHeight-170) l[0].scrollIntoView({block:"center",inline:"nearest"}); return; }
+  const b=document.querySelector(".principal"), sus=Math.min.apply(null,l.map(x=>x.getBoundingClientRect().top)), jos=Math.max.apply(null,l.map(x=>x.getBoundingClientRect().bottom)), d=Math.min(jos-window.innerHeight+28,sus-120); if(d>0) b.scrollTop+=d;
+}
+function asPlGata(){ asPl=null; document.body.classList.remove("cu-plan"); $("plBara").hidden=true; }
+function aratPlBara(){
+  const p=asPl&&asPl.tel?asPlanul():null, b=$("plBara"); b.hidden=!p; if(!p) return; const n=p.l.filter(x=>x.bif&&!x.rau).length, t=p.l.filter(x=>!x.rau).length, al=t-new Set(asFant(p).map(f=>f.i)).size;
+  b.querySelector("span").innerHTML='<b>'+esc(p.titlu)+'</b><small>'+(n===t?cateText(t,"propuneri").replace(/^1 propuneri$/,"o propunere"):n+" din "+cateText(t,"propuneri"))+(al?", "+al+" doar în listă":"")+'</small>'; $("asPlDa").disabled=!n; $("asPlDa").textContent=n===t?"Aplică":"Aplică "+n;
+}
+$("asPlDa").onclick=()=>{ const k=asPl&&asPl.k; if(k!==null&&k!==undefined&&asPlanul()) asAplica(k); }; $("asPlAs").onclick=()=>{ asPlGata(); deseneaza(); deschideAsist(); };
+function asInchideP(){ if(asPl&&!asPl.tel&&vedere.tip==="sapt") vedere=asPl.v0; inchidePanouri(); deseneaza(); }
 function asCurat(t){ return t.replace(/<[^>]+>/g,"").replace(/&quot;/g,'"').replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&amp;/g,"&"); }
 function asRezultate(){
   const u=asC.m[asC.m.length-1]; if(!u||u.role!=="assistant") return [];
@@ -5699,10 +5787,10 @@ function asAplica(k){
   const p=asC.v[k]; if(!p||p.st!=="noua") return; const F=asFoto(p.S), N={el:[],ev:[]}; let n=0;
   p.S.forEach((s,i)=>{ if(!p.l[i].bif) return; const q=asSchimbare(s,p.S); if(q.rau){ p.l[i].bif=false; p.l[i].rau=q.rau; return; } const z=q.fa(); if(z&&z.el) N.el.push(z.el); if(z&&z.ev) N.ev.push(z.ev); n++; });
   if(!n){ arataToast("Nu e nimic de aplicat."); asPagina(); return; }
-  p.st="aplicata"; salveaza(); asRetine(); deseneaza(); asPagina();
+  p.st="aplicata"; salveaza(); asSalveaza(); deseneaza(); asPagina();
   arataToast(n===1?"Am aplicat o schimbare.":"Am aplicat "+cateText(n,"schimbări")+".",()=>{
     Object.keys(F.el).forEach(id=>{ const i=stare.elemente.findIndex(e=>e.id===id); if(i>=0) stare.elemente[i]=JSON.parse(F.el[id]); }); stare.elemente=stare.elemente.filter(e=>!N.el.includes(e.id)); stare.evenimente=stare.evenimente.filter(v=>!N.ev.includes(v.id));
-    p.st="noua"; salveaza(); asRetine(); deseneaza(); if(!$("pAsistent").hidden) asPagina(); },"Anulează"); intreabaNotificari();
+    p.st="noua"; salveaza(); asSalveaza(); deseneaza(); if(!$("pAsistent").hidden) asPagina(); },"Anulează"); intreabaNotificari();
 }
 async function asCere(viu){
   const ac=asIn=new AbortController(); let r=null; asFaza="Se gândește…"; asPagina();
@@ -5720,12 +5808,13 @@ async function asCere(viu){
   }catch(e){ return ac.signal.aborted?{oprit:true}:{eroare:navigator.onLine===false?"Nu ai internet.":"Serverul nu răspunde. Mai încearcă."}; }
   finally{ asIn=null; asFaza=""; }
 }
-async function asTrimite(text){
+function asTrimite(text){ asIst=null; return asTura=asTrimiteTot(text); }
+async function asTrimiteTot(text){
   text=String(text||"").trim(); if(!text||asIn) return; if(asC.m.length>=100||JSON.stringify(asC.m).length>6e5){ asC.v.push({r:"rau",t:"Conversația s-a făcut prea lungă. Începe una nouă."}); asPagina(); return; }
   asC.v=asC.v.filter(x=>x.r!=="rau"); const n0=asC.m.length, sig=asC.sig, ses=asC; const c=asRezultate(); c.push({type:"text",text:asBloc()},{type:"text",text:text}); asC.m.push({role:"user",content:c}); asC.v.push({r:"eu",t:text}); asRetine();
   const inapoi=(t,iar)=>{ asC.m.length=n0; asC.sig=sig; asC.v.push({r:"rau",t:t,iar:iar?text:null}); };
   for(let k=0;k<5;k++){
-    const viu={r:"el",t:""}; asC.v.push(viu); const r=await asCere(viu); if(asC!==ses) return; const scoate=()=>{ if(!viu.t.trim()) asC.v=asC.v.filter(x=>x!==viu); };
+    const viu={r:"el",t:""}; asC.v.push(viu); const r=await asCere(viu); if(asC!==ses||faraSalvare) return; const scoate=()=>{ if(!viu.t.trim()) asC.v=asC.v.filter(x=>x!==viu); };
     if(r.oprit){ scoate(); if(viu.t.trim()) asC.m.push({role:"assistant",content:[{type:"text",text:viu.t}]}); else { asC.m.length=n0; asC.sig=sig; asC.v.push({r:"nota",t:"Oprit."}); } break; }
     if(r.eroare){ scoate(); inapoi(r.eroare,asStat.conectat!==false); break; }
     if(r.stop==="refusal"){ scoate(); inapoi("Claude nu vrea să răspundă la asta. Încearcă altfel."); break; }
@@ -5735,7 +5824,7 @@ async function asTrimite(text){
     U.forEach(b=>{ if(b.name==="propune"){ if(!asPropune(b)) mai=true; } else { mai=true; const q=b.name==="detalii"?asDetalii(b.input):null; if(q&&q.nume) asC.v.push({r:"nota",t:"A citit „"+q.nume+"”."}); } });
     asRetine(); if(!mai) break; if(k===4){ asC.v.push({r:"rau",t:"S-a încurcat. Mai întreabă o dată, altfel."}); break; } asC.m.push({role:"user",content:asRezultate()});
   }
-  asRetine(); if(!$("pAsistent").hidden) asPagina(); asVerifica();
+  asSalveaza(); const u=asC.v.length-1, pu=asC.v[u]; if(!$("pAsistent").hidden){ asPagina(); if(pu&&pu.r==="prop"&&pu.st==="noua"&&!asIst&&asPeLat()) asPlDeschide(u); } asVerifica();
 }
 function asMd(t){
   const inl=s=>esc(s).replace(/\*\*([^*\n]+)\*\*/g,"<b>$1</b>").replace(/(^|[\s(])\*([^*\s][^*\n]*)\*(?=[\s.,;:!?)]|$)/g,"$1<i>$2</i>").replace(/`([^`\n]+)`/g,"<code>$1</code>"), o=[]; let l=null, p=[];
@@ -5744,36 +5833,39 @@ function asMd(t){
 }
 function asPropHtml(p,k){
   const nou=p.st==="noua"; let n=0, rele=0; const r=p.l.map((x,i)=>{ if(x.rau&&!nou) return ""; if(x.rau){ rele++; return ""; } const q=nou?asSchimbare(p.S[i],p.S):null; if(q&&q.rau){ x.bif=false; return '<div class="as-s rau"><span>'+esc(x.txt)+'<small>'+esc(q.rau)+'</small></span></div>'; } if(x.bif) n++; if(!nou&&!x.bif) return ""; const m=q?[q.at?'<em>'+esc(q.at)+'</em>':"",esc(q.at?mare(q.motiv):q.motiv)].filter(Boolean).join(". "):""; return nou?'<label class="as-s"><input type="checkbox" data-p="'+k+'" data-i="'+i+'"'+(x.bif?" checked":"")+'><span>'+q.t+(m?'<small>'+m+'</small>':'')+'</span></label>':'<div class="as-s"><span>✓ '+esc(x.txt)+'</span></div>'; }).join("");
-  return '<div class="as-p"><b class="as-pt">'+esc(p.titlu)+'</b>'+(p.st==="inchisa"?'<small>Nu ai aplicat nimic.</small>':r+(rele?'<small>'+(rele===1?"O propunere nu se potrivește":cateText(rele,"propuneri")+" nu se potrivesc")+' cu ce ai în Caiet, așa că nu apare.</small>':''))+(nou?'<div class="as-pb"><button type="button" class="btn mic" data-apl="'+k+'"'+(n?'':' disabled')+'>'+(n===p.l.filter(x=>!x.rau).length?"Aplică":"Aplică "+n)+'</button><button type="button" class="leg" data-inc="'+k+'">Nu acum</button></div>':'')+'</div>';
+  return '<div class="as-p"><b class="as-pt">'+esc(p.titlu)+'</b>'+(p.st==="inchisa"?'<small>Nu ai aplicat nimic.</small>':r+(rele?'<small>'+(rele===1?"O propunere nu se potrivește":cateText(rele,"propuneri")+" nu se potrivesc")+' cu ce ai în Caiet, așa că nu apare.</small>':''))+(nou?'<div class="as-pb"><button type="button" class="btn mic" data-apl="'+k+'"'+(n?'':' disabled')+'>'+(n===p.l.filter(x=>!x.rau).length?"Aplică":"Aplică "+n)+'</button><button type="button" class="leg" data-inc="'+k+'">Nu acum</button>'+(asZile(p).length&&!(asPl&&asPl.c===asC&&asPl.k===k)?'<button type="button" class="leg" data-sapt="'+k+'">Vezi pe săptămână</button>':'')+'</div>':'')+'</div>';
 }
-function asViu(v){ const b=$("asCorp"), e=b&&b.querySelector("[data-viu]"); if(!e) return; const jos=b.scrollHeight-b.scrollTop-b.clientHeight<80; e.innerHTML=asMd(v.t)+(asFaza?'<p class="as-f">'+asFaza+'</p>':''); if(jos) b.scrollTop=b.scrollHeight; }
+function asViu(v){ const b=$("asCorp"), e=b&&!asIst&&b.querySelector("[data-viu]"); if(!e) return; const jos=b.scrollHeight-b.scrollTop-b.clientHeight<80; e.innerHTML=asMd(v.t)+(asFaza?'<p class="as-f">'+asFaza+'</p>':''); if(jos) b.scrollTop=b.scrollHeight; }
 function asPagina(){
-  const b=$("asCorp"); if(!b||$("pAsistent").hidden) return; const jos=b.scrollHeight-b.scrollTop-b.clientHeight<80||!b.childElementCount, fara=!syncActiv()||asStat.conectat===false; $("asNou").hidden=!asC.v.length; $("asJos").hidden=fara&&!asC.v.length;
+  const b=$("asCorp"); if(!b||$("pAsistent").hidden) return; const jos=b.scrollHeight-b.scrollTop-b.clientHeight<80||!b.childElementCount, fara=!syncActiv()||asStat.conectat===false; $("asNou").hidden=!asC.v.length||!!asIst; $("asIstB").hidden=!syncActiv()||asStat.conectat===false; $("asIstB").textContent=asIst?"Înapoi":"Istoric"; $("asJos").hidden=(fara&&!asC.v.length)||!!asIst;
+  if(asIst){ b.innerHTML=asIstHtml(); legaAsIst(b); return; }
   if(!asC.v.length){
-    b.innerHTML=!syncActiv()?'<p class="nota-mica">Asistentul merge după ce conectezi sincronizarea, din Setări.</p>':asStat.conectat===false?asPasi():'<p class="as-i">Întreabă-l ce să faci întâi, cât îți ia ceva sau cere-i un plan. El propune, tu alegi ce se aplică.</p><div class="as-id">'+AS_IDEI.map((t,i)=>'<button type="button" data-idee="'+i+'">'+t+'</button>').join("")+'</div><p class="nota-mica">Răspunde Claude, un AI, și poate greși. Vede temele, orarul și evenimentele tale'+(stare.asistent.note?", notele și absențele":"")+(stare.asistent.stari?", cum te-ai simțit":"")+'. <button type="button" class="leg" id="asCe">Alege ce vede</button></p>';
+    b.innerHTML=!syncActiv()?'<p class="nota-mica">Asistentul merge după ce conectezi sincronizarea, din Setări.</p>':asStat.conectat===false?asPasi():'<p class="as-i">Întreabă-l ce să faci întâi, cât îți ia ceva sau cere-i un plan. El propune, tu alegi ce se aplică.</p><div class="as-id">'+AS_IDEI.map((t,i)=>'<button type="button" data-idee="'+i+'">'+t+'</button>').join("")+'</div><div><div class="seg mic" id="asMod">'+Object.keys(AS_MOD).map(m=>'<button type="button" data-m="'+m+'" aria-pressed="'+(asC.model===m)+'">'+AS_MOD[m].n+'</button>').join("")+'</div><p class="nota-mica as-md">'+AS_MOD[asC.model].d+'</p></div><p class="nota-mica">Răspunde Claude, un AI, și poate greși. Vede temele, orarul și evenimentele tale'+(stare.asistent.note?", notele și absențele":"")+(stare.asistent.stari?", cum te-ai simțit":"")+'. <button type="button" class="leg" id="asCe">Alege ce vede</button></p>';
   } else b.innerHTML=asC.v.map((x,i)=>x.r==="eu"?'<div class="as-eu">'+esc(x.t).replace(/\n/g,"<br>")+'</div>':x.r==="el"?'<div class="as-el"'+(asIn&&i===asC.v.length-1?' data-viu':'')+'>'+asMd(x.t)+(asIn&&i===asC.v.length-1&&asFaza?'<p class="as-f">'+asFaza+'</p>':'')+'</div>':x.r==="prop"?asPropHtml(x,i):x.r==="rau"?'<div class="as-r">'+esc(x.t)+(x.iar?' <button type="button" data-iar="'+i+'">Încearcă din nou</button>':'')+'</div>':'<div class="as-n">'+esc(x.t)+'</div>').join("")+(asStat.conectat===false?asPasi():"");
-  b.querySelectorAll("[data-idee]").forEach(x=>x.onclick=()=>asTrimite(AS_IDEI[+x.dataset.idee])); b.querySelectorAll("[data-apl]").forEach(x=>x.onclick=()=>asAplica(+x.dataset.apl)); b.querySelectorAll("[data-inc]").forEach(x=>x.onclick=()=>{ asC.v[+x.dataset.inc].st="inchisa"; asRetine(); asPagina(); });
-  b.querySelectorAll("[data-p]").forEach(x=>x.onchange=()=>{ asC.v[+x.dataset.p].l[+x.dataset.i].bif=x.checked; asRetine(); const s='[data-p="'+x.dataset.p+'"][data-i="'+x.dataset.i+'"]', t=b.scrollTop; asPagina(); b.scrollTop=t; const y=b.querySelector(s); if(y) y.focus({preventScroll:true}); }); b.querySelectorAll("[data-iar]").forEach(x=>x.onclick=()=>{ const v=asC.v[+x.dataset.iar], i=asC.v.map(y=>y.r==="eu"&&y.t===v.iar).lastIndexOf(true); if(i>=0) asC.v.length=i; asTrimite(v.iar); });
+  b.querySelectorAll("[data-idee]").forEach(x=>x.onclick=()=>asTrimite(AS_IDEI[+x.dataset.idee])); b.querySelectorAll("[data-apl]").forEach(x=>x.onclick=()=>asAplica(+x.dataset.apl)); b.querySelectorAll("[data-inc]").forEach(x=>x.onclick=()=>{ asC.v[+x.dataset.inc].st="inchisa"; asSalveaza(); if(asPl) deseneaza(); asPagina(); });
+  b.querySelectorAll("[data-sapt]").forEach(x=>x.onclick=()=>asPlDeschide(+x.dataset.sapt)); if(asPl) b.querySelectorAll("label.as-s").forEach(x=>{ const i=x.querySelector("input").dataset.i, f=da=>$("foaie").querySelectorAll('[data-f="'+i+'"]').forEach(y=>y.classList.toggle("arat",da)); x.onmouseenter=()=>f(true); x.onmouseleave=()=>f(false); });
+  b.querySelectorAll("[data-p]").forEach(x=>x.onchange=()=>{ asC.v[+x.dataset.p].l[+x.dataset.i].bif=x.checked; asSalveaza(); if(asPl) deseneaza(); const s='[data-p="'+x.dataset.p+'"][data-i="'+x.dataset.i+'"]', t=b.scrollTop; asPagina(); b.scrollTop=t; const y=b.querySelector(s); if(y) y.focus({preventScroll:true}); }); b.querySelectorAll("[data-iar]").forEach(x=>x.onclick=()=>{ const v=asC.v[+x.dataset.iar], i=asC.v.map(y=>y.r==="eu"&&y.t===v.iar).lastIndexOf(true); if(i>=0) asC.v.length=i; asTrimite(v.iar); });
+  b.querySelectorAll("#asMod [data-m]").forEach(x=>x.onclick=()=>{ asAlegeModel(x.dataset.m); const y=b.querySelector('#asMod [data-m="'+x.dataset.m+'"]'); if(y) y.focus({preventScroll:true}); });
   const ce=$("asCe"), ver=$("asVer"); if(ce) ce.onclick=()=>{ deschideSetari(); setTimeout(()=>$("psAsist").closest(".camp").scrollIntoView({block:"start"}),60); }; if(ver) ver.onclick=async()=>{ ver.textContent="se verifică…"; const ok=await asVerifica(); if(asStat.conectat===false) asPagina(); if(asStat.conectat===false&&$("asVerM")) $("asVerM").textContent=ok?"Serverul încă nu vede cheia. Ai dat Redeploy?":"Serverul nu a răspuns."; if(asStat.conectat&&!mobil()) $("asText").focus(); };
   const t=$("asTrim"); t.textContent=asIn?"Oprește":"Trimite"; t.classList.toggle("sec",!!asIn); if(jos) b.scrollTop=b.scrollHeight;
 }
 function asPasi(){ return '<div class="as-pasi"><p>Asistentul are nevoie de o cheie de API de la Claude. Se face o singură dată:</p><ol class="pasi-g"><li>Pe <a href="https://platform.claude.com" target="_blank" rel="noopener noreferrer">platform.claude.com</a> pui credit la <b>Billing</b>. Minimum e 5 $.</li><li>La <b>API keys</b> apeși <b>Create key</b> și copiezi cheia. Se arată o singură dată.</li><li>În Vercel, la proiectul tău, în <b>Environment Variables</b>, adaugi <b>ANTHROPIC_API_KEY</b> cu cheia ca valoare.</li><li>La <b>Deployments</b> apeși ⋯ și <b>Redeploy</b>.</li></ol><div class="chipuri" style="margin:0"><button type="button" id="asVer">Verifică</button></div><div class="nota-mica" id="asVerM" style="margin-top:6px"></div></div>'; }
 function deschideAsist(text){
-  deschide("pAsistent"); asPagina(); const b=$("asCorp"); b.scrollTop=b.scrollHeight; if(!mobil()&&!$("asJos").hidden) $("asText").focus(); if(Date.now()-asStat.la>6e5||asStat.conectat!==true) asVerifica();
+  asIst=null; deschide("pAsistent"); if(!asC.v.length) asC.model=stare.asistent.model; asPagina(); if(!text) asLaZi(); const b=$("asCorp"); b.scrollTop=b.scrollHeight; if(!mobil()&&!$("asJos").hidden) $("asText").focus(); if(Date.now()-asStat.la>6e5||asStat.conectat!==true) asVerifica();
   if(text){ if(asMerge()&&!asIn) asTrimite(text); else { $("asText").value=text; inaltimeAuto($("asText")); } }
 }
 function intreabaDespre(id){ const e=element(id); if(e) deschideAsist("Cât îmi ia „"+e.titlu+"” și cât de important e?"); }
-function asNoua(){ if(asIn) asIn.abort(); asC=asGol(); asRetine(); asPagina(); if(!mobil()&&!$("pAsistent").hidden) $("asText").focus(); }
-$("asInchide").onclick=()=>{ inchidePanouri(); deseneaza(); }; $("asNou").onclick=asNoua; $("bAsist").onclick=()=>{ inchideBara(); deschideAsist(); }; $("bAsistSus").onclick=()=>deschideAsist();
+async function asNoua(){ await asOpreste(); if(asC.v.some(x=>x.r==="eu")&&syncActiv()&&!await asSalveazaAcum()){ arataToast("Conversația nu s-a salvat, verifică internetul. Încep una nouă oricum?",()=>{ asC=asGol(); asRetine(); asPagina(); },"Da"); return; } asC=asGol(); asIst=null; asRetine(); asPagina(); if(!mobil()&&!$("pAsistent").hidden) $("asText").focus(); }
+$("asInchide").onclick=asInchideP; $("asNou").onclick=asNoua; $("asIstB").onclick=asIstoric; $("bAsist").onclick=()=>{ inchideBara(); deschideAsist(); }; $("bAsistSus").onclick=()=>deschideAsist();
 $("asText").addEventListener("input",()=>inaltimeAuto($("asText"))); function asDinCamp(){ if(asIn) return; const t=$("asText").value.trim(); if(!t) return; $("asText").value=""; inaltimeAuto($("asText")); asTrimite(t); const b=$("asCorp"); b.scrollTop=b.scrollHeight; }
 $("asText").addEventListener("keydown",ev=>{ if(ev.key==="Enter"&&!ev.shiftKey&&!ev.isComposing){ ev.preventDefault(); ev.stopPropagation(); asDinCamp(); } }); $("asTrim").onclick=()=>{ if(asIn) asIn.abort(); else { asDinCamp(); if(!mobil()) $("asText").focus(); } };
-$("pAsistent").addEventListener("keydown",ev=>{ if(ev.key==="Escape"){ ev.stopPropagation(); inchidePanouri(); deseneaza(); } });
+$("pAsistent").addEventListener("keydown",ev=>{ if(ev.key==="Escape"){ ev.stopPropagation(); if(asIst){ asIst=null; asPagina(); $("asText").focus(); return; } asInchideP(); } });
 function pretText(n){ return n?(n<.01?"sub un cent":String((Math.round(n*100)/100).toFixed(2)).replace(".",",")+" $"):"0 $"; }
 function deseneazaAsistSetari(){
   const c=$("psAsist"), A=stare.asistent; if(!c) return; if(!syncActiv()){ c.innerHTML='<p class="nota-mica" style="margin:0">Un asistent care te ajută să-ți organizezi ziua. Întâi conectează sincronizarea, mai sus.</p>'; return; }
   if(asStat.conectat===false){ c.innerHTML='<p class="nota-mica" style="margin:0 0 8px">Te ajută să-ți organizezi ziua, să estimezi cât ține ceva și ce e important. Îi trebuie o cheie de API de la Claude.</p><div class="chipuri" style="margin:0"><button type="button" id="aiPasi">Vezi pașii</button></div>'; $("aiPasi").onclick=()=>deschideAsist(); return; }
-  c.innerHTML='<div class="seg" id="aiMod"><button type="button" data-m="rapid">rapid, ieftin</button><button type="button" data-m="atent">mai atent</button></div><div class="sfat-mic">'+(A.model==="atent"?"Claude Sonnet 5.6. Un mesaj costă cam 2–5 cenți.":"Claude Haiku 5.5. Un mesaj costă sub un cent.")+' Luna asta: '+(asStat.mesaje===1?"un mesaj":cateText(asStat.mesaje,"mesaje"))+', '+pretText(asStat.cost)+'.</div><label class="mini ai-l">se oprește la <input type="text" id="aiLim" inputmode="decimal" autocomplete="off" aria-label="Limita pe lună, în dolari" value="'+String(A.limita).replace(".",",")+'"> $ pe lună</label><div class="nota-mica" style="margin:12px 0 6px">Ce vede, pe lângă teme, orar și evenimente:</div><div class="bife"><label><input type="checkbox" id="aiNote"'+(A.note?" checked":"")+'> note și absențe</label><label><input type="checkbox" id="aiStari"'+(A.stari?" checked":"")+'> cum m-am simțit</label></div><label class="lbl" for="aiDespre" style="margin-top:12px">Ce să știe despre mine</label><textarea id="aiDespre" maxlength="600" placeholder="ex. sunt mai bun dimineața, duminica nu învăț, am antrenament marți">'+esc(A.despre)+'</textarea><div class="sfat-mic">Ce îl întrebi și ce vede ajunge la Anthropic, firma care face Claude.</div>';
-  c.querySelectorAll("[data-m]").forEach(b=>{ b.setAttribute("aria-pressed",String(b.dataset.m===A.model)); b.onclick=()=>{ if(A.model===b.dataset.m) return; A.model=b.dataset.m; salveaza(); const avea=asC.v.length; asNoua(); deseneazaAsistSetari(); if(avea) arataToast("De acum începe o conversație nouă, cu modelul ales."); }; });
+  c.innerHTML='<div class="seg" id="aiMod">'+Object.keys(AS_MOD).map(m=>'<button type="button" data-m="'+m+'">'+AS_MOD[m].n+'</button>').join("")+'</div><div class="sfat-mic">'+AS_MOD[A.model].d+' Luna asta: '+(asStat.mesaje===1?"un mesaj":cateText(asStat.mesaje,"mesaje"))+', '+pretText(asStat.cost)+'.</div><label class="mini ai-l">se oprește la <input type="text" id="aiLim" inputmode="decimal" autocomplete="off" aria-label="Limita pe lună, în dolari" value="'+String(A.limita).replace(".",",")+'"> $ pe lună</label><div class="nota-mica" style="margin:12px 0 6px">Ce vede, pe lângă teme, orar și evenimente:</div><div class="bife"><label><input type="checkbox" id="aiNote"'+(A.note?" checked":"")+'> note și absențe</label><label><input type="checkbox" id="aiStari"'+(A.stari?" checked":"")+'> cum m-am simțit</label></div><label class="lbl" for="aiDespre" style="margin-top:12px">Ce să știe despre mine</label><textarea id="aiDespre" maxlength="600" placeholder="ex. sunt mai bun dimineața, duminica nu învăț, am antrenament marți">'+esc(A.despre)+'</textarea><div class="sfat-mic">Ce îl întrebi și ce vede ajunge la Anthropic, firma care face Claude.</div>';
+  c.querySelectorAll("[data-m]").forEach(b=>{ b.setAttribute("aria-pressed",String(b.dataset.m===A.model)); b.onclick=()=>{ asAlegeModel(b.dataset.m); deseneazaAsistSetari(); }; });
   $("aiLim").onchange=()=>{ const n=parseFloat($("aiLim").value.replace(",",".")); if(n>=.5&&n<=50){ A.limita=Math.round(n*100)/100; salveaza(); } $("aiLim").value=String(A.limita).replace(".",","); }; $("aiNote").onchange=()=>{ A.note=$("aiNote").checked; salveaza(); }; $("aiStari").onchange=()=>{ A.stari=$("aiStari").checked; salveaza(); };
   const d=$("aiDespre"); inaltimeAuto(d); d.oninput=()=>{ inaltimeAuto(d); A.despre=d.value.slice(0,600); salveaza(); };
 }

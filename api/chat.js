@@ -1,6 +1,7 @@
 const { redis, pregateste, corpul } = require("./_redis");
 const { perete, ZONA } = require("./_ics");
 const { MODELE, SISTEM, UNELTE, cost } = require("./_asistent");
+const istoric = require("./_istoric");
 
 const PE_ZI = 80, TIPURI = ["text", "tool_use", "tool_result", "thinking", "redacted_thinking"];
 const json = v => { try { return v ? JSON.parse(v) : null; } catch (e) { return null; } };
@@ -48,11 +49,15 @@ async function* evenimente(corp) {
 }
 
 module.exports = async (req, res) => {
-  if (!pregateste(req, res, "GET,POST")) return;
-  if (req.method !== "GET" && req.method !== "POST") return res.status(405).json({ eroare: "Metodă nepermisă." });
+  if (!pregateste(req, res, "GET,POST,PUT,DELETE")) return;
+  if (!/^(GET|POST|PUT|DELETE)$/.test(req.method)) return res.status(405).json({ eroare: "Metodă nepermisă." });
   const K = cheie(), z = ziua();
   let scris = false; const spune = o => { if (!res.writableEnded) res.write(JSON.stringify(o) + "\n"); };
   try {
+    const q = new URL(req.url || "/", "http://x").searchParams.get("conv");
+    if (req.method === "PUT") { const c = corpul(req), r = await istoric.pune(c.conv, c.baza); return res.status(r.cod).json(r.eroare ? { eroare: r.eroare } : { la: r.la }); }
+    if (req.method === "DELETE") { await istoric.sterge(q); return res.status(200).json({ ok: true }); }
+    if (q !== null) { if (q === "lista") return res.status(200).json({ l: await istoric.lista() }); const c = await istoric.una(q); return c ? res.status(200).json({ c: c }) : res.status(404).json({ eroare: "Conversația nu mai există." }); }
     const f = await folosit(z);
     if (req.method === "GET") return res.status(200).json({ conectat: !!K, mesaje: f.mesaje, cost: f.cost, azi: f.azi, peZi: PE_ZI });
     if (!K) return res.status(503).json({ eroare: "Lipsește cheia Claude din Vercel.", faraCheie: true });
@@ -62,16 +67,18 @@ module.exports = async (req, res) => {
     if (f.cost >= L) return res.status(429).json({ eroare: "Ai ajuns la limita de " + String(L).replace(".", ",") + " $ pe luna asta. O schimbi din Setări, la Asistent." });
     const oprit = new AbortController(); res.on("close", () => { if (!res.writableEnded) oprit.abort(); });
     await noteaza(z, 1, 0);
-    let r = null;
+    let r = null, text = "";
+    const cere = vechi => fetch(adresa() + "/v1/messages", {
+      method: "POST", signal: oprit.signal,
+      headers: Object.assign({ "Content-Type": "application/json", "x-api-key": K, "anthropic-version": "2023-06-01" }, vechi ? { "anthropic-beta": "thinking-binding-controls-2026-08-01" } : {}),
+      body: JSON.stringify(Object.assign({ model: m.id, max_tokens: m.max, stream: true, system: SISTEM, tools: UNELTE, output_config: { effort: "medium" }, cache_control: { type: "ephemeral" }, messages: c.mesaje }, vechi ? { thinking: { type: "adaptive", block_binding: { prefix_mismatch_behavior: "drop_block" } } } : {}))
+    });
     try {
-      r = await fetch(adresa() + "/v1/messages", {
-        method: "POST", signal: oprit.signal,
-        headers: { "Content-Type": "application/json", "x-api-key": K, "anthropic-version": "2023-06-01" },
-        body: JSON.stringify({ model: m.id, max_tokens: m.max, stream: true, system: SISTEM, tools: UNELTE, output_config: { effort: "medium" }, cache_control: { type: "ephemeral" }, messages: c.mesaje })
-      });
+      r = await cere(false);
+      if (r.status === 400) { text = await r.text() || "{}"; if (/different conversation/i.test(text)) { r = await cere(true); text = ""; } }
     } catch (e) { if (oprit.signal.aborted) return; return res.status(502).json({ eroare: "Nu am putut ajunge la Claude. Mai încearcă." }); }
     if (!r.ok) {
-      const j = json(await r.text()) || {}, e = j.error || {};
+      const j = json(text || await r.text()) || {}, e = j.error || {};
       console.error("chat: Claude a răspuns cu", r.status, e.type || "");
       return res.status(502).json({ eroare: motiv(r.status, e.type, String(e.message || "")) });
     }

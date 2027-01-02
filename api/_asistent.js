@@ -1,6 +1,7 @@
 const MODELE = {
   rapid: { id: "claude-haiku-5-5", pret: [0.1, 0.125, 0.01, 0.5], lung: 5, max: 9000 },
-  atent: { id: "claude-sonnet-5-6", pret: [2, 2.5, 0.1, 10], lung: 1, max: 12000 }
+  atent: { id: "claude-sonnet-5-6", pret: [2, 2.5, 0.1, 10], lung: 1, max: 12000 },
+  opus: { id: "claude-opus-5-6", pret: [4, 5, 0.2, 20], lung: 1, max: 14000 }
 };
 
 const SISTEM = `Ești asistentul din „Caiet”, plannerul personal al unui elev de liceu. Ești Claude, un AI făcut de Anthropic, și spui asta dacă te întreabă. Îl ajuți să-și organizeze ziua și săptămâna, să estimeze cât durează ceva, să-și dea seama ce e important și să împartă lucrurile mari în bucăți.
