@@ -14,6 +14,7 @@ const minute = o => { const p = String(o || "").split(":"); return Math.min(1439
 const lipit = d => d.replace(/-/g, "");
 const local = w => new Date(w).toISOString().slice(0, 19).replace(/[-:]/g, "");
 const zulu = ms => local(ms) + "Z";
+const vrea = (x, ce) => x.gc === true || (x.gc !== false && !!ce);
 const ziSapt = d => (new Date(w0(d)).getUTCDay() + 6) % 7;
 const BY = ["MO", "TU", "WE", "TH", "FR", "SA", "SU"];
 
@@ -50,8 +51,8 @@ function calendar(c, ce) {
     if (o.loc) r.push("LOCATION:" + scapa(o.loc));
     r.push("TRANSP:" + (o.liber ? "TRANSPARENT" : "OPAQUE"), "END:VEVENT");
   };
-  if (ce.ev) (s.evenimente || []).forEach(v => {
-    if (!v || !v.id || !eZi(v.data)) return;
+  (s.evenimente || []).forEach(v => {
+    if (!v || !v.id || !eZi(v.data) || !vrea(v, ce.ev)) return;
     const q = regulaRep(v), sf = q ? (eZi(v.rep.pana) ? v.rep.pana : "9999") : v.pana || v.data; if (sf < plus(azi, -180)) return;
     const n = eZi(v.pana) && v.pana > v.data ? Math.round((w0(v.pana) - w0(v.data)) / ZI) : 0, d = q ? q.data : v.data;
     pune(v.id, v.titlu, d, n ? plus(d, n) : null, v.ora, v.durata, { rep: q, loc: v.loc, liber: !v.ora });
@@ -59,8 +60,8 @@ function calendar(c, ce) {
   (s.elemente || []).forEach(e => {
     if (!e || !e.id) return;
     const l = L.get(e.lista) || {}, m = M.get(e.materie), test = l.rolOrar === "test", cu = (m ? m.nume + ": " : "") + (e.titlu || "Fără titlu");
-    if (eZi(e.data) && e.data >= plus(azi, -60) && (test ? ce.teste : ce.termene && !e.gata)) pune(e.id, test && !/test|tez[aă]|exam|simular/i.test(e.titlu || "") ? "Test, " + cu : cu, e.data, null, e.dataOra || null, test ? e.durata || 50 : 30, { liber: true });
-    if (!ce.lucru || e.gata) return;
+    if (eZi(e.data) && e.data >= plus(azi, -60) && vrea(e, test ? ce.teste : ce.termene) && (test || !e.gata)) pune(e.id, test && !/test|tez[aă]|exam|simular/i.test(e.titlu || "") ? "Test, " + cu : cu, e.data, null, e.dataOra || null, test ? e.durata || 50 : 30, { liber: true });
+    if (!vrea(e, ce.lucru) || e.gata) return;
     const zile = [e.lucru].concat(Array.isArray(e.lucruMai) ? e.lucruMai : []);
     Object.keys(e.ore || {}).forEach(z => { const o = e.ore[z]; if (eZi(z) && zile.includes(z) && o && o.o && z >= plus(azi, -30)) pune(e.id + "-" + lipit(z), "Lucrez: " + cu, z, null, o.o, o.d || e.durata || l.durata || 30); });
     (e.subpasi || []).forEach(p => { if (p && p.ora && eZi(p.lucru) && !p.gata && p.lucru >= plus(azi, -30)) pune(e.id + "-" + p.id, "Lucrez: " + p.text + " (" + cu + ")", p.lucru, null, p.ora, p.durata || 30); });
@@ -97,3 +98,5 @@ module.exports = async (req, res) => {
     return res.status(200).json(f && f.k ? { k: f.k, ce: Object.assign({}, TOT, f.ce) } : { k: null, ce: TOT });
   } catch (e) { console.error("flux:", e.message); return res.status(500).json({ eroare: "Nu am putut face linkul." }); }
 };
+
+module.exports.regulaRep = regulaRep;

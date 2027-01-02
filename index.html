@@ -94,7 +94,6 @@ input,select,textarea{ font:inherit; color:inherit; }
   padding:22px 14px 18px 18px; display:flex; flex-direction:column; gap:4px;
   position:sticky; top:0; height:100vh; overflow:auto;
 }
-  
 .marca{ display:flex; align-items:baseline; justify-content:space-between; margin:0 4px 14px; }
 .marca h1{ margin:0; font-size:21px; font-weight:700; letter-spacing:-.02em; }
 .marca button{ font-size:12px; color:var(--ink-soft); }
@@ -1149,12 +1148,44 @@ body.se-intinde,body.se-intinde *{ cursor:ns-resize !important; user-select:none
   .foaie.cal .orar-sheet.compact{ margin-top:10px; } .orar-sheet.compact table{ min-width:0; } .orar-sheet.compact col.zi{ width:34px; } .orar-sheet.compact .ora-nr{ font-size:12px; font-weight:400; color:var(--ink-soft); } .orar-sheet.compact thead th{ padding:0 0 6px; } .orar-sheet.compact tbody th{ padding:6px 0 0; } .orar-sheet.compact tbody th .d{ white-space:normal; font-size:10.5px; line-height:1.15; } .orar-sheet.compact td{ padding:3px 1px; height:66px !important; } .orar-sheet.compact .ora{ min-height:58px; border-left-width:3px; padding:4px 1px 4px 4px; overflow:hidden; } .foaie.cal .orar-sheet.compact .ora .materie{ font-size:12.5px; overflow-wrap:anywhere; } .orar-sheet.compact .ora .nuanta{ display:none; } .orar-sheet.compact .marc{ font-size:10.5px !important; gap:0 4px !important; }
   .mat-rand{ min-height:52px; grid-template-columns:14px minmax(0,1fr) auto; gap:2px 12px; } .mat-rand .i{ grid-column:2 / -1; white-space:normal; font-size:13.5px; } .mat-rand .i:empty{ display:none; } .cel-form input,.cel-form select{ min-height:40px; }
 }
+.marca-b{ display:flex; gap:12px; align-items:baseline; }
+.atentie{ color:var(--warn); }
+.ab-m{ grid-template-columns:12px minmax(0,1fr) minmax(0,auto) 40px; } .ab-m .md{ text-align:right; } .ab-m .u b{ font-weight:600; } div.ab-m:hover{ background:none; }
+.nt-r .n + small .inca{ color:var(--warn); }
+#statAbs .nt-cif{ margin-bottom:12px; }
+.cat-t{ display:block; text-align:left; padding:4px 0; font-size:13.5px; text-decoration:underline; text-underline-offset:2px; }
+.cop-r{ display:flex; gap:6px; margin:5px 0 6px; align-items:stretch; } .cop-r input,.cop-r textarea{ flex:1; min-width:0; font-size:12.5px; } .cop-r textarea{ min-height:0; height:46px; overflow:auto; font-family:ui-monospace,Consolas,monospace; font-size:11.5px; white-space:pre; } .cop-r .btn{ flex:none; }
+.ct-leg{ font-size:13px; } .ct-leg summary{ cursor:pointer; color:var(--ink-soft); text-decoration:underline; text-underline-offset:2px; list-style:none; } .ct-leg summary::-webkit-details-marker{ display:none; } .ct-leg summary:hover{ color:var(--ink); }
+.camp .ct-leg label{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:10px; align-items:center; margin:8px 0 0; font-size:12.5px; letter-spacing:0; text-transform:none; color:var(--ink); } .ct-leg label span{ overflow-wrap:anywhere; } .camp .ct-leg select{ padding:4px 6px; font-size:13px; }
+.camp .bifa-l,.camp .bife label{ text-transform:none; letter-spacing:0; font-size:14px; color:var(--ink); margin-bottom:0; }
+.pasi-g a,.sfat-mic a{ color:var(--ink); text-decoration:underline; text-underline-offset:2px; }
+.ai-l{ display:flex; align-items:center; gap:6px; margin-top:10px; } .camp .ai-l input[type="text"]{ width:56px; padding:3px 6px; text-align:center; } .camp .ai-l{ font-size:13px; letter-spacing:0; text-transform:none; color:var(--ink); }
+#pAsistent{ overflow:hidden; gap:0; padding-bottom:0; } #pAsistent .p-cap{ padding-bottom:12px; } .as-cb{ display:flex; gap:16px; }
+.as-corp{ flex:1 1 auto; min-height:0; overflow-y:auto; margin:0 -24px; padding:6px 24px 20px; display:flex; flex-direction:column; gap:14px; font-size:14.5px; line-height:1.5; overscroll-behavior:contain; }
+.as-corp > *{ flex:none; max-width:100%; } .as-corp p{ margin:0; } .as-i{ color:var(--ink); }
+.as-id{ display:flex; flex-direction:column; align-items:stretch; border-top:1px solid var(--rule-soft); } .as-id button{ text-align:left; padding:10px 2px; border-bottom:1px solid var(--rule-soft); } .as-id button:hover{ background:var(--sheet-2); }
+.as-eu{ align-self:flex-end; max-width:86%; background:var(--sheet-2); padding:8px 12px; overflow-wrap:anywhere; }
+.as-el{ overflow-wrap:anywhere; display:flex; flex-direction:column; gap:8px; } .as-el ul,.as-el ol{ margin:0; padding-left:20px; } .as-el li{ padding:2px 0; } .as-el b{ font-weight:600; } .as-el code{ font-family:ui-monospace,Consolas,monospace; font-size:13px; }
+.as-f,.as-n{ color:var(--ink-soft); font-size:13px; }
+.as-r{ color:var(--warn); font-size:13.5px; } .as-r button{ color:var(--ink); text-decoration:underline; text-underline-offset:2px; }
+.as-p{ border:1px solid var(--rule); padding:12px 14px; display:flex; flex-direction:column; gap:2px; } .as-pt{ font-weight:600; margin-bottom:4px; } .as-p small{ display:block; font-size:12.5px; color:var(--ink-soft); line-height:1.4; } .as-p em{ font-style:normal; color:var(--warn); }
+.as-s{ display:flex; gap:10px; align-items:flex-start; padding:5px 0; line-height:1.4; } label.as-s{ cursor:pointer; } .as-s input{ width:15px; height:15px; margin:3px 0 0; flex:none; accent-color:var(--ink); } .as-s b{ font-weight:600; } .as-s span{ min-width:0; overflow-wrap:anywhere; } .as-s.rau{ color:var(--ink-soft); font-size:13px; }
+.as-pb{ display:flex; gap:14px; align-items:center; margin-top:8px; } .as-pb .btn[disabled]{ opacity:.4; } .as-pb .leg{ align-self:center; }
+.as-jos{ flex:none; display:flex; gap:8px; align-items:flex-end; margin:0 -24px; padding:12px 24px 18px; border-top:1px solid var(--rule); background:var(--sheet); } .as-jos[hidden]{ display:none; }
+.as-jos textarea{ flex:1; min-width:0; resize:none; max-height:160px; min-height:38px; padding:8px 10px; border:1px solid var(--rule); background:var(--sheet); font-size:14.5px; line-height:1.4; border-radius:0; } .as-jos textarea:focus{ border-color:var(--ink); outline:none; } .as-jos .btn{ flex:none; min-height:38px; }
+.as-pasi p{ margin-bottom:8px; }
+@media (max-width:760px){
+  .ab-m{ grid-template-columns:12px minmax(0,1fr) auto 28px; } .cop-r .btn{ min-height:44px; } .ct-leg summary{ min-height:44px; display:flex; align-items:center; font-size:14px; } .camp .ct-leg select{ min-height:44px; } #psCatalog .chipuri button,#psGoogle .chipuri button,#psAsist .seg button,#pAsistent .chipuri button{ min-height:44px; } .cat-t{ min-height:44px; } .bifa-l{ min-height:44px; } #catNou .btn{ min-height:44px; padding:8px 14px; font-size:14px; }
+  #pAsistent{ padding-bottom:0; bottom:var(--kb,0px); } #pAsistent .as-corp{ flex:1 1 auto; margin:0 -16px; padding:16px 16px 20px; font-size:16px; } #pAsistent .p-cap{ margin-bottom:0; padding-bottom:0; } #asCe{ padding:0; } body:has(#pAsistent:not([hidden])) #toast{ bottom:calc(78px + env(safe-area-inset-bottom,0px) + var(--kb,0px)); } .as-cb{ gap:0; } .as-id button{ min-height:48px; } .as-s{ padding:9px 0; } .as-s input{ width:20px; height:20px; margin:1px 0 0; } .as-pb .btn,.as-pb .leg,.as-r button,.as-corp .leg{ min-height:44px; } .as-pb .btn{ padding:0 18px; font-size:15px; }
+  #pAsistent .as-jos{ margin:0 -16px; padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px)) 16px; } body.tast .as-jos{ padding-bottom:10px; } .as-jos textarea{ font-size:16px; min-height:46px; padding:11px 12px; } .as-jos .btn{ min-height:46px; }
+  .camp .ai-l input[type="text"]{ min-height:44px; font-size:16px; } 
+}
 </style>
 </head>
 <body spellcheck="false">
 <div class="app">
   <aside class="bara" id="bara">
-    <div class="marca"><h1 id="numeCaiet">Caiet</h1><button id="bSetari">Setări</button></div>
+    <div class="marca"><h1 id="numeCaiet">Caiet</h1><span class="marca-b"><button id="bAsist" hidden>Asistent</button><button id="bSetari">Setări</button></span></div>
     <div class="cauta"><input id="cauta" placeholder="Caută" autocomplete="off" aria-label="Caută în tot caietul"><kbd>/</kbd></div>
     <div id="navSus">
     <button class="nav-el" data-v="azi"><span class="nume">Azi</span><span class="nr" id="nrAzi"></span></button>
@@ -1175,7 +1206,7 @@ body.se-intinde,body.se-intinde *{ cursor:ns-resize !important; user-select:none
 
   <div class="maner" data-m="lb" role="separator" aria-orientation="vertical" tabindex="0" aria-label="Lățimea barei din stânga" title="Trage ca să lățești. Dublu click revine."></div>
   <main class="principal">
-    <div class="bara-sus"><span class="unde" id="undeSus"></span><span class="lat-tabs" id="calSus" role="tablist" hidden><button type="button" role="tab" data-v="sapt">Săptămâna</button><button type="button" role="tab" data-v="luna">Luna</button><button type="button" role="tab" data-v="orar">Orar</button></span><input id="cautaSus" type="text" placeholder="Caută" autocomplete="off" enterkeyhint="search" aria-label="Caută în tot caietul" hidden><button type="button" id="semnSync" hidden></button><button type="button" class="sus-b" id="bCautaSus" aria-label="Caută"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 2.8a4.2 4.2 0 1 0 0 8.4 4.2 4.2 0 1 0 0-8.4zM10.1 10.1l3.3 3.3"/></svg></button></div>
+    <div class="bara-sus"><span class="unde" id="undeSus"></span><span class="lat-tabs" id="calSus" role="tablist" hidden><button type="button" role="tab" data-v="sapt">Săptămâna</button><button type="button" role="tab" data-v="luna">Luna</button><button type="button" role="tab" data-v="orar">Orar</button></span><input id="cautaSus" type="text" placeholder="Caută" autocomplete="off" enterkeyhint="search" aria-label="Caută în tot caietul" hidden><button type="button" id="semnSync" hidden></button><button type="button" class="sus-b" id="bAsistSus" aria-label="Asistent" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.6 3.2h10.8v7.6H8.2l-3 2.6v-2.6H2.6zM5.4 6h5.2M5.4 8.2h3.4"/></svg></button><button type="button" class="sus-b" id="bCautaSus" aria-label="Caută"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 2.8a4.2 4.2 0 1 0 0 8.4 4.2 4.2 0 1 0 0-8.4zM10.1 10.1l3.3 3.3"/></svg></button></div>
     <div class="tras-jos" id="trasJos" aria-live="polite"><span></span></div>
     <div class="foaie" id="foaie"></div>
     <div class="maner mij" data-m="lf" role="separator" aria-orientation="vertical" tabindex="0" aria-label="Împărțirea dintre foaie și panoul lateral" title="Trage ca să împarți altfel. Dublu click revine."></div>
@@ -1205,8 +1236,10 @@ body.se-intinde,body.se-intinde *{ cursor:ns-resize !important; user-select:none
     <div class="lbl-rand"><span class="lbl">Zile de lucru</span><label class="mini">durează <input type="text" id="peDurata" autocomplete="off" aria-label="Cât durează"></label></div><div class="zile-lucru" id="peLucru"></div>
     <div class="chipuri" id="peLucruChipuri"><button data-z="0">Azi</button><button data-z="1">Mâine</button><button data-z="sb">Sâmbătă</button><button data-z="t" id="peLucruT">Până la termen</button><button data-z="w">Pe săptămână…</button><button data-z="x">Niciuna</button></div>
     <div class="zile-sfat" id="peZileSfat" hidden></div>
+    <button type="button" class="leg" id="peIntreaba" style="margin-top:8px" hidden>Cât îmi ia și cât de important e?</button>
   </div>
   <div class="camp" id="peRemCamp"><span class="lbl">Amintește-mi</span><div class="zile-lucru" id="peRem"></div></div>
+  <div class="camp" id="peGcCamp"><label class="bifa-l"><input type="checkbox" id="peGc"> Arată în Google Calendar</label><div class="sfat-mic" id="peGcSfat" hidden></div></div>
   <div class="camp" id="pePrioCamp"><span class="lbl">Prioritate</span><div class="seg" id="pePrio"><button data-p="0">–</button><button data-p="1">!</button><button data-p="2">!!</button><button data-p="3">!!!</button></div></div>
   <div class="camp" id="peNotaCamp"><label for="peNota">Notițe</label><textarea id="peNota"></textarea><div class="linkuri" id="peLinkuri" hidden></div></div>
   <p class="nota-mica" id="peDupa" style="margin:0" hidden></p>
@@ -1232,6 +1265,7 @@ body.se-intinde,body.se-intinde *{ cursor:ns-resize !important; user-select:none
   </div>
   <div class="camp"><span class="lbl">Ce fac după</span><div class="subp" id="pvDupa"></div><div class="dupa-rand"><select id="pvDupaLista" aria-label="În ce listă"></select><input type="text" id="pvDupaIn" placeholder="Ce ai de făcut după, apoi Enter" autocomplete="off" aria-label="Ce ai de făcut după"></div></div>
   <div class="camp"><span class="lbl">Amintește-mi</span><div class="chipuri" id="pvRem" style="margin:0"><button type="button" data-m="0">la început</button><button type="button" data-m="10">cu 10m înainte</button><button type="button" data-m="30">30m</button><button type="button" data-m="60">1h</button><button type="button" data-m="120">2h</button><button type="button" data-m="1440">o zi</button></div></div>
+  <div class="camp"><label class="bifa-l"><input type="checkbox" id="pvGc"> Arată în Google Calendar</label><div class="sfat-mic" id="pvGcSfat" hidden></div></div>
   <div class="camp"><label for="pvLoc">Unde</label><input type="text" id="pvLoc" autocomplete="off"></div>
   <div class="camp"><span class="lbl">Culoare</span><div class="culori" id="pvCulori"></div></div>
   <div class="camp"><label for="pvNota">Notițe</label><textarea id="pvNota"></textarea></div>
@@ -1256,6 +1290,11 @@ body.se-intinde,body.se-intinde *{ cursor:ns-resize !important; user-select:none
   <div class="p-jos"><button class="btn" id="plSalveaza">Salvează</button><button class="btn rau" id="plSterge">Șterge lista</button></div>
 </aside>
 
+<aside class="panou" id="pAsistent" hidden aria-label="Asistent">
+  <div class="p-cap"><h3>Asistent</h3><span class="as-cb"><button type="button" id="asNou" hidden>Conversație nouă</button><button type="button" id="asInchide">Închide</button></span></div>
+  <div class="as-corp" id="asCorp" aria-live="polite"></div>
+  <div class="as-jos" id="asJos"><textarea id="asText" rows="1" placeholder="Întreabă ceva" aria-label="Mesajul tău" enterkeyhint="send" maxlength="4000"></textarea><button type="button" class="btn" id="asTrim">Trimite</button></div>
+</aside>
 <aside class="panou" id="pMaterie" hidden aria-label="Materie">
   <div class="p-cap"><h3 id="pmCap">Materie</h3><button id="pmInchide">Închide</button></div>
   <div class="camp"><label for="pmNume">Nume</label><input type="text" id="pmNume" autocomplete="off"></div>
@@ -1279,8 +1318,11 @@ body.se-intinde,body.se-intinde *{ cursor:ns-resize !important; user-select:none
   <div class="camp doar-tel"><span class="lbl">Pe telefon</span><label class="bifa-l"><input type="checkbox" id="psGesturi"> Gesturi pe rânduri</label><div class="sfat-mic">Spre dreapta: gata. Spre stânga: lucrez azi sau mâine, iar dacă e deja pe azi, nu pot acum.</div></div>
   <div class="camp"><span class="lbl">Temă</span><div class="seg" id="psTema"><button data-t="auto">ca sistemul</button><button data-t="light">deschisă</button><button data-t="dark">închisă</button></div></div>
   <div class="camp"><span class="lbl">Sincronizare</span><div id="psSync"></div></div>
-  <div class="camp"><span class="lbl">Google Calendar</span><div id="psGcal"></div></div>
-  <div class="camp"><span class="lbl">Vezi Caietul în Google Calendar</span><div id="psFlux"></div></div>
+  <div class="camp"><span class="lbl">Catalog</span><div id="psCatalog"></div></div>
+  <div class="camp"><span class="lbl">Asistent</span><div id="psAsist"></div></div>
+  <div class="camp"><span class="lbl">Din Google Calendar în Caiet</span><div id="psGcal"></div></div>
+  <div class="camp"><span class="lbl">Din Caiet în Google Calendar</span><div id="psGoogle"></div></div>
+  <div class="camp" id="psFluxCamp" hidden><span class="lbl">Prin link, mai încet</span><div class="sfat-mic atentie" id="psFluxDublu" style="margin:0 0 8px" hidden>Ai pornite și scriptul, și linkul, așa că în Google le vezi de două ori. Oprește linkul.</div><div id="psFlux"></div></div>
   <div class="camp"><span class="lbl">Date</span><p class="nota-mica" style="margin:0 0 8px">Totul se salvează și în browserul ăsta. Exportul e o copie de siguranță; fișierul se poate importa înapoi oriunde deschizi caietul.</p><div class="chipuri" style="margin:0"><button id="psExport">Exportă tot (.json)</button><button id="psImport">Importă</button></div></div>
   <div class="camp"><span class="lbl">Curățenie</span><div class="chipuri" style="margin:0"><button id="psCurata">Șterge elementele terminate din toate listele</button></div><div id="psConfirm" hidden class="confirm" style="margin-top:8px"></div></div>
   <div class="p-jos"><button class="btn" id="psSalveaza">Gata</button></div>
@@ -1457,7 +1499,7 @@ function eLiber(d){ const p=perioadaLa(d); return !!(p&&p.liber); }
 function etichetaPerioada(d,anterior){ const p=perioadaLa(d); if(!p) return ""; if(p.liber) return (d===p.de||!anterior||perioadaLa(anterior)!==p)?'<div class="per" title="'+esc(p.nume)+'">'+esc(p.nume)+'</div>':""; return d===p.de?'<div class="per start" title="'+esc(p.nume)+'">'+esc(p.nume)+'</div>':""; }
 function oreSaptamana(mid){ let n=0; (stare.orar?stare.orar.zile:[]).forEach(z=>z.forEach(c=>{ if(c.m===mid) n+=c.n||1; })); return n; }
 
-const PANOURI=["pElement","pEveniment","pLista","pSetari","pMaterie"];
+const PANOURI=["pElement","pEveniment","pLista","pSetari","pMaterie","pAsistent"];
 const EVENIMENT="__ev";
 function minute(s){ const p=String(s||"0:00").split(":"); return (+p[0]||0)*60+(+p[1]||0); }
 function oraText(m){ m=Math.max(0,Math.min(1439,Math.round(m))); return Math.floor(m/60)+":"+String(m%60).padStart(2,"0"); }
@@ -1710,6 +1752,8 @@ function migreaza(){
   if(!stare.nav||!Array.isArray(stare.nav.ordine)||!Array.isArray(stare.nav.ascunse)) stare.nav={ordine:NAV_STD.slice(),ascunse:[]};
   stare.liste.sort((a,b)=>a.ordine-b.ordine); renumeroteazaListe();
   migreazaNote(); migreazaStare();
+  stare.catalog=Object.assign({leg:{},vazut:null},eObiect(stare.catalog)?stare.catalog:{}); if(!eObiect(stare.catalog.leg)) stare.catalog.leg={};
+  stare.asistent=Object.assign({model:"rapid",limita:2,note:true,stari:false,despre:""},eObiect(stare.asistent)?stare.asistent:{});
   stare.elemente.forEach(e=>{
     if(e.materie===undefined) e.materie=null; if(e.lucru===undefined) e.lucru=null;
     e.subpasi=(e.subpasi||[]).map(s=>Object.assign({lucru:null,durata:0,gataLa:null},s));
@@ -2220,7 +2264,7 @@ function legaIntrare(){
 }
 function deseneazaAzi(){
   const h=azi(), a=elementeAzi(), zi=ziSapt(h);
-  let out='<div class="cap"><h2>Azi</h2><span class="nr">'+textDataLung(h)+'</span></div>';
+  let out='<div class="cap"><h2>Azi</h2><span class="nr">'+textDataLung(h)+'</span>'+(asMerge()&&!mobil()&&ctx.main?'<div class="optiuni"><button type="button" id="azAsist" title="Tasta I deschide asistentul">Organizează-mi ziua</button></div>':'')+'</div>';
   const ore=(stare.orar.zile[zi]||[]).slice().sort((x,y)=>x.s-y.s);
   const acum=new Date(), minAcum=acum.getHours()*60+acum.getMinutes();
   const perAzi=perioadaLa(h), libAzi=!!(perAzi&&perAzi.liber);
@@ -2240,9 +2284,9 @@ function deseneazaAzi(){
   out+=grupHtml("Planificat pentru azi",a.plan.length?randuri(a.plan,{aratLista:true,ascundeLucru:true,ora:h}):'<div class="gol">Nimic ales pentru azi. '+(mobil()?"Trage un rând spre stânga, în Urmează sau în liste, ca să-l pui pe azi.":"Alege din Urmează sau din liste cu „Lucrez azi” (tasta L), sau împarte un plan pe zile.")+'</div>',{nr:a.plan.length,act:libere?'<button type="button" class="cap-b" data-aseaza title="Tasta Z">'+(libere===a.plan.length+a.dupa.length?'așază pe ore':'așază ce a rămas')+'</button>':''});
   if(a.termen.length){ const r=a.termen.filter(e=>e.data<h), t=a.termen.filter(e=>e.data===h); if(r.length) out+=grupHtml("Restante",r.map(e=>randElement(e,{aratLista:true,ora:h})).join(""),{nr:r.length,rosu:true}); if(t.length) out+=grupHtml("Termen azi",t.map(e=>randElement(e,{aratLista:true,ora:h})).join(""),{nr:t.length}); }
   out+=sectiuneGata(a.gata,"azi",{titlu:"Terminate azi",aratLista:true,ora:h});
-  out+=taste('<span><kbd>Alt</kbd>+<kbd>↑↓</kbd>ordinea de azi, sau ora cu 15m</span><span><kbd>C</kbd>cum a fost ziua</span>');
+  out+=taste('<span><kbd>Alt</kbd>+<kbd>↑↓</kbd>ordinea de azi, sau ora cu 15m</span><span><kbd>C</kbd>cum a fost ziua</span>'+(asMerge()?'<span><kbd>I</kbd>asistentul</span>':''));
   termina(out);
-  legaRapid(null,{lucruAzi:true}); legaAcum(); legaNoteAzi(); legaStareAzi(); legaIntrare();
+  legaRapid(null,{lucruAzi:true}); legaAcum(); legaNoteAzi(); legaStareAzi(); legaIntrare(); if($("azAsist")) $("azAsist").onclick=()=>deschideAsist(AS_IDEI[0]);
 }
 function deseneazaUrmeaza(){
   const h=azi();
@@ -2334,6 +2378,7 @@ function rezultat(e){ return Object.assign({astept:null,efort:null,nota:null,far
 function toateNotele(an){
   const r=stare.note.map(n=>({id:n.id,n:n,materie:materie(n.materie)?n.materie:null,nota:n.nota,data:n.data,fel:n.fel,titlu:n.titlu||"",notita:n.notita||"",astept:n.astept||null,efort:n.efort||null}));
   stare.elemente.forEach(e=>{ const z=e.rez; if(z&&z.nota) r.push({id:e.id,e:e,materie:materie(e.materie)?e.materie:null,nota:z.nota,data:e.data||e.terminat||e.creat||azi(),fel:"test",titlu:e.titlu,notita:z.notita||"",astept:z.astept||null,efort:z.efort||null}); });
+  if(catalog.d) imbinaCatalog(r);
   return r.filter(x=>an===undefined||anScolar(x.data)===an).sort((a,b)=>a.data<b.data?-1:a.data>b.data?1:0);
 }
 function medie(N){ const n=N.length; if(!n) return null; const s=N.reduce((a,x)=>a+Math.round(x.nota*100),0); return {n:n,s:s,x:Math.round(s/n),r:Math.floor((2*s+100*n)/(200*n))}; }
@@ -2391,10 +2436,10 @@ function deschidePurtare(b){
   deschidePop(b,"[data-purt]",'<div class="pop-t"><b>Nota la purtare</b> intră și ea în media generală.</div><div class="nt-c">'+[10,9,8,7,6,5].map(n=>'<button type="button" data-n="'+n+'" aria-pressed="'+(n===purtarea())+'">'+n+'</button>').join("")+'</div>',el=>{ el.querySelectorAll("[data-n]").forEach(x=>x.onclick=()=>{ stare.purtare=+x.dataset.n; inchidePop(); salveaza(); deseneaza(); }); const a=el.querySelector('[aria-pressed="true"]')||el.querySelector("button"); if(!mobil()) a.focus(); });
 }
 function randNota(x,cuMat){
-  const m=x.materie?materie(x.materie):null, p=[x.titlu||cuMat?felText(x.fel):"",x.astept?"credeai "+textNota(x.astept):"",x.efort?"efort "+EFORT[x.efort]:"",x.notita?"„"+x.notita+"”":""].filter(Boolean);
+  const m=x.materie?materie(x.materie):null, p=[x.titlu||cuMat?felText(x.fel):"",x.astept?"credeai "+textNota(x.astept):"",x.efort?"efort "+EFORT[x.efort]:"",x.notita?"„"+x.notita+"”":"",x.c?"din catalog":"",x.inca?"încă nu e în catalog":""].filter(Boolean);
   return '<button type="button" class="nt-r" data-nota="'+esc(x.id)+'"><b>'+textNota(x.nota)+'</b><span><span class="n">'+esc(cuMat?(m?m.nume:"Fără materie"):x.titlu||mare(felText(x.fel)||"notă"))+'</span>'+(p.length||(cuMat&&x.titlu)?'<small>'+esc((cuMat&&x.titlu?[x.titlu]:[]).concat(p).join(", "))+'</small>':'')+'</span><span class="d">'+esc(textData(x.data))+'</span></button>';
 }
-function deschideOrice(x,b){ if(x.e) deschideElement(x.e.id); else deschideNota(b,'[data-nota="'+x.id+'"]',{id:x.id}); }
+function deschideOrice(x,b){ if(x.c) deschideCat(b,x); else if(x.e) deschideElement(x.e.id); else deschideNota(b,'[data-nota="'+x.id+'"]',{id:x.id}); }
 function fereTaste(c){ c.addEventListener("keydown",ev=>{ if(ev.target.tagName==="BUTTON"&&(ev.key==="Enter"||ev.key===" ")) ev.stopPropagation(); }); }
 function graficNote(cont,N){
   if(!cont) return; const cuA=N.some(x=>x.astept), v=N.map(x=>x.nota).concat(N.map(x=>x.astept||10)), lo=Math.max(1,Math.min(5,Math.floor(Math.min.apply(null,v)))), zi=x=>{ const d=dinYmd(x.data); return d.getDate()+" "+LUNI_SCURT[d.getMonth()]; };
@@ -2415,6 +2460,7 @@ function statNoteHtml(){
   h+='<div class="nt-cif"><div><span>Media generală</span><b>'+(G?sutimi(G.g):"–")+'</b><small>'+(G?(G.p?'cu <button type="button" data-purt>purtarea '+G.p+'</button>, ':"")+sutimi(G.x)+" fără rotunjirea pe materii":"pune materia la note")+'</small></div><div><span>Note</span><b>'+N.length+'</b><small>'+(G?"la "+cateN(G.M.length,"materii"):"")+'</small></div><div><span>Față de cât credeai</span><b>'+(D.length<MIN_CONCL?"–":dif?(dif>0?"+":"−")+zec(Math.abs(dif)):"0")+'</b><small>'+(D.length<MIN_CONCL?"mai trebuie "+cateN(MIN_CONCL-D.length,"teste")+" la care pui cât crezi că iei":dif?"de obicei iei cu "+zec(Math.abs(dif))+(dif>0?" mai mult":" mai puțin")+" decât crezi":"de obicei iei cam cât crezi")+'</small></div></div>';
   if(G) h+=grupHtml("Pe materii",G.M.map(x=>{ const L=N.filter(y=>y.materie===x.m.id), t=tendinta(L); return '<button type="button" class="nt-m" data-m="'+x.m.id+'" style="--lc:var(--c-'+x.m.culoare+')"><i></i><span class="n">'+esc(x.m.nume)+'<small>'+cateN(x.q.n,"note")+'</small></span><span class="u">'+(L.length>6?"… ":"")+L.slice(-6).map(y=>textNota(y.nota)).join(" ")+'</span><span class="t'+(t==="coboară"?" jos":"")+'">'+t+'</span><span class="md"><b>'+x.q.r+'</b><small>'+sutimi(x.q.x)+'</small></span></button>'; }).join("")+(stare.materii.length>G.M.length?'<p class="nt-ln nota-mica">Fără note: '+stare.materii.filter(m=>!G.M.some(x=>x.m===m)).map(m=>esc(m.nume)).join(", ")+'.</p>':''),{nr:G.M.length});
   if(N.length>1) h+=grupHtml(N.length>30?"Ultimele 30 de note, în timp":"Notele în timp",'<div class="nt-g" id="ntGraf"></div>');
+  if(catalog.d&&an===(catalog.d.an||anScolar(azi()))) h+='<p class="nota-mica" style="margin:12px 0 0">Include notele din catalog, citit '+esc(textCand(catalog.ts))+'.</p>';
   h+=grupHtml("Efort și note",efortHtml(N));
   const R=N.slice().reverse(), c=noteTot||R.length<=7?R.length:5;
   return h+grupHtml("Ultimele note",R.slice(0,c).map(x=>randNota(x,true)).join("")+(R.length>7?'<button type="button" class="gata-mai" id="ntMai">'+(noteTot?"Mai puține":"Încă "+(R.length-c))+'</button>':''),{nr:N.length});
@@ -2460,11 +2506,12 @@ function intrebareBruta(){
 }
 function cipuri(k,l,v,et){ return '<span class="nt-c">'+l.map(n=>'<button type="button" data-'+k+'="'+n+'" aria-pressed="'+(n===v)+'">'+(et?et[n]:n)+'</button>').join("")+'</span>'; }
 function noteAziHtml(){
-  if(!ctx.main) return ""; const q=intrebareNota(); if(!q) return ""; const e=q.e, z=rezultat(e), cap=(t,x)=>'<div class="acum-bara nt-int'+(q.cum?" cum":"")+'" data-id="'+e.id+'"><span class="ab-t">'+t+' <button type="button" class="nt-lg" data-vezi>'+esc(numeTest(e))+'</button>?<small id="ntaMsg">'+esc((e.materie&&materie(e.materie)?e.titlu+", ":"")+textData(e.data))+'</small></span>'+x+'</div>';
+  if(!ctx.main) return ""; const nc=noutatiCatalog(); if(nc.length) return catAziHtml(nc); const q=intrebareNota(); if(!q) return ""; const e=q.e, z=rezultat(e), cap=(t,x)=>'<div class="acum-bara nt-int'+(q.cum?" cum":"")+'" data-id="'+e.id+'"><span class="ab-t">'+t+' <button type="button" class="nt-lg" data-vezi>'+esc(numeTest(e))+'</button>?<small id="ntaMsg">'+esc((e.materie&&materie(e.materie)?e.titlu+", ":"")+textData(e.data))+'</small></span>'+x+'</div>';
   if(q.cum) return cap("Cum a fost la",'<button type="button" class="nt-lk" data-sar>Nu acum</button><span class="nt-q">Cât crezi că iei?'+cipuri("a",[5,6,7,8,9,10],z.astept)+'</span><span class="nt-q">Efort'+cipuri("e",[1,2,3,4,5],z.efort,EFORT)+'</span>');
   return cap("Ai aflat nota la",'<span class="ab-a"><input type="text" id="ntaIn" inputmode="decimal" placeholder="nota" autocomplete="off" aria-label="Nota"><button type="button" class="btn mic" data-pune>Pune</button></span><span class="ab-a"><button type="button" class="btn mic sec" data-inca>Încă nu</button><button type="button" class="btn mic sec" data-fara>Nu se dă notă</button></span>');
 }
 function legaNoteAzi(){
+  if(legaCatAzi()) return;
   const c=$("noteAzi"), b=c&&c.querySelector(".nt-int"); if(!b) return; const id=b.dataset.id, q=x=>b.querySelector(x), nume=numeTest(element(id)); fereTaste(b);
   const alege=(k,x,ev)=>{ const e=element(id), z=rezultat(e), n=+x.dataset[k==="astept"?"a":"e"], v=z[k]===n?null:n, y=Object.assign({},z,{[k]:v}), tot=y.astept&&y.efort; puneRez(id,{[k]:v},tot?nume+": crezi că iei "+textNota(y.astept)+", efort "+EFORT[y.efort]+". Te întreb de notă peste câteva zile.":"",true); if(ev.detail===0&&!tot){ const f=$("noteAzi").querySelector(v===null?"[data-"+(k==="astept"?"a":"e")+'="'+n+'"]':k==="astept"?'[data-e="3"]':'[data-a="8"]'); if(f) f.focus(); } };
   b.querySelectorAll("[data-a]").forEach(x=>x.onclick=ev=>alege("astept",x,ev)); b.querySelectorAll("[data-e]").forEach(x=>x.onclick=ev=>alege("efort",x,ev)); q("[data-vezi]").onclick=()=>deschideElement(id);
@@ -2671,8 +2718,8 @@ function migreazaStare(){
 }
 function deseneazaStat(){
   const n=statNoteHtml(), z=statStareHtml();
-  termina('<div class="cap"><h2>Statistici</h2></div><div id="statNote">'+n+'</div><div id="statStare">'+z+'</div>'+(n||z?'':'<div class="gol">Încă nu e nimic de arătat.</div>')+taste(''));
-  legaStatNote(); legaStatStare();
+  termina('<div class="cap"><h2>Statistici</h2></div><div id="statNote">'+n+'</div><div id="statAbs">'+absHtml()+'</div><div id="statStare">'+z+'</div>'+(n||z?'':'<div class="gol">Încă nu e nimic de arătat.</div>')+taste(''));
+  legaStatNote(); legaStatStare(); $("statAbs").querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>mergiLa({tip:"materie",id:b.dataset.m})); fereTaste($("statAbs"));
 }
 function deseneazaMaterie(){
   const m=materie(vedere.id); if(!m){ return mergiLa({tip:"materii"}); }
@@ -2687,7 +2734,7 @@ function deseneazaMaterie(){
   if(!active.length) out+='<div class="gol">Nimic de făcut la '+esc(m.nume)+'.</div>';
   if(teste.length) out+=grupHtml("Teste",teste.map(e=>randElement(e,{aratLista:false,ascundeMaterie:true})).join(""),{nr:teste.length,rosu:true});
   if(rest.length) grupeazaPeTermen(rest).forEach(g=>{ out+=grupHtml(g.titlu,g.el.map(e=>randElement(e,{aratLista:true,ascundeMaterie:true})).join(""),{nr:g.el.length,rosu:g.rosu}); });
-  out+=noteMaterieHtml(m);
+  out+=noteMaterieHtml(m)+absMaterieHtml(m);
   out+=sectiuneGata(gata,"m:"+m.id,{aratLista:true,ascundeMaterie:true});
   out+=taste('');
   termina(out);
@@ -3114,6 +3161,7 @@ function deseneazaPanouElement(){
   $("peNotaCamp").hidden=!areCamp(l,"notite");
   $("peNota").value=e.notite||""; inaltimeAuto($("peNota")); deseneazaLinkuri();
   $("peCreat").textContent="creat "+textData(e.creat);
+  aratGc(); $("peIntreaba").hidden=e.gata||!asMerge();
 }
 let pasSec=null, secEdit=null;
 function sectiune(e,id){ return id?(e.sectiuni||[]).find(x=>x.id===id)||null:null; }
@@ -3505,6 +3553,8 @@ function optiuniPentru(tinta){
     if(areCamp(l,"materie")&&stare.materii.length) o.push({text:"Materie",sub:()=>[{text:"— fără —",actiune:()=>{ e.materie=null; salveaza(); deseneaza(); }}].concat(stare.materii.map(m=>({text:m.nume,actiune:()=>{ e.materie=m.id; if(!e.data&&areCamp(l,"data")) e.data=urmatoareaOra(m.id,azi()); salveaza(); deseneaza(); }})))});
     if(stare.liste.length>1) o.push({text:"Mută în",sub:()=>stare.liste.filter(x=>x.id!==e.lista).map(x=>({text:x.nume,actiune:()=>mutaInLista(e.id,x.id)}))});
     if(l&&l.sortare==="manual"&&vedere.tip==="lista"){ o.push({text:"Mută mai sus",actiune:()=>mutaManual(e.id,-1)}); o.push({text:"Mută mai jos",actiune:()=>mutaManual(e.id,1)}); }
+    o.push({text:inGoogle(e)?"Scoate din Google Calendar":"Arată în Google Calendar",actiune:()=>puneGc(e.id,false,!inGoogle(e))});
+    if(!e.gata&&asMerge()) o.push({text:"Întreabă asistentul",actiune:()=>intreabaDespre(e.id)});
     o.push({text:"Duplică",actiune:()=>duplica(e.id)});
     if(!e.gata) o.push({text:"Fă-l eveniment",actiune:()=>inEveniment(e.id)});
     o.push("-"); o.push({text:"Șterge",rau:true,actiune:()=>stergeElement(e.id)});
@@ -3775,7 +3825,7 @@ function deschideSetari(){
   $("psLat").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",(+b.dataset.n===1)===!stare.panouAscuns?"true":"false"));
   $("psNav").innerHTML=NAV_STD.filter(v=>v!=="-").map(v=>'<label><input type="checkbox" data-v="'+v+'"'+(stare.nav.ascunse.includes(v)?"":" checked")+'> '+esc($("navSus").querySelector('[data-v="'+v+'"] .nume').textContent)+'</label>').join("");
   $("psNav").querySelectorAll("input").forEach(i=>i.onchange=()=>comutaNav(i.dataset.v,i.checked));
-  deseneazaSyncSetari(); deseneazaAnSetari(); deseneazaZiSetari(); deseneazaRemSetari(); deseneazaLocuri(); $("psGesturi").checked=dispozitiv.gesturi!==false;
+  deseneazaSyncSetari(); deseneazaAnSetari(); deseneazaZiSetari(); deseneazaRemSetari(); deseneazaLocuri(); deseneazaCatalogSetari(); deseneazaAsistSetari(); $("psGesturi").checked=dispozitiv.gesturi!==false;
   flux=null; deseneazaGoogle(); if(mobil()) $("pSetari").scrollTop=0; else $("psNume").focus();
 }
 function aplicaTema(){
@@ -3878,6 +3928,7 @@ document.addEventListener("keydown",ev=>{
     if(k==="m"){ mergiLa({tip:"materii"}); return; }
     if(k==="c"){ ev.preventDefault(); noteazaAzi(); return; }
     if(k==="z"){ ev.preventDefault(); aseazaZiua(); return; }
+    if(k==="i"&&syncActiv()){ ev.preventDefault(); deschideAsist(); return; }
     if(k==="e"){ ev.preventDefault(); deschideEvenimentNou(); return; }
   }
   const r=randuriVizibile(); if(!r.length&&k!=="n") return;
@@ -3970,7 +4021,7 @@ async function push(){
   try{
     agendaAcum=agenda(); const trimis=JSON.stringify(stare);
     const r=await cerere("PUT",{data:stare,baza:forta?null:sync.serverTs,agenda:agendaAcum,locuri:agendaLocuri(),azi:pentruWidget()});
-    if(r.status===200){ sync.serverTs=r.j.ts; if(v===versiuneLocala) sync.murdar=false; salveazaSync(); pastreazaBaza(trimis); if(nativ()) agendaCurand(); stareSync("sincronizat","ok"); if(!$("pSetari").hidden) deseneazaSyncSetari(); }
+    if(r.status===200){ sync.serverTs=r.j.ts; if(v===versiuneLocala) sync.murdar=false; salveazaSync(); pastreazaBaza(trimis); if(nativ()) agendaCurand(); stareSync("sincronizat","ok"); googDaca(); if(!$("pSetari").hidden) deseneazaSyncSetari(); }
     else if(r.status===409){ syncInZbor=false; imbinaServer(r.j); return; }
     else if(r.status===401){ stareSync("cheie greșită","rau"); }
     else { stareSync("eroare server","rau"); reincearca(); }
@@ -4002,14 +4053,14 @@ function aplicaServer(r){
   stareSync("sincronizat","ok");
 }
 function deseneazaSyncSetari(){
-  const c=$("psSync"), leg=String(syncActiv()); if(c.dataset.leg!==leg){ c.dataset.leg=leg; deseneazaGoogle(); }
+  const c=$("psSync"), leg=String(syncActiv()); if(c.dataset.leg!==leg){ c.dataset.leg=leg; deseneazaGoogle(); deseneazaCatalogSetari(); deseneazaAsistSetari(); aratAsist(); }
   if(syncActiv()){
     let host=sync.url; try{ host=new URL(sync.url).host; }catch(e){}
     c.innerHTML='<p class="nota-mica" style="margin:0 0 8px">Conectat la <b>'+esc(host)+'</b>. Ultima salvare pe server: '+esc(textCand(sync.serverTs))+'.</p><div class="chipuri" style="margin:0"><button type="button" id="psCod">Conectează un telefon</button><button type="button" id="psSyncAcum">Sincronizează acum</button><button type="button" id="psSyncOff">Deconectează</button><button type="button" id="psSyncSterge">Șterge de pe dispozitivul ăsta</button></div><div class="sfat-mic" id="psSyncIesi" hidden>Pe server rămâne tot. De aici dispar datele și cheia. <button type="button" id="psSyncDa">Șterge</button> <button type="button" id="psSyncNu">Renunț</button></div><div class="cod-tel" id="psCodZona" hidden></div>';
     $("psCod").onclick=codNou; aratCod();
     $("psSyncSterge").onclick=()=>{ $("psSyncIesi").hidden=false; $("psSyncDa").focus(); }; $("psSyncNu").onclick=()=>{ $("psSyncIesi").hidden=true; }; $("psSyncDa").onclick=stergeDeAici;
     $("psSyncAcum").onclick=async()=>{ if(sync.murdar) await push(); else await pull(); deseneazaSyncSetari(); };
-    $("psSyncOff").onclick=()=>{ if(dispozitiv.abonat) opresteNotificari(); sync.cheie=""; sync.serverTs=0; sync.murdar=false; salveazaSync(); stareSync(""); golesteGcal(); deseneazaSyncSetari(); };
+    $("psSyncOff").onclick=()=>{ if(dispozitiv.abonat) opresteNotificari(); sync.cheie=""; sync.serverTs=0; sync.murdar=false; salveazaSync(); stareSync(""); golesteGcal(); golesteCatalog(); golesteGoog(); asSterge(); deseneazaSyncSetari(); };
     return;
   }
   c.innerHTML='<p class="nota-mica" style="margin:0 0 8px">Ca să ai aceleași date pe orice device. Pui cheia din Vercel (CAIET_CHEIE) sau codul de 6 cifre dat de „Conectează un telefon” pe dispozitivul unde merge.</p><input type="text" id="psSyncUrl" placeholder="https://numele-tau.vercel.app/api/caiet" autocomplete="off" value="'+esc(sync.url)+'" style="margin-bottom:6px"><input type="text" id="psSyncCheie" placeholder="Cheia sau codul" autocomplete="off" autocapitalize="off" spellcheck="false" style="width:100%;padding:7px 9px;border:1px solid var(--rule);background:var(--sheet)"><div class="chipuri"><button type="button" id="psSyncCon">Conectează</button></div><div class="sfat-mic" id="psSyncMsg" hidden></div>';
@@ -4020,7 +4071,7 @@ function deseneazaSyncSetari(){
 async function stergeDeAici(){
   if(sync.murdar){ await push(); if(sync.murdar){ arataToast("Ultimele modificări n-au ajuns pe server, așa că n-am șters nimic. Mai încearcă o dată."); return; } }
   await opresteNotificari(); clearTimeout(salvareTimer); clearTimeout(agTimer); faraSalvare=true;
-  [CHEIE,SYNC,BAZA,CHEIE_DEV,CHEIE_G].forEach(k=>{ try{ localStorage.removeItem(k); }catch(e){} });
+  [CHEIE,SYNC,BAZA,CHEIE_DEV,CHEIE_G,CHEIE_C,CHEIE_GO,CHEIE_A].forEach(k=>{ try{ localStorage.removeItem(k); }catch(e){} });
   const n=nativ(); if(n){ try{ n.cont("",""); n.agenda("[]",Date.now()); n.locuri("[]"); if(n.azi) n.azi("[]"); }catch(e){} }
   location.reload();
 }
@@ -4034,7 +4085,7 @@ async function conecteaza(url,cheie,spune){
   let r; try{ r=await cerere("GET",null,cfg); }catch(e){ spune(deAici?"Serverul nu răspunde. Verifică internetul.":"Serverul nu răspunde. Verifică adresa (trebuie să se termine în /api/caiet)."); return; }
   if(r.status===401){ spune("Cheie greșită."); return; }
   if(r.status!==200){ spune((r.j&&r.j.eroare)||("Serverul a răspuns cu eroarea "+r.status+".")); return; }
-  const gata=()=>{ sync.url=url; sync.cheie=cheie; salveazaSync(); contNativ(); flux=null; citesteGcal(); if(!dispozitiv.oprit) aboneaza().then(()=>{ if(!$("pSetari").hidden) deseneazaRemSetari(); }); };
+  const gata=()=>{ sync.url=url; sync.cheie=cheie; salveazaSync(); contNativ(); flux=null; citesteGcal(); citesteCatalog().then(()=>inceputCatalog()); citesteGoog(); asVerifica(); aratAsist(); if(!dispozitiv.oprit) aboneaza().then(()=>{ if(!$("pSetari").hidden) deseneazaRemSetari(); }); };
   if(r.j&&r.j.data&&caietGol()){ gata(); aplicaServer(r.j); arataToast("Conectat. Caietul tău e aici."); return; }
   if(r.j&&r.j.data){
     const n=(r.j.data.elemente||[]).length;
@@ -4342,7 +4393,7 @@ function deseneazaPanouEv(faraTitlu){
   $("pvLoc").value=v.loc||""; deseneazaRep(v);
   deseneazaCulori("pvCulori",()=>v.culoare,c=>{ v.culoare=c; salveazaEv(); });
   $("pvNota").value=v.notite||""; inaltimeAuto($("pvNota"));
-  $("pvSalveaza").hidden=!nou; $("pvSterge").hidden=nou; $("pvCreat").textContent=nou?"":"creat "+textData(v.creat);
+  $("pvSalveaza").hidden=!nou; $("pvSterge").hidden=nou; $("pvCreat").textContent=nou?"":"creat "+textData(v.creat); aratGc();
 }
 function aplicaTextEv(){
   const v=evCiorna, pr=$("pvPrev"); if(!v){ pr.hidden=true; return null; }
@@ -4430,6 +4481,7 @@ function optiuniEveniment(id){
     {text:"Deschide",actiune:()=>deschideEveniment(id)},
     {text:"Mută",sub:()=>[["Azi",azi()],["Mâine",plus(azi(),1)],["Peste o săptămână",plus(v.data,7)]].map(o=>({text:o[0],actiune:()=>mutaEv(id,o[1])}))},
     {text:"Ce fac după…",actiune:()=>{ deschideEveniment(id); $("pvDupaIn").focus(); }},
+    {text:inGoogle(bazaEv(v),true)?"Scoate din Google Calendar":"Arată în Google Calendar",actiune:()=>puneGc(id,true,!inGoogle(bazaEv(v),true))},
   ].concat(v.rep?[]:[{text:"Copiază peste o săptămână",actiune:()=>duplicaEv(id)}],[
     "-",{text:"Șterge",rau:true,actiune:()=>stergeEveniment(id)}
   ]);
@@ -4611,7 +4663,7 @@ function deschideGoogle(v){
 function nuSeTrage(ev){
   const x=ev.clientX, y=ev.clientY, gata=e=>{ document.removeEventListener("pointerup",gata); if(Math.hypot(e.clientX-x,e.clientY-y)<6) return; inghiteClic=true; setTimeout(()=>{ inghiteClic=false; },0); arataToast("E din Google Calendar. Îl muți de acolo."); }; document.addEventListener("pointerup",gata);
 }
-function deseneazaGoogle(){ deseneazaGcalSetari(); deseneazaFlux(); }
+function deseneazaGoogle(){ deseneazaGcalSetari(); deseneazaGoogleSetari(); deseneazaFlux(); }
 function deseneazaGcalSetari(mesaj){
   const c=$("psGcal"), G=gcal, da=G.conectat&&syncActiv(); if(!c) return;
   if(!syncActiv()){ c.innerHTML='<p class="nota-mica" style="margin:0">Evenimentele tale din Google Calendar pot apărea și aici. Întâi conectează sincronizarea, mai sus.</p>'; return; }
@@ -5388,9 +5440,349 @@ $("qaAdauga").addEventListener("pointerdown",ev=>ev.preventDefault());
 $("qaAdauga").onclick=adaugaQa;
 $("qaInchide").onclick=inchideQa;
 $("fab").onclick=deschideQa;
+const CHEIE_C="caiet-catalog", CUV_FARA=/^(si|de|la|in|limba|literatura|clasa)$/, CAT_ZILE=21, CAT_TEST=45, ABS_PURT=20, ABS_BURSA=10;
+let catalog={la:0,ts:0,conectat:null,sursa:null,d:null,site:null,eroare:""}, catCere=null, catMem=null, catCod=null, catForm=null;
+function incarcaCatalog(){ try{ const c=JSON.parse(localStorage.getItem(CHEIE_C)||"null"); if(eObiect(c)) catalog=Object.assign(catalog,c); }catch(e){} }
+function citesteCatalog(acum){
+  if(!syncActiv()) return Promise.resolve(false); if(catCere) return catCere;
+  catCere=(async()=>{ let r=null; try{ r=await cerereLa("catalog"+(acum?"?acum=1":"")); }catch(e){} catCere=null; if(!r||r.status!==200||!r.j||!syncActiv()||faraSalvare) return false; puneCatalog(r.j); return true; })(); return catCere;
+}
+function puneCatalog(j){
+  const v=JSON.stringify(catalog.d); catalog={la:Date.now(),ts:j.ts||0,conectat:!!j.conectat,sursa:j.sursa||null,d:j.d||null,site:j.site||null,eroare:j.eroare||""}; if(j.cod!==undefined) catCod=j.cod;
+  try{ localStorage.setItem(CHEIE_C,JSON.stringify(catalog)); }catch(e){}
+  if(v!==JSON.stringify(catalog.d)){ inceputCatalog(); deseneazaCandPoti(); } if(!$("pSetari").hidden) deseneazaCatalogSetari();
+}
+function golesteCatalog(){ catalog={la:0,ts:0,conectat:null,sursa:null,d:null,site:null,eroare:""}; catCod=null; catForm=null; try{ localStorage.removeItem(CHEIE_C); }catch(e){} }
+function inceputCatalog(){ if(!catalog.d||stare.catalog.vazut||!sync.serverTs) return; const V={}; noteCatalog().forEach(c=>{ V[c.k]=1; }); stare.catalog.vazut=V; salveaza(); }
+function catalogDaca(ms){ if(document.visibilityState==="visible"&&syncActiv()&&Date.now()-catalog.la>=(catalog.conectat===false?36e5:ms)) citesteCatalog(); }
+document.addEventListener("visibilitychange",()=>catalogDaca(3e5)); setInterval(()=>catalogDaca(12e5),60000);
+function cuvCat(s){ return norm(s).replace(/[^a-z0-9]+/g," ").trim().split(" ").filter(w=>w&&!CUV_FARA.test(w)); }
+function scorNume(a,b){ if(!a.length||!b.length) return 0; const l=b.slice(); let n=0; a.forEach(x=>{ const i=l.findIndex(y=>y===x||(Math.min(x.length,y.length)>1&&(x.indexOf(y)===0||y.indexOf(x)===0))); if(i>=0){ l.splice(i,1); n++; } }); return 2*n/(a.length+b.length); }
+function legaturiCat(){
+  const D=catalog.d, leg=stare.catalog.leg, s=catalog.ts+JSON.stringify([stare.materii.map(m=>[m.id,m.nume,m.aliasuri]),leg]); if(!D) return {}; if(catMem&&catMem.s===s) return catMem.r;
+  const r={}, luate=new Set(), P=[];
+  D.materii.forEach(c=>{ const k=norm(c.n); if(k in leg){ r[k]=materie(leg[k])?leg[k]:null; if(r[k]) luate.add(r[k]); } else if(/^purtare/.test(k)) r[k]=null; });
+  D.materii.forEach(c=>{ const k=norm(c.n); if(k in r) return; const a=cuvCat(c.n); stare.materii.forEach(m=>{ const q=Math.max.apply(null,[m.nume].concat(m.aliasuri||[]).map(x=>scorNume(a,cuvCat(x)))); if(q>=.6) P.push({k:k,m:m.id,q:q}); }); });
+  P.sort((a,b)=>b.q-a.q).forEach(p=>{ if(!(p.k in r)&&!luate.has(p.m)){ r[p.k]=p.m; luate.add(p.m); } });
+  D.materii.forEach(c=>{ const k=norm(c.n); if(!(k in r)) r[k]=null; }); catMem={s:s,r:r}; return r;
+}
+function noteCatalog(){
+  if(!catalog.d) return []; const L=legaturiCat(), r=[];
+  catalog.d.materii.forEach(c=>{ const k=norm(c.n), nr={}; if(/^purtare/.test(k)) return; c.note.forEach(x=>{ const b=k+"|"+(x.d||"")+"|"+x.v, n=nr[b]=(nr[b]||0)+1; r.push({k:n>1?b+"|"+n:b,materie:L[k]||null,nota:x.v,data:x.d||ymd(new Date(catalog.d.citit))}); }); });
+  return r;
+}
+function imbinaCatalog(r){
+  const C=noteCatalog(), fol=new Set(), cu=new Set(Object.values(legaturiCat()).filter(Boolean)), an=catalog.d.an||anScolar(azi()), P=[], pune=(x,c)=>{ x.cat=c.k; fol.add(c.k); };
+  r.forEach(x=>{ const k=x.e?x.e.rez.cat:x.n.cat, c=k&&!fol.has(k)?C.find(y=>y.k===k&&y.nota===x.nota):null; if(c) pune(x,c); });
+  r.forEach(x=>{ if(!x.cat&&x.materie) C.forEach(c=>{ if(!fol.has(c.k)&&c.materie===x.materie&&c.nota===x.nota){ const d=Math.abs(distZile(x.data,c.data)); if(d<=CAT_ZILE) P.push({x:x,c:c,d:d}); } }); });
+  P.sort((a,b)=>a.d-b.d).forEach(p=>{ if(!p.x.cat&&!fol.has(p.c.k)) pune(p.x,p.c); });
+  r.forEach(x=>{ if(!x.cat&&cu.has(x.materie)&&anScolar(x.data)===an) x.inca=true; });
+  C.forEach(c=>{ if(c.materie&&!fol.has(c.k)) r.push({id:"c:"+c.k,c:c,cat:c.k,materie:c.materie,nota:c.nota,data:c.data,fel:"alta",titlu:"",notita:"",astept:null,efort:null}); });
+}
+function testeFaraNota(c){ return stare.elemente.filter(e=>{ const z=rezultat(e); return rol(e)==="test"&&e.materie===c.materie&&!z.nota&&!z.fara&&e.data&&e.data<=plus(c.data,3)&&e.data>=plus(c.data,-CAT_TEST); }).sort((a,b)=>Math.abs(distZile(a.data,c.data))-Math.abs(distZile(b.data,c.data))); }
+function vazutCatalog(l){ const V=stare.catalog.vazut=stare.catalog.vazut||{}; l.forEach(x=>{ V[x.c.k]=1; }); }
+function noutatiCatalog(){ const V=stare.catalog.vazut; if(!V||!catalog.d) return []; const h=plus(azi(),-60); return toateNotele().filter(x=>x.c&&!V[x.c.k]&&x.data>=h).reverse(); }
+function leagaDeTest(id,x){ vazutCatalog([x]); const e=element(id), z=rezultat(e); puneRez(id,{nota:x.nota,fara:false,cat:x.c.k},textNota(x.nota)+" la "+numeTest(e)+(z.astept?", "+fataDe(x.nota,z.astept):"")+"."+mediaText(x.materie,x.data),true); }
+function catAziHtml(L){
+  const x=L[0], t=testeFaraNota(x.c)[0], nota=y=>'<b>'+textNota(y.nota)+' la '+esc(materie(y.materie).nume)+'</b>', bt=(a,txt,sec)=>'<button type="button" class="btn mic'+(sec?' sec':'')+'" data-ca="'+a+'">'+txt+'</button>';
+  const cutie=(t1,mic,b)=>'<div class="acum-bara" id="catNou"'+(t?' data-test="'+t.id+'"':'')+'><span class="ab-t">'+t1+'<small>'+mic+'</small></span><span class="ab-a">'+b+'</span></div>';
+  if(t) return cutie("Notă nouă în catalog: "+nota(x)+". E de la „"+esc(t.titlu)+"”?",esc("nota e din "+textData(x.data)+", testul din "+textData(t.data)),bt("da","Da")+bt("nu","Nu",1));
+  const S=L.filter(y=>!testeFaraNota(y.c).length), m=mediaText(x.materie,x.data).trim();
+  return S.length===1?cutie("Notă nouă în catalog: "+nota(x),esc(textData(x.data)+(m?". "+m:"")),bt("bine","Bine")):cutie(mare(cateN(S.length,"note"))+" noi în catalog: "+insiruie(S.slice(0,6).map(nota))+(S.length>6?" și altele":""),"Au intrat în medii.",bt("bine","Bine"));
+}
+function legaCatAzi(){
+  const c=$("catNou"); if(!c) return false; fereTaste(c); const L=noutatiCatalog(), x=L[0], t=c.dataset.test, gata=l=>{ vazutCatalog(l); salveaza(); deseneaza(); };
+  c.querySelectorAll("[data-ca]").forEach(b=>b.onclick=()=>{ if(!x) return; const a=b.dataset.ca; if(a==="da"&&element(t)) leagaDeTest(t,x); else gata(a==="bine"?L.filter(y=>!testeFaraNota(y.c).length):[x]); }); return true;
+}
+function deschideCat(ancora,x){
+  const T=testeFaraNota(x.c).slice(0,5);
+  deschidePop(ancora,'[data-nota="'+x.id.replace(/"/g,'\\"')+'"]','<div class="pop-t"><b>'+textNota(x.nota)+' la '+esc(materie(x.materie).nume)+'</b>, '+esc(textData(x.data))+'</div><div class="pop-p">Nota e luată din catalog.'+(T.length?' De la ce test e?':'')+'</div>'+T.map(t=>'<button type="button" class="leg cat-t" data-t="'+t.id+'">'+esc(t.titlu)+', '+esc(textData(t.data))+'</button>').join("")+'<div class="pop-j"><button type="button" class="leg" id="ctDet">Pune felul sau o notiță</button></div>',el=>{
+    el.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{ inchidePop(); leagaDeTest(b.dataset.t,x); });
+    el.querySelector("#ctDet").onclick=()=>{ inchidePop(); const n={id:idNou(),materie:x.materie,nota:x.nota,data:x.data,fel:"alta",notita:"",cat:x.c.k}; vazutCatalog([x]); stare.note.push(n); salveaza(); deseneaza(); const b=document.querySelector('[data-nota="'+n.id+'"]'); deschideNota(b||ancora,'[data-nota="'+n.id+'"]',{id:n.id}); };
+  });
+}
+function absente(){
+  const D=catalog.d; if(!D) return null; const L=legaturiCat(), l=azi().slice(0,7);
+  const M=D.materii.filter(c=>c.abs.length).map(c=>({n:c.n,m:materie(L[norm(c.n)])||null,abs:c.abs.slice().sort((a,b)=>a.d<b.d?-1:1),nem:c.abs.filter(a=>!a.m)})).sort((a,b)=>b.nem.length-a.nem.length||b.abs.length-a.abs.length);
+  return {tot:D.abs.tot,mot:D.abs.mot,nem:D.abs.nem,luna:M.reduce((a,x)=>a+x.nem.filter(y=>y.d.slice(0,7)===l).length,0),M:M};
+}
+function oreAn(mid){ const a=anScolar(azi()), o=[0,1,2,3,4].map(z=>(stare.orar.zile[z]||[]).reduce((n,c)=>n+(c.m===mid?c.n||1:0),0)); let n=0; if(!o.some(Boolean)) return 0; for(let d=a+"-09-07",s=(a+1)+"-06-20";d<=s;d=plus(d,1)){ const z=ziSapt(d); if(z<5&&o[z]&&!eLiber(d)) n+=o[z]; } return n; }
+function cateAbs(n){ return n===1?"o absență":cateText(n,"absențe"); }
+function riscMaterie(x){ if(!x.m||x.nem.length<3) return ""; const o=oreAn(x.m.id), p=o?Math.round(x.nem.length/o*100):0; return p>=12?"cam "+p+"% din orele pe un an; la 20% scade purtarea":""; }
+function absHtml(){
+  const A=absente(); if(!A) return ""; const r=ABS_PURT-A.nem%ABS_PURT, sc=Math.floor(A.nem/ABS_PURT);
+  let h='<div class="nt-cif"><div><span>Absențe</span><b>'+A.tot+'</b><small>'+(A.tot?A.mot+" motivate":"niciuna până acum")+'</small></div><div><span>Nemotivate</span><b>'+A.nem+'</b><small>'+(A.luna?A.luna+" luna asta":"niciuna luna asta")+'</small></div><div><span>Până scade purtarea</span><b>'+r+'</b><small>'+(sc?"a scăzut deja cu "+(sc===1?"un punct":sc+" puncte"):"la fiecare "+ABS_PURT+" nemotivate, un punct")+'</small></div></div>';
+  if(A.luna>=ABS_BURSA-3) h+='<p class="nt-ln atentie">'+(A.luna>=ABS_BURSA?"Ai "+ABS_BURSA+" sau mai multe nemotivate luna asta. Dacă ai bursă, pe luna asta nu se dă.":"Ai "+A.luna+" nemotivate luna asta. Dacă ai bursă, la "+ABS_BURSA+" într-o lună nu se mai dă pe luna aia.")+'</p>';
+  h+=A.M.map(x=>{ const k=riscMaterie(x), u=x.abs[x.abs.length-1]; return '<'+(x.m?'button type="button" data-m="'+x.m.id+'"':'div')+' class="nt-m ab-m" style="--lc:var(--c-'+(x.m?x.m.culoare:"grey")+')"><i></i><span class="n">'+esc(x.m?x.m.nume:mare(x.n.toLowerCase()))+'<small'+(k?' class="atentie"':'')+'>'+(k||"ultima "+esc(textData(u.d)))+'</small></span><span class="u">'+(x.nem.length?'<b>'+x.nem.length+'</b> '+(x.nem.length===1?"nemotivată":"nemotivate"):"motivate")+'</span><span class="md">'+x.abs.length+'</span></'+(x.m?"button":"div")+'>'; }).join("");
+  return grupHtml("Absențe",h);
+}
+function absMaterieHtml(m){
+  const A=absente(), l=A?A.M.filter(x=>x.m&&x.m.id===m.id):[]; if(!l.length) return ""; const x={m:m,abs:[].concat(...l.map(y=>y.abs)),nem:[].concat(...l.map(y=>y.nem))}, k=riscMaterie(x), z=y=>{ const d=dinYmd(y.d); return d.getDate()+" "+LUNI_SCURT[d.getMonth()]; };
+  return grupHtml("Absențe",'<p class="nt-ln">'+(x.nem.length?(x.nem.length===1?"O absență nemotivată":mare(cateText(x.nem.length,"absențe"))+" nemotivate")+": "+x.nem.map(z).join(", ")+".":"Toate sunt motivate.")+(x.abs.length>x.nem.length?" Motivate: "+x.abs.filter(y=>y.m).map(z).join(", ")+".":"")+(k?' <span class="atentie">'+mare(k)+'.</span>':'')+'</p>',{nr:x.abs.length});
+}
+function deseneazaCatalogSetari(mesaj){
+  const c=$("psCatalog"), K=catalog; if(!c) return; const rau=mesaj||K.eroare?'<div class="sfat-mic atentie">'+esc(mesaj||K.eroare)+'</div>':'';
+  if(!syncActiv()){ c.innerHTML='<p class="nota-mica" style="margin:0">Notele și absențele din catalogul electronic pot apărea aici. Întâi conectează sincronizarea, mai sus.</p>'; return; }
+  const cere=async(corp,asteapta)=>{ if(asteapta) asteapta.textContent="se verifică…"; let r=null; try{ r=await cerereLa("catalog","POST",corp); }catch(e){} if(!r||r.status!==200||!r.j){ deseneazaCatalogSetari((r&&r.j&&r.j.eroare)||"Serverul nu a răspuns. Mai încearcă o dată."); return false; } if(corp.site) catForm=null; puneCatalog(r.j); deseneazaCatalogSetari(); return true; };
+  const origine=sync.url.replace(/\/api\/caiet\/?$/,""), rand=(id,v,n)=>'<div class="cop-r"><input type="text" id="'+id+'" readonly aria-label="'+n+'" value="'+esc(v)+'"><button type="button" class="btn mic sec" data-cop="'+id+'">Copiază</button></div>';
+  let h="";
+  if(K.d){
+    const L=legaturiCat(), N=K.d.materii.reduce((a,x)=>a+x.note.length,0), lip=K.d.materii.filter(x=>!L[norm(x.n)]&&!/^purtare/.test(norm(x.n))&&x.note.length).length;
+    h+='<p class="nota-mica" style="margin:0 0 8px">Citit '+esc(textCand(K.ts))+(K.site?", din site-ul Catalog+":", de la extensia Catalog+")+': '+cateN(N,"note")+' la '+cateN(K.d.materii.length,"materii")+'.'+(lip?' <b>'+(lip===1?"O materie cu note nu e legată":cateN(lip,"materii")+" cu note nu sunt legate")+'.</b>':'')+'</p>'+rau+'<div class="chipuri" style="margin:0 0 10px"><button type="button" id="ctAcum">Citește acum</button>'+(K.site?'':'<button type="button" id="ctCod">Datele pentru extensie</button>')+'<button type="button" id="ctStop">Deconectează</button></div><div class="sfat-mic" id="ctSigur" hidden>Notele și absențele din catalog dispar de aici. Cele scrise de tine rămân. <button type="button" id="ctDa">Deconectează</button> <button type="button" id="ctNu">Renunț</button></div><details class="ct-leg"'+(lip?" open":"")+'><summary>Ce materie din catalog e care la tine</summary>'+K.d.materii.map((x,i)=>'<label><span>'+esc(x.n)+'</span><select data-i="'+i+'"><option value="">— nu o lega —</option>'+stare.materii.map(m=>'<option value="'+m.id+'"'+(L[norm(x.n)]===m.id?" selected":"")+'>'+esc(m.nume)+'</option>').join("")+'</select></label>').join("")+'</details>';
+  } else if(!catForm) h+='<p class="nota-mica" style="margin:0 0 8px">Notele și absențele vin de la extensia Catalog+ din Chrome, după fiecare actualizare a ei. Parola de la catalog rămâne în extensie.</p>'+rau+'<div class="chipuri" style="margin:0"><button type="button" id="ctExt">Leagă extensia</button><button type="button" id="ctSite">Am deja site-ul Catalog+</button></div>';
+  if(catForm==="ext"&&!K.site&&catCod) h+='<ol class="pasi-g" style="margin-top:8px"><li>În Chrome deschizi extensia Catalog+ și apeși <b>Setări</b>.</li><li>La <b>Adresa site-ului</b> pui:'+rand("ctAdr",origine,"Adresa pentru extensie")+'</li><li>La <b>Cod de acces</b> pui codul de mai jos, apoi Enter.'+rand("ctCodV",catCod,"Codul pentru extensie")+'</li><li>Când extensia zice că merge, apeși aici <b>Verifică</b>.</li></ol>'+(K.d?'':rau)+'<div class="chipuri" style="margin:0"><button type="button" id="ctVerif">Verifică</button><button type="button" id="ctNou">Schimbă codul</button>'+(K.d?'':'<button type="button" id="ctInapoi">Înapoi</button>')+'</div><div class="sfat-mic">Extensia trimite într-un singur loc. Dacă ții și site-ul Catalog+, alege mai bine „Am deja site-ul Catalog+”.</div>';
+  if(catForm==="site"&&!K.d) h+='<p class="nota-mica" style="margin:0 0 8px">Caietul citește notele din site-ul Catalog+ făcut de tine, iar extensia rămâne cum e.</p><input type="text" id="ctSAdr" placeholder="https://numele-site-ului.vercel.app" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Adresa site-ului Catalog+" style="margin-bottom:6px"><input type="text" id="ctSCod" placeholder="Codul de acces al site-ului" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Codul de acces">'+rau+'<div class="chipuri"><button type="button" id="ctSOk">Leagă</button><button type="button" id="ctInapoi">Înapoi</button></div>';
+  const ad=[$("ctSAdr"),$("ctSCod")].map(x=>x?x.value:""); c.innerHTML=h; const on=(id,f)=>{ const b=$(id); if(b) b.onclick=()=>f(b); };
+  c.querySelectorAll("[data-cop]").forEach(b=>b.onclick=()=>{ const i=$(b.dataset.cop); i.select(); copiaza(i.value,"Copiat."); }); c.querySelectorAll("select[data-i]").forEach(s=>s.onchange=()=>{ stare.catalog.leg[norm(catalog.d.materii[+s.dataset.i].n)]=s.value; salveaza(); deseneaza(); });
+  on("ctAcum",async b=>{ b.textContent="se citește…"; const ok=await citesteCatalog(true); deseneazaCatalogSetari(ok?"":"Serverul nu a răspuns. Mai încearcă o dată."); }); on("ctVerif",async b=>{ b.textContent="se verifică…"; const ok=await citesteCatalog(true); if(catalog.d) catForm=null; deseneazaCatalogSetari(!ok?"Serverul nu a răspuns. Mai încearcă o dată.":catalog.d?"":"Încă n-a ajuns nimic de la extensie. Apasă în ea pe actualizare, apoi mai verifică o dată."); });
+  on("ctExt",b=>{ catForm="ext"; cere({},b); }); on("ctCod",b=>{ catForm=catForm==="ext"?null:"ext"; if(catCod||!catForm) deseneazaCatalogSetari(); else cere({},b); }); on("ctNou",b=>cere({nou:true},b)); on("ctSite",()=>{ catForm="site"; deseneazaCatalogSetari(); if(!mobil()) $("ctSAdr").focus(); }); on("ctInapoi",()=>{ catForm=null; catalog.eroare=""; deseneazaCatalogSetari(); });
+  if($("ctSAdr")){ $("ctSAdr").value=ad[0]; $("ctSCod").value=ad[1]; ascundeCheia($("ctSCod")); const ok=()=>{ const a=$("ctSAdr").value.trim(), k=$("ctSCod").value.trim(); if(!a||!k){ deseneazaCatalogSetari("Pune adresa și codul."); return; } cere({site:a,acces:k},$("ctSOk")); }; on("ctSOk",ok); [$("ctSAdr"),$("ctSCod")].forEach(i=>i.addEventListener("keydown",ev=>{ if(ev.key==="Enter"){ ev.preventDefault(); ev.stopPropagation(); ok(); } })); }
+  on("ctStop",()=>{ $("ctSigur").hidden=false; $("ctDa").focus(); }); on("ctNu",()=>{ $("ctSigur").hidden=true; }); on("ctDa",async b=>{ catForm=null; catCod=null; if(await cere({sterge:true},b)) deseneaza(); });
+}
+const CHEIE_GO="caiet-google"; let goog={la:0,conectat:null,ce:{},link:false,linkCe:{},ts:0,eroare:"",semn:""}, googScript=null, googTimer=null, googIn=false, fluxArata=false;
+function incarcaGoog(){ try{ const g=JSON.parse(localStorage.getItem(CHEIE_GO)||"null"); if(eObiect(g)) goog=Object.assign(goog,g); }catch(e){} }
+function tineGoog(){ try{ localStorage.setItem(CHEIE_GO,JSON.stringify(goog)); }catch(e){} }
+function golesteGoog(){ clearTimeout(googTimer); goog={la:0,conectat:null,ce:{},link:false,linkCe:{},ts:0,eroare:"",semn:""}; googScript=null; fluxArata=false; try{ localStorage.removeItem(CHEIE_GO); }catch(e){} }
+function puneGoog(j){ ["conectat","link"].forEach(k=>{ if(k in j) goog[k]=!!j[k]; }); ["ce","linkCe"].forEach(k=>{ if(eObiect(j[k])) goog[k]=j[k]; }); goog.ts=j.ts||0; goog.eroare=j.eroare||""; goog.la=Date.now(); if(j.script) googScript=j.script; if(!goog.conectat) goog.semn=""; tineGoog(); aratGc(); if(!$("pSetari").hidden) deseneazaGoogleSetari(); }
+async function citesteGoog(){ if(!syncActiv()) return false; let r=null; try{ r=await cerereLa("google"); }catch(e){} if(!r||r.status!==200||!r.j||faraSalvare||!syncActiv()) return false; puneGoog(r.j); googDaca(); return true; }
+document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="visible"&&syncActiv()&&Date.now()-goog.la>(goog.conectat?6e5:36e5)) citesteGoog(); });
+function ceGoog(){ return goog.conectat?goog.ce:goog.link?goog.linkCe:{}; }
+function vreaG(x,ev){ const c=ceGoog(); return x.gc===true||(x.gc!==false&&!!(ev?c.ev:(rol(x)==="test"?c.teste:c.termene))); }
+function inGoogle(x,ev){ return vreaG(x,ev)||(!ev&&x.gc!==false&&!!ceGoog().lucru); }
+function semnG(){
+  const t=[goog.ce]; stare.evenimente.forEach(v=>{ if(inGoogle(v,true)) t.push([v.id,v.titlu,v.data,v.pana,v.ora,v.durata,v.loc,v.rep]); });
+  stare.elemente.forEach(e=>{ if(inGoogle(e)) t.push([e.id,e.titlu,e.lista,e.materie,e.data,e.dataOra,e.gata,e.durata,e.ore,zileLucru(e),(e.subpasi||[]).filter(s=>s.ora).map(s=>[s.id,s.text,s.lucru,s.ora,s.durata,s.gata])]); });
+  const s=JSON.stringify(t); let h=5381; for(let i=0;i<s.length;i++) h=(h*33^s.charCodeAt(i))>>>0; return h+":"+s.length+":"+azi();
+}
+function googDaca(){ if(goog.conectat&&!sync.murdar&&semnG()!==goog.semn){ clearTimeout(googTimer); googTimer=setTimeout(trimiteGoogle,document.visibilityState==="hidden"?0:2500); } }
+async function trimiteGoogle(){
+  clearTimeout(googTimer); if(!goog.conectat||googIn||!syncActiv()||faraSalvare) return; googIn=true; aratGc(); const s=semnG(); let r=null, iar=0;
+  try{ r=await cerereLa("google","POST",{acum:true}); }catch(e){} googIn=false; if(!r||r.status!==200||!r.j){ goog.eroare=(r&&r.j&&r.j.eroare)||"Serverul nu a răspuns."; aratGc(); return; }
+  if(r.j.ocupat) iar=15000; else if(r.j.raman&&!r.j.eroare) iar=800; else if(!r.j.eroare&&goog.conectat) goog.semn=s;
+  puneGoog(r.j); if(iar) googTimer=setTimeout(trimiteGoogle,iar); else if(!r.j.eroare) googDaca();
+}
+function bazaEv(v){ return evCiorna===v?v:stare.evenimente.find(x=>x.id===v.id.split("@")[0])||v; }
+function cuGc(x,ev,da){ const c=ceGoog(), dupaFel=ev?c.ev:rol(x)==="test"?c.teste:c.termene; if(!!dupaFel===da&&!(!ev&&c.lucru&&!da)) delete x.gc; else x.gc=da; }
+function puneGc(id,ev,da){
+  const x=ev?stare.evenimente.find(y=>y.id===id.split("@")[0]):element(id); if(!x) return; const v=x.gc; cuGc(x,ev,da); salveaza(); aratGc();
+  arataToast(da?(goog.conectat?"Apare în Google Calendar în câteva secunde.":goog.link?"Apare în Google când își recitește linkul, în câteva ore.":"Notat. Apare după ce legi Google Calendar."):"Nu mai apare în Google Calendar.",()=>{ if(v===undefined) delete x.gc; else x.gc=v; salveaza(); aratGc(); },"Anulează",da&&!goog.conectat&&!goog.link?deschideLaGoogle:null,"Leagă-l");
+}
+function deschideLaGoogle(){ deschideSetari(); const c=$("psGoogle"); if(c) setTimeout(()=>c.closest(".camp").scrollIntoView({block:"start"}),60); }
+function undeG(x,ev){ return ev?!!x.data:!!(x.data||Object.keys(x.ore||{}).length||(x.subpasi||[]).some(s=>s.ora&&s.lucru)); }
+function linkAdaugaG(x,ev){
+  const z=s=>s.replace(/-/g,""), h=azi(), zo=ev?null:Object.keys(x.ore||{}).sort().find(k=>k>=h), d=ev?x.data:zo||x.data, o=ev?x.ora:zo?x.ore[zo].o:x.dataOra, dur=ev?x.durata||60:zo?x.ore[zo].d||durataPentru(x,null,zo):30, m=ev||!x.materie?null:materie(x.materie);
+  const t=(m?m.nume+": ":"")+(x.titlu||"Fără titlu"), la=k=>{ const q=dinYmd(d); q.setMinutes(k); return z(ymd(q))+"T"+String(q.getHours()).padStart(2,"0")+String(q.getMinutes()).padStart(2,"0")+"00"; };
+  return "https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(t)+"&dates="+(o?la(minute(o))+"/"+la(minute(o)+dur)+"&ctz=Europe/Bucharest":z(d)+"/"+z(plus(ev&&x.pana?x.pana:d,1)))+(ev&&x.loc?"&location="+encodeURIComponent(x.loc):"");
+}
+function aratGc(){
+  [["pe",elementDeschis?element(elementDeschis):null,false],["pv",!$("pEveniment").hidden?evCurent():null,true]].forEach(q=>{
+    const i=$(q[0]+"Gc"), s=$(q[0]+"GcSfat"), b=q[1], x=b&&q[2]?bazaEv(b):b; if(!i||!x) return; const da=vreaG(x,q[2]); i.checked=da; let h="";
+    if(da&&!undeG(x,q[2])) h="Pune-i un termen sau o oră, ca să aibă unde apărea.";
+    else if(da&&goog.conectat) h=goog.eroare?'<span class="atentie">'+esc(goog.eroare)+'</span>':googIn||sync.murdar||semnG()!==goog.semn?"Se trimite…":"E în calendarul „Caiet” din Google."+(q[2]?(x.rep?" Toată seria, pe următoarele două luni.":""):" La termen și la orele când lucrezi.");
+    else if(da&&goog.link) h="Merge prin link, așa că apare în câteva ore.";
+    else if(da) h='Google Calendar nu e legat încă. <button type="button" data-leaga>Leagă-l</button>'+(undeG(x,q[2])?' sau <a href="'+esc(linkAdaugaG(Object.assign({},x,q[2]?{data:b.data,pana:b.pana,ora:b.ora,durata:b.durata}:{}),q[2]))+'" target="_blank" rel="noopener noreferrer">pune-l acum, o singură dată</a>':'')+'.';
+    s.innerHTML=h; s.hidden=!h; const l=s.querySelector("[data-leaga]"); if(l) l.onclick=deschideLaGoogle;
+  });
+}
+function deseneazaGoogleSetari(mesaj){
+  const c=$("psGoogle"), fc=$("psFluxCamp"); if(!c) return; fc.hidden=!syncActiv()||!(goog.link||fluxArata); $("psFluxDublu").hidden=!(goog.conectat&&goog.link);
+  if(!syncActiv()){ c.innerHTML='<p class="nota-mica" style="margin:0">Evenimentele și temele de aici pot apărea și în Google Calendar. Întâi conectează sincronizarea, mai sus.</p>'; return; }
+  const t=mesaj||(goog.conectat?goog.eroare:""), rau=t?'<div class="sfat-mic atentie">'+esc(t)+'</div>':'', adr=$("goUrl")?$("goUrl").value:"", on=(id,f)=>{ const b=$(id); if(b) b.onclick=()=>f(b); };
+  const cere=async(corp,b)=>{ if(b) b.textContent="se lucrează…"; let r=null; try{ r=await cerereLa("google","POST",corp); }catch(e){} if(!r||r.status!==200||!r.j){ deseneazaGoogleSetari((r&&r.j&&r.j.eroare)||"Serverul nu a răspuns. Mai încearcă o dată."); return null; } if(r.j.conectat&&(corp.url||corp.ce)) goog.semn=""; puneGoog(r.j); deseneazaGoogleSetari(); deseneazaFlux(); return r.j; };
+  if(goog.conectat){
+    const bf=(k,n)=>'<label><input type="checkbox" data-gce="'+k+'"'+(goog.ce[k]?" checked":"")+'> '+n+'</label>';
+    c.innerHTML='<p class="nota-mica" style="margin:0 0 8px">Legat. Ce bifezi cu „Arată în Google Calendar” apare acolo în calendarul „Caiet”. Trimis ultima dată '+esc(textCand(goog.ts))+'.</p>'+rau+'<div class="chipuri" style="margin:0"><button type="button" id="goAcum">Trimite acum</button><button type="button" id="goStop">Dezleagă</button></div><div class="sfat-mic" id="goSigur" hidden>Scot din Google ce a pus Caietul? <button type="button" id="goDa">Da, scoate tot</button> <button type="button" id="goLasa">Lasă ce e acolo</button> <button type="button" id="goNu">Renunț</button></div><div class="nota-mica" style="margin:12px 0 6px">Fără să le bifezi pe rând, trimite mereu:</div><div class="bife">'+bf("ev","evenimentele")+bf("teste","testele")+bf("termene","termenele")+bf("lucru","orele de lucru")+'</div><div class="sfat-mic">Merge într-un singur sens: ce schimbi în Google rămâne acolo, dar nu ajunge aici.</div>';
+    on("goAcum",async b=>{ b.textContent="se trimite…"; goog.semn=""; if(sync.murdar) await push(); await trimiteGoogle(); deseneazaGoogleSetari(); }); on("goStop",()=>{ $("goSigur").hidden=false; $("goLasa").focus(); }); on("goNu",()=>{ $("goSigur").hidden=true; }); on("goLasa",b=>{ googScript=null; cere({sterge:true,lasa:true},b); });
+    on("goDa",async b=>{ let r=null; for(let k=0;k<20;k++){ r=await cere({sterge:true},$("goDa")||b); if(!r||!r.conectat||r.eroare) break; if($("goSigur")) $("goSigur").hidden=false; if(r.ocupat) await new Promise(x=>setTimeout(x,5000)); } if(r&&!r.conectat) googScript=null; });
+    c.querySelectorAll("[data-gce]").forEach(i=>i.onchange=()=>cere({ce:{[i.dataset.gce]:i.checked}})); return;
+  }
+  if(!googScript){
+    c.innerHTML='<p class="nota-mica" style="margin:0 0 8px">Ce bifezi cu „Arată în Google Calendar” apare acolo în câteva secunde, într-un calendar separat, „Caiet”. Se leagă o singură dată, de pe calculator, cu un script mic care rulează în contul tău Google.</p>'+rau+'<div class="chipuri" style="margin:0"><button type="button" id="goFa">Fă scriptul</button>'+(fc.hidden?'<button type="button" id="goLink">Fără script, printr-un link</button>':'')+'</div>';
+    on("goFa",b=>cere({incepe:true},b)); on("goLink",()=>{ fluxArata=true; deseneazaGoogleSetari(); deseneazaFlux(); }); return;
+  }
+  c.innerHTML='<ol class="pasi-g"><li>Deschizi <a href="https://script.google.com/home/projects/create" target="_blank" rel="noopener noreferrer">script.google.com</a> cu contul tău și ștergi tot din fereastra de cod.</li><li>Lipești scriptul și salvezi cu Ctrl+S.<div class="cop-r"><textarea id="goCod" readonly rows="2" aria-label="Scriptul" spellcheck="false">'+esc(googScript)+'</textarea><button type="button" class="btn mic sec" id="goCop">Copiază</button></div></li><li>Sus în dreapta: <b>Implementează</b> (Deploy), <b>Implementare nouă</b>. La rotiță alegi <b>Aplicație web</b>.</li><li><b>Execută ca</b>: Eu. <b>Cine are acces</b>: Oricine. Apeși <b>Implementează</b>.</li><li>Apeși <b>Autorizează accesul</b> și alegi contul. Google spune că aplicația nu e verificată, fiindcă e scriptul tău: <b>Avansat</b>, <b>Accesează</b>, <b>Permite</b>.</li><li>Copiezi adresa de la <b>Aplicație web</b>, cea care se termină în /exec, și o pui aici:<input type="text" id="goUrl" placeholder="https://script.google.com/macros/s/…/exec" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Adresa scriptului" style="margin-top:5px"></li></ol>'+rau+'<div class="chipuri" style="margin:0"><button type="button" id="goLeaga">Leagă</button><button type="button" id="goInapoi">Înapoi</button></div><div class="sfat-mic">În script e un cod secret, așa că nu-l da altcuiva. „Oricine” înseamnă doar că serverul tău poate ajunge la el, fără cod nu face nimic.</div>';
+  $("goUrl").value=adr; const ok=()=>{ const u=$("goUrl").value.trim(); if(!u){ deseneazaGoogleSetari("Pune adresa scriptului."); return; } cere({url:u},$("goLeaga")).then(r=>{ if(r&&r.conectat){ googScript=null; goog.semn=""; arataToast(r.eroare?"Legat, dar "+r.eroare:"Google Calendar e legat."); deseneazaGoogleSetari(); googDaca(); } }); };
+  on("goCop",()=>{ $("goCod").select(); copiaza(googScript,"Script copiat."); }); on("goLeaga",ok); on("goInapoi",()=>{ googScript=null; deseneazaGoogleSetari(); }); $("goUrl").addEventListener("keydown",ev=>{ if(ev.key==="Enter"){ ev.preventDefault(); ev.stopPropagation(); ok(); } });
+}
+const CHEIE_A="caiet-asistent", AS_IDEI=["Organizează-mi ziua","Ce e cel mai important acum?","Planifică-mi săptămâna","Cât îmi ia tot ce am până vineri?"];
+let asC=null, asIn=null, asStat={conectat:null,mesaje:0,cost:0,azi:0,peZi:80,la:0}, asFaza="", asCadru=0;
+function asGol(){ return {m:[],v:[],al:{},nr:0,sig:"",sigLa:0,model:stare.asistent.model}; }
+function asIncarca(){ try{ const o=JSON.parse(localStorage.getItem(CHEIE_A)||"null"); if(eObiect(o)){ if(eObiect(o.c)&&Array.isArray(o.c.m)&&Array.isArray(o.c.v)) asC=o.c; if(eObiect(o.s)) asStat=Object.assign(asStat,o.s); } }catch(e){} if(!asC||asC.model!==stare.asistent.model) asC=asGol(); }
+function asRetine(){ if(faraSalvare) return; try{ localStorage.setItem(CHEIE_A,JSON.stringify({c:asC,s:asStat})); }catch(e){} }
+function asSterge(){ if(asIn) asIn.abort(); asC=asGol(); asStat={conectat:null,mesaje:0,cost:0,azi:0,peZi:80,la:0}; try{ localStorage.removeItem(CHEIE_A); }catch(e){} }
+function asMerge(){ return syncActiv()&&asStat.conectat===true; }
+async function asVerifica(){ if(!syncActiv()) return false; let r=null; try{ r=await cerereLa("chat"); }catch(e){} if(!r||r.status!==200||!r.j||faraSalvare||!syncActiv()) return false; const v=asStat.conectat; asStat=Object.assign({},asStat,r.j,{la:Date.now()}); asRetine(); aratAsist(); if(v!==asStat.conectat){ deseneazaCandPoti(); if(!$("pAsistent").hidden) asPagina(); } if(!$("pSetari").hidden) deseneazaAsistSetari(); return true; }
+function aratAsist(){ const d=syncActiv(); $("bAsist").hidden=!d; $("bAsistSus").hidden=!d; }
+function asAlias(id){ const k=Object.keys(asC.al).find(x=>asC.al[x]===id); if(k) return k; const n="e"+(++asC.nr); asC.al[n]=id; return n; }
+function asElement(k){ return element(asC.al[k])||null; }
+function liberPe(d){
+  const f=fereastra(d), P=stare.plan.pauza, r=[]; let t=f.de;
+  blocuri(d).filter(b=>!b.gata&&b.la>t&&b.de<f.pana).forEach(b=>{ if(b.de-P-t>=20) r.push([t,b.de-P]); t=Math.max(t,b.la+P); }); if(f.pana-t>=20) r.push([t,f.pana]); return r;
+}
+function asZi(d){ return d+" ("+ZILE[ziSapt(d)]+(d===azi()?", azi":d===plus(azi(),1)?", mâine":"")+")"; }
+function asContext(){
+  const h=azi(), A=stare.asistent, o=[], int=(a,b)=>oraText(a)+"–"+oraText(b), cur=t=>String(t||"").replace(/[\r\n|<>]+/g," ").trim().slice(0,160), D=e=>e.durata?e.durata+" min":"~"+durataPentru(e,null,h)+" min, implicit";
+  const desch=sorteaza(stare.elemente.filter(e=>!e.gata),"data"), lim=desch.slice(0,80), sapt=Array.from({length:10},(_,i)=>plus(h,i));
+  if(A.despre.trim()) o.push("Despre el, scris de el: "+cur(A.despre).slice(0,600));
+  o.push("Pauza între lucruri: "+stare.plan.pauza+" min. Ziua lui de lucru se termină la "+stare.plan.pana+".","","ZILELE");
+  sapt.forEach(d=>{
+    const p=perioadaLa(d), ore=oreleZilei(d), ev=evenimentePe(d), B=blocuri(d).filter(b=>b.tip==="lucru"), x=[]; if(p&&p.liber) x.push("fără școală: "+cur(p.nume));
+    if(ore.length) x.push("școală "+int(ore[0].de,Math.max.apply(null,ore.map(c=>c.la)))+": "+ore.map(c=>(materie(c.m)||{nume:"?"}).nume).join(", "));
+    if(ev.length) x.push("evenimente: "+ev.map(v=>cur(v.titlu)+", "+(v.ora?intervalOre(minute(v.ora),v.durata||60):"toată ziua")+(v.loc?", la "+cur(v.loc):"")).join("; "));
+    if(B.length) x.push("pus pe ore: "+B.map(b=>int(b.de,b.la)+" "+asAlias(b.e.id)+(b.s?" pasul „"+cur(b.s.text)+"”":"")+(b.gata?" (gata)":"")).join("; "));
+    const f=desch.filter(e=>zileLucru(e).includes(d)&&!oraLucru(e,null,d)&&!ziGata(e,d)); if(f.length) x.push("ales fără oră: "+f.map(e=>asAlias(e.id)).join(", "));
+    const t=lim.filter(e=>e.data===d); if(t.length) x.push("termen: "+t.map(e=>asAlias(e.id)).join(", "));
+    const l=liberPe(d); x.push("liber: "+(l.length?l.map(y=>int(y[0],y[1])).join(", "):"nimic")); o.push(asZi(d)+": "+x.join(". "));
+  });
+  const ed=[]; for(let i=10;i<35;i++){ const d=plus(h,i); evenimentePe(d).forEach(v=>{ if(v.data===d&&ed.length<15) ed.push(d+" "+cur(v.titlu)+(v.ora?" "+v.ora:"")); }); } if(ed.length) o.push("Evenimente mai târziu: "+ed.join("; "));
+  const rest=desch.filter(e=>e.data&&e.data<h).length; o.push("","DE FĂCUT ("+desch.length+(rest?", "+rest+" cu termenul trecut":"")+"). Coloane: id | titlu | lista | materie | termen | durată | prioritate | zile de lucru | altele");
+  lim.forEach(e=>{
+    const l=lista(e.lista), m=e.materie?materie(e.materie):null, z=zileLucru(e).filter(d=>d>=h), s=(e.subpasi||[]), q=cota(e), a=[];
+    if(rol(e)==="test") a.push("TEST"); if(s.length) a.push("pași "+s.filter(x=>x.gata).length+"/"+s.length); if(q) a.push(q.facut+" din "+q.tot+" "+q.u); else if(e.progres) a.push(e.progres+"%"); if((e.notite||"").trim()) a.push("are notițe"); if((e.etichete||[]).length) a.push("etichete: "+e.etichete.map(cur).join(", ")); if(e.dupa){ const v=eveniment(e.dupa); if(v) a.push("după „"+cur(v.titlu)+"”"); }
+    o.push([asAlias(e.id),cur(e.titlu),l?cur(l.nume):"",m?m.nume:"",e.data?e.data+(e.dataOra?" "+e.dataOra:""):"fără",D(e),e.prioritate||0,z.map(d=>{ const t=oraLucru(e,null,d); return d+(t?" "+oraText(t.o):""); }).join(", ")||"niciuna",a.join("; ")].join(" | "));
+  });
+  if(desch.length>lim.length) o.push("și încă "+(desch.length-lim.length)+" fără termen apropiat");
+  const g=stare.elemente.filter(e=>e.gata&&e.terminat===h); if(g.length) o.push("Terminate azi: "+g.slice(0,12).map(e=>cur(e.titlu)).join("; "));
+  o.push("","Listele lui: "+stare.liste.map(l=>cur(l.nume)).join(", ")+". Materiile: "+stare.materii.map(m=>m.nume).join(", ")+".");
+  if(A.note){
+    const N=toateNotele(anScolar(h)), M=stare.materii.map(m=>({m:m,l:N.filter(x=>x.materie===m.id)})).filter(x=>x.l.length); if(M.length) o.push("","NOTE ANUL ĂSTA: "+M.map(x=>{ const q=medie(x.l); return x.m.nume+" "+sutimi(q.x)+" ("+x.l.slice(-5).map(y=>textNota(y.nota)).join(", ")+"; "+cateN(q.n,"note")+" din minimum "+minNote(x.m.id)+")"; }).join("; "));
+    const B=absente(); if(B&&B.tot) o.push("Absențe: "+B.tot+", din care "+B.nem+" nemotivate.");
+  }
+  if(A.stari){ const S=[6,5,4,3,2,1,0].map(k=>plus(h,-k)).filter(d=>stare.stari[d]&&stare.stari[d].v); if(S.length) o.push("","CUM S-A SIMȚIT: "+S.map(d=>textData(d)+" "+TREPTE[stare.stari[d].v-1]+(stare.stari[d].n?" („"+cur(stare.stari[d].n)+"”)":"")).join("; ")); }
+  return o.join("\n");
+}
+function asBloc(){
+  const t=asContext(), sig=t.replace(/liber: [^\n]*/,""), d=new Date(), acum="Acum e "+ZILE[ziSapt(azi())]+", "+azi()+", ora "+oraText(acumMin())+"."; if(sig===asC.sig&&Date.now()-asC.sigLa<12e5) return "<caiet>\n"+acum+" Restul e ca în blocul dinainte.\n</caiet>";
+  asC.sig=sig; asC.sigLa=Date.now(); return "<caiet>\n"+acum+"\n"+t+"\n</caiet>";
+}
+function asDetalii(q){
+  const e=asElement(q&&q.id); if(!e) return {t:"Nu există niciun element cu id-ul ăsta.",rau:true}; const z=rezultat(e), o=["Titlu: "+e.titlu,"Creat: "+e.creat,"Zile de lucru: "+(zileLucru(e).join(", ")||"niciuna")];
+  (e.subpasi||[]).slice(0,80).forEach((s,i)=>o.push((i?"":"Pași:\n")+(s.gata?"[x] ":"[ ] ")+s.text+(s.durata?", "+s.durata+" min":"")+(s.lucru?", pe "+s.lucru:""))); if((e.notite||"").trim()) o.push("Notițe:\n"+e.notite.slice(0,5000));
+  if(z.astept||z.efort||z.nota) o.push("Testul: "+[z.astept?"crede că ia "+textNota(z.astept):"",z.efort?"efort "+EFORT[z.efort]:"",z.nota?"nota "+textNota(z.nota):""].filter(Boolean).join(", ")); return {t:o.join("\n"),nume:e.titlu};
+}
+function asData(t){ return typeof t==="string"&&/^\d{4}-\d\d-\d\d$/.test(t)&&ymd(dinYmd(t))===t?t:null; }
+function asOra(t){ const m=/^(\d{1,2})[:.](\d\d)$/.exec(String(t||"").trim()); return m&&+m[1]<24&&+m[2]<60?(+m[1])*60+(+m[2]):null; }
+function asMin(n){ n=Math.round(+n/5)*5; return n>=5&&n<=720?n:0; }
+function asSchimbare(s,toate){
+  const nu=t=>({rau:t}), h=azi(), e=s.id?asElement(s.id):null, d=asData(s.zi), o=asOra(s.ora), n=asMin(s.minute), T=e?"<b>"+esc(e.titlu)+"</b>":"", f=s.fel; let r=null;
+  const cand=(z,a,k)=>textData(z)+(a===null?"":", "+intervalOre(a,k)), peste=(z,a,k)=>{ if(a===null) return ""; const mutate=new Set(toate.filter(x=>x!==s&&(x.fel==="pune"||x.fel==="scoate")&&x.id).map(x=>asC.al[x.id])), b=suprapuneri(z,a,a+k,e?e.id:"").find(y=>!(y.e&&!y.s&&mutate.has(y.e.id))); return b?"se suprapune cu „"+numeBloc(b)+"”":z===h&&a<acumMin()-5?"ora a trecut":a+k>minute(stare.plan.pana)?"trece de "+stare.plan.pana:""; };
+  if(/^(pune|scoate|durata|prioritate|termen|pasi)$/.test(f)&&(!e||e.gata)) return nu(e?"„"+e.titlu+"” e deja gata":"element necunoscut");
+  if(f==="pune"){ if(!d||d<h) return nu("ziua nu e bună"); const k=n||durataPentru(e,null,d); r={t:T+" "+cand(d,o,k)+(o===null?", "+durataText(k):""),at:peste(d,o,k),fa:()=>{ if(!zileLucru(e).includes(d)) puneZileLucru(e,zileLucru(e).concat([d])); if(o!==null) puneOraTacut({e:e,s:null},d,o,k); else if(n) e.durata=n; }}; }
+  else if(f==="scoate"){ if(!d||!zileLucru(e).includes(d)) return nu("nu era pus în ziua aia"); r={t:T+" nu mai e pe "+textData(d),fa:()=>puneZileLucru(e,zileLucru(e).filter(x=>x!==d))}; }
+  else if(f==="durata"){ if(!n) return nu("durata nu e bună"); r={t:T+" durează "+durataText(n),fa:()=>{ e.durata=n; }}; }
+  else if(f==="prioritate"){ const p=Math.round(+s.prioritate); if(!(p>=0&&p<=3)) return nu("prioritatea nu e bună"); const l=lista(e.lista); r={t:T+" prioritate "+(p?"!".repeat(p):"obișnuită"),at:l&&!areCamp(l,"prioritate")?"lista „"+l.nume+"” nu arată prioritatea":"",fa:()=>{ e.prioritate=p; }}; }
+  else if(f==="termen"){ if(!d) return nu("termenul nu e bun"); r={t:T+" termen "+textData(d)+(o===null?"":", "+oraText(o)),fa:()=>{ e.data=d; if(o!==null) e.dataOra=oraText(o); }}; }
+  else if(f==="pasi"){ const P=(Array.isArray(s.pasi)?s.pasi:[]).map(x=>String(x).trim().slice(0,200)).filter(Boolean).slice(0,30); if(!P.length) return nu("fără pași"); r={t:T+" "+(P.length===1?"un pas nou":cateText(P.length,"pași")+" noi")+": "+esc(P.slice(0,4).join("; "))+(P.length>4?"…":""),fa:()=>{ e.subpasi=(e.subpasi||[]).concat(P.map(x=>subpasNou(x))); }}; }
+  else if(f==="nou"||f==="eveniment"){
+    const t=String(s.titlu||"").trim().slice(0,200); if(!t) return nu("fără titlu");
+    if(f==="eveniment"){ if(!d) return nu("ziua nu e bună"); const k=n||60; r={t:"Eveniment nou: <b>"+esc(t)+"</b> "+cand(d,o,k),at:peste(d,o,k),fa:()=>{ const v=eventNou({titlu:t,data:d,ora:o===null?null:oraText(o),durata:o===null?0:k}); stare.evenimente.push(v); return {ev:v.id}; }}; }
+    else { const l=stare.liste.find(x=>norm(x.nume)===norm(s.lista))||lista(listaImplicitaQa()); if(!l) return nu("nu ai nicio listă"); const g=s.materie&&areCamp(l,"materie")?gasesteMaterie(String(s.materie).split(/\s+/)):null, te=asData(s.termen), p=Math.round(+s.prioritate)||0; if(d&&d<h) return nu("ziua nu e bună"); r={t:"Nou în „"+esc(l.nume)+"”: <b>"+esc(t)+"</b>"+(te?", termen "+textData(te):"")+(d?", lucrezi "+cand(d,o,n||l.durata||30):"")+(!d&&n?", "+durataText(n):""),at:d?peste(d,o,n||l.durata||30):"",fa:()=>{ const x=elementNou(l,{titlu:t,data:te,materie:g?g.id:null,prioritate:Math.max(0,Math.min(3,p)),durata:n||0}); (Array.isArray(s.pasi)?s.pasi:[]).slice(0,30).forEach(y=>{ if(String(y).trim()) x.subpasi.push(subpasNou(String(y).trim().slice(0,200))); }); stare.elemente.push(x); if(d){ puneZileLucru(x,[d]); if(o!==null) puneOraTacut({e:x,s:null},d,o,n||durataPentru(x,null,d)); } return {el:x.id}; }}; }
+  } else return nu("schimbare necunoscută");
+  r.motiv=String(s.motiv||"").trim().slice(0,120); return r;
+}
+function asCurat(t){ return t.replace(/<[^>]+>/g,"").replace(/&quot;/g,'"').replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&amp;/g,"&"); }
+function asRezultate(){
+  const u=asC.m[asC.m.length-1]; if(!u||u.role!=="assistant") return [];
+  return u.content.filter(b=>b.type==="tool_use").map(b=>{
+    const r={type:"tool_result",tool_use_id:b.id}; if(b.name==="detalii"){ const q=asDetalii(b.input); r.content=q.t; if(q.rau) r.is_error=true; return r; }
+    const p=asC.v.find(x=>x.r==="prop"&&x.id===b.id); if(!p){ r.content="Unealtă necunoscută."; r.is_error=true; return r; }
+    const l=f=>p.l.map((x,i)=>f(x,i)?(i+1)+". "+x.txt:"").filter(Boolean).join("\n"), rau=l(x=>!!x.rau), da=l((x,i)=>!x.rau&&x.bif), nu=l((x,i)=>!x.rau&&!x.bif);
+    r.content=(p.st==="aplicata"?"Elevul a aplicat:\n"+(da||"nimic")+(nu?"\nNu a vrut:\n"+nu:""):p.st==="inchisa"?"Elevul a închis lista fără să aplice nimic.":"Elevul vede lista, dar încă n-a aplicat nimic.")+(rau?"\nNu s-au putut arăta:\n"+rau:""); return r;
+  });
+}
+function asPropune(b){
+  const S=Array.isArray(b.input&&b.input.schimbari)?b.input.schimbari.filter(eObiect).slice(0,40):[], p={r:"prop",id:b.id,titlu:String((b.input&&b.input.titlu)||"Propunere").slice(0,80),S:S,st:"noua",l:S.map(s=>{ const q=asSchimbare(s,S); return q.rau?{rau:q.rau,txt:(s.fel||"?")+" "+(s.id||s.titlu||"")+": "+q.rau,bif:false}:{txt:asCurat(q.t),bif:true}; })};
+  asC.v.push(p); return p.l.some(x=>!x.rau);
+}
+function asFoto(S){ const r={el:{},ids:new Set(stare.elemente.map(e=>e.id)),ev:new Set(stare.evenimente.map(v=>v.id))}; S.forEach(s=>{ const e=s.id?asElement(s.id):null; if(e) r.el[e.id]=JSON.stringify(e); }); return r; }
+function asAplica(k){
+  const p=asC.v[k]; if(!p||p.st!=="noua") return; const F=asFoto(p.S), N={el:[],ev:[]}; let n=0;
+  p.S.forEach((s,i)=>{ if(!p.l[i].bif) return; const q=asSchimbare(s,p.S); if(q.rau){ p.l[i].bif=false; p.l[i].rau=q.rau; return; } const z=q.fa(); if(z&&z.el) N.el.push(z.el); if(z&&z.ev) N.ev.push(z.ev); n++; });
+  if(!n){ arataToast("Nu e nimic de aplicat."); asPagina(); return; }
+  p.st="aplicata"; salveaza(); asRetine(); deseneaza(); asPagina();
+  arataToast(n===1?"Am aplicat o schimbare.":"Am aplicat "+cateText(n,"schimbări")+".",()=>{
+    Object.keys(F.el).forEach(id=>{ const i=stare.elemente.findIndex(e=>e.id===id); if(i>=0) stare.elemente[i]=JSON.parse(F.el[id]); }); stare.elemente=stare.elemente.filter(e=>!N.el.includes(e.id)); stare.evenimente=stare.evenimente.filter(v=>!N.ev.includes(v.id));
+    p.st="noua"; salveaza(); asRetine(); deseneaza(); if(!$("pAsistent").hidden) asPagina(); },"Anulează"); intreabaNotificari();
+}
+async function asCere(viu){
+  const ac=asIn=new AbortController(); let r=null; asFaza="Se gândește…"; asPagina();
+  const cad=()=>{ if(!asCadru) asCadru=requestAnimationFrame(()=>{ asCadru=0; asViu(viu); }); };
+  try{
+    r=await fetch(sync.url.replace(/\/api\/caiet\/?$/,"/api/chat"),{method:"POST",headers:{"Content-Type":"application/json","x-cheie":sync.cheie},body:JSON.stringify({model:asC.model,limita:stare.asistent.limita,mesaje:asC.m}),signal:ac.signal,cache:"no-store"});
+    if(!/ndjson/.test(r.headers.get("content-type")||"")){ let j=null; try{ j=await r.json(); }catch(e){} if(j&&j.faraCheie){ asStat.conectat=false; asRetine(); } return {eroare:(j&&j.eroare)||(r.status===504?"Răspunsul a durat prea mult. Cere ceva mai scurt.":"Serverul a răspuns cu eroarea "+r.status+".")}; }
+    const rd=r.body.getReader(), d=new TextDecoder(); let b="", fin=null;
+    for(;;){
+      const x=await rd.read(); if(x.done) break; b+=d.decode(x.value,{stream:true}); let i;
+      while((i=b.indexOf("\n"))>=0){ const l=b.slice(0,i).trim(); b=b.slice(i+1); if(!l) continue; const o=JSON.parse(l);
+        if(o.t==="text"){ viu.t+=o.d; asFaza=""; cad(); } else if(o.t==="unealta"){ asFaza=o.nume==="propune"?"Pregătește lista…":"Citește detaliile…"; cad(); } else if(o.t==="gata"||o.t==="eroare") fin=o; }
+    }
+    if(!fin) return {eroare:"Răspunsul s-a întrerupt. Mai încearcă."}; return fin.t==="eroare"?{eroare:fin.eroare}:fin;
+  }catch(e){ return ac.signal.aborted?{oprit:true}:{eroare:navigator.onLine===false?"Nu ai internet.":"Serverul nu răspunde. Mai încearcă."}; }
+  finally{ asIn=null; asFaza=""; }
+}
+async function asTrimite(text){
+  text=String(text||"").trim(); if(!text||asIn) return; if(asC.m.length>=100||JSON.stringify(asC.m).length>6e5){ asC.v.push({r:"rau",t:"Conversația s-a făcut prea lungă. Începe una nouă."}); asPagina(); return; }
+  asC.v=asC.v.filter(x=>x.r!=="rau"); const n0=asC.m.length, sig=asC.sig, ses=asC; const c=asRezultate(); c.push({type:"text",text:asBloc()},{type:"text",text:text}); asC.m.push({role:"user",content:c}); asC.v.push({r:"eu",t:text}); asRetine();
+  const inapoi=(t,iar)=>{ asC.m.length=n0; asC.sig=sig; asC.v.push({r:"rau",t:t,iar:iar?text:null}); };
+  for(let k=0;k<5;k++){
+    const viu={r:"el",t:""}; asC.v.push(viu); const r=await asCere(viu); if(asC!==ses) return; const scoate=()=>{ if(!viu.t.trim()) asC.v=asC.v.filter(x=>x!==viu); };
+    if(r.oprit){ scoate(); if(viu.t.trim()) asC.m.push({role:"assistant",content:[{type:"text",text:viu.t}]}); else { asC.m.length=n0; asC.sig=sig; asC.v.push({r:"nota",t:"Oprit."}); } break; }
+    if(r.eroare){ scoate(); inapoi(r.eroare,asStat.conectat!==false); break; }
+    if(r.stop==="refusal"){ scoate(); inapoi("Claude nu vrea să răspundă la asta. Încearcă altfel."); break; }
+    if(r.stop==="max_tokens"){ scoate(); inapoi("Răspunsul a ieșit prea lung și s-a tăiat. Cere ceva mai scurt, de exemplu o singură zi.",true); break; }
+    viu.t=r.content.filter(b=>b.type==="text").map(b=>b.text).join("\n\n"); scoate(); if(!r.content.length){ inapoi("Nu a venit niciun răspuns. Mai încearcă.",true); break; }
+    asC.m.push({role:"assistant",content:r.content}); const U=r.content.filter(b=>b.type==="tool_use"); let mai=false;
+    U.forEach(b=>{ if(b.name==="propune"){ if(!asPropune(b)) mai=true; } else { mai=true; const q=b.name==="detalii"?asDetalii(b.input):null; if(q&&q.nume) asC.v.push({r:"nota",t:"A citit „"+q.nume+"”."}); } });
+    asRetine(); if(!mai) break; if(k===4){ asC.v.push({r:"rau",t:"S-a încurcat. Mai întreabă o dată, altfel."}); break; } asC.m.push({role:"user",content:asRezultate()});
+  }
+  asRetine(); if(!$("pAsistent").hidden) asPagina(); asVerifica();
+}
+function asMd(t){
+  const inl=s=>esc(s).replace(/\*\*([^*\n]+)\*\*/g,"<b>$1</b>").replace(/(^|[\s(])\*([^*\s][^*\n]*)\*(?=[\s.,;:!?)]|$)/g,"$1<i>$2</i>").replace(/`([^`\n]+)`/g,"<code>$1</code>"), o=[]; let l=null, p=[];
+  const gp=()=>{ if(p.length) o.push("<p>"+p.map(inl).join("<br>")+"</p>"); p=[]; }, gl=()=>{ if(l) o.push("<"+l.f+">"+l.r.map(x=>"<li>"+inl(x)+"</li>").join("")+"</"+l.f+">"); l=null; };
+  String(t).split("\n").forEach(r=>{ const a=/^\s*[-*•]\s+(.*)$/.exec(r), b=/^\s*\d{1,2}[.)]\s+(.*)$/.exec(r), f=a?"ul":b?"ol":""; if(f){ gp(); if(l&&l.f!==f) gl(); l=l||{f:f,r:[]}; l.r.push((a||b)[1]); } else if(!r.trim()){ gp(); gl(); } else { gl(); p.push(r.replace(/^#{1,4}\s+/,"")); } }); gp(); gl(); return o.join("");
+}
+function asPropHtml(p,k){
+  const nou=p.st==="noua"; let n=0, rele=0; const r=p.l.map((x,i)=>{ if(x.rau&&!nou) return ""; if(x.rau){ rele++; return ""; } const q=nou?asSchimbare(p.S[i],p.S):null; if(q&&q.rau){ x.bif=false; return '<div class="as-s rau"><span>'+esc(x.txt)+'<small>'+esc(q.rau)+'</small></span></div>'; } if(x.bif) n++; if(!nou&&!x.bif) return ""; const m=q?[q.at?'<em>'+esc(q.at)+'</em>':"",esc(q.at?mare(q.motiv):q.motiv)].filter(Boolean).join(". "):""; return nou?'<label class="as-s"><input type="checkbox" data-p="'+k+'" data-i="'+i+'"'+(x.bif?" checked":"")+'><span>'+q.t+(m?'<small>'+m+'</small>':'')+'</span></label>':'<div class="as-s"><span>✓ '+esc(x.txt)+'</span></div>'; }).join("");
+  return '<div class="as-p"><b class="as-pt">'+esc(p.titlu)+'</b>'+(p.st==="inchisa"?'<small>Nu ai aplicat nimic.</small>':r+(rele?'<small>'+(rele===1?"O propunere nu se potrivește":cateText(rele,"propuneri")+" nu se potrivesc")+' cu ce ai în Caiet, așa că nu apare.</small>':''))+(nou?'<div class="as-pb"><button type="button" class="btn mic" data-apl="'+k+'"'+(n?'':' disabled')+'>'+(n===p.l.filter(x=>!x.rau).length?"Aplică":"Aplică "+n)+'</button><button type="button" class="leg" data-inc="'+k+'">Nu acum</button></div>':'')+'</div>';
+}
+function asViu(v){ const b=$("asCorp"), e=b&&b.querySelector("[data-viu]"); if(!e) return; const jos=b.scrollHeight-b.scrollTop-b.clientHeight<80; e.innerHTML=asMd(v.t)+(asFaza?'<p class="as-f">'+asFaza+'</p>':''); if(jos) b.scrollTop=b.scrollHeight; }
+function asPagina(){
+  const b=$("asCorp"); if(!b||$("pAsistent").hidden) return; const jos=b.scrollHeight-b.scrollTop-b.clientHeight<80||!b.childElementCount, fara=!syncActiv()||asStat.conectat===false; $("asNou").hidden=!asC.v.length; $("asJos").hidden=fara&&!asC.v.length;
+  if(!asC.v.length){
+    b.innerHTML=!syncActiv()?'<p class="nota-mica">Asistentul merge după ce conectezi sincronizarea, din Setări.</p>':asStat.conectat===false?asPasi():'<p class="as-i">Întreabă-l ce să faci întâi, cât îți ia ceva sau cere-i un plan. El propune, tu alegi ce se aplică.</p><div class="as-id">'+AS_IDEI.map((t,i)=>'<button type="button" data-idee="'+i+'">'+t+'</button>').join("")+'</div><p class="nota-mica">Răspunde Claude, un AI, și poate greși. Vede temele, orarul și evenimentele tale'+(stare.asistent.note?", notele și absențele":"")+(stare.asistent.stari?", cum te-ai simțit":"")+'. <button type="button" class="leg" id="asCe">Alege ce vede</button></p>';
+  } else b.innerHTML=asC.v.map((x,i)=>x.r==="eu"?'<div class="as-eu">'+esc(x.t).replace(/\n/g,"<br>")+'</div>':x.r==="el"?'<div class="as-el"'+(asIn&&i===asC.v.length-1?' data-viu':'')+'>'+asMd(x.t)+(asIn&&i===asC.v.length-1&&asFaza?'<p class="as-f">'+asFaza+'</p>':'')+'</div>':x.r==="prop"?asPropHtml(x,i):x.r==="rau"?'<div class="as-r">'+esc(x.t)+(x.iar?' <button type="button" data-iar="'+i+'">Încearcă din nou</button>':'')+'</div>':'<div class="as-n">'+esc(x.t)+'</div>').join("")+(asStat.conectat===false?asPasi():"");
+  b.querySelectorAll("[data-idee]").forEach(x=>x.onclick=()=>asTrimite(AS_IDEI[+x.dataset.idee])); b.querySelectorAll("[data-apl]").forEach(x=>x.onclick=()=>asAplica(+x.dataset.apl)); b.querySelectorAll("[data-inc]").forEach(x=>x.onclick=()=>{ asC.v[+x.dataset.inc].st="inchisa"; asRetine(); asPagina(); });
+  b.querySelectorAll("[data-p]").forEach(x=>x.onchange=()=>{ asC.v[+x.dataset.p].l[+x.dataset.i].bif=x.checked; asRetine(); const s='[data-p="'+x.dataset.p+'"][data-i="'+x.dataset.i+'"]', t=b.scrollTop; asPagina(); b.scrollTop=t; const y=b.querySelector(s); if(y) y.focus({preventScroll:true}); }); b.querySelectorAll("[data-iar]").forEach(x=>x.onclick=()=>{ const v=asC.v[+x.dataset.iar], i=asC.v.map(y=>y.r==="eu"&&y.t===v.iar).lastIndexOf(true); if(i>=0) asC.v.length=i; asTrimite(v.iar); });
+  const ce=$("asCe"), ver=$("asVer"); if(ce) ce.onclick=()=>{ deschideSetari(); setTimeout(()=>$("psAsist").closest(".camp").scrollIntoView({block:"start"}),60); }; if(ver) ver.onclick=async()=>{ ver.textContent="se verifică…"; const ok=await asVerifica(); if(asStat.conectat===false) asPagina(); if(asStat.conectat===false&&$("asVerM")) $("asVerM").textContent=ok?"Serverul încă nu vede cheia. Ai dat Redeploy?":"Serverul nu a răspuns."; if(asStat.conectat&&!mobil()) $("asText").focus(); };
+  const t=$("asTrim"); t.textContent=asIn?"Oprește":"Trimite"; t.classList.toggle("sec",!!asIn); if(jos) b.scrollTop=b.scrollHeight;
+}
+function asPasi(){ return '<div class="as-pasi"><p>Asistentul are nevoie de o cheie de API de la Claude. Se face o singură dată:</p><ol class="pasi-g"><li>Pe <a href="https://platform.claude.com" target="_blank" rel="noopener noreferrer">platform.claude.com</a> pui credit la <b>Billing</b>. Minimum e 5 $.</li><li>La <b>API keys</b> apeși <b>Create key</b> și copiezi cheia. Se arată o singură dată.</li><li>În Vercel, la proiectul tău, în <b>Environment Variables</b>, adaugi <b>ANTHROPIC_API_KEY</b> cu cheia ca valoare.</li><li>La <b>Deployments</b> apeși ⋯ și <b>Redeploy</b>.</li></ol><div class="chipuri" style="margin:0"><button type="button" id="asVer">Verifică</button></div><div class="nota-mica" id="asVerM" style="margin-top:6px"></div></div>'; }
+function deschideAsist(text){
+  deschide("pAsistent"); asPagina(); const b=$("asCorp"); b.scrollTop=b.scrollHeight; if(!mobil()&&!$("asJos").hidden) $("asText").focus(); if(Date.now()-asStat.la>6e5||asStat.conectat!==true) asVerifica();
+  if(text){ if(asMerge()&&!asIn) asTrimite(text); else { $("asText").value=text; inaltimeAuto($("asText")); } }
+}
+function intreabaDespre(id){ const e=element(id); if(e) deschideAsist("Cât îmi ia „"+e.titlu+"” și cât de important e?"); }
+function asNoua(){ if(asIn) asIn.abort(); asC=asGol(); asRetine(); asPagina(); if(!mobil()&&!$("pAsistent").hidden) $("asText").focus(); }
+$("asInchide").onclick=()=>{ inchidePanouri(); deseneaza(); }; $("asNou").onclick=asNoua; $("bAsist").onclick=()=>{ inchideBara(); deschideAsist(); }; $("bAsistSus").onclick=()=>deschideAsist();
+$("asText").addEventListener("input",()=>inaltimeAuto($("asText"))); function asDinCamp(){ if(asIn) return; const t=$("asText").value.trim(); if(!t) return; $("asText").value=""; inaltimeAuto($("asText")); asTrimite(t); const b=$("asCorp"); b.scrollTop=b.scrollHeight; }
+$("asText").addEventListener("keydown",ev=>{ if(ev.key==="Enter"&&!ev.shiftKey&&!ev.isComposing){ ev.preventDefault(); ev.stopPropagation(); asDinCamp(); } }); $("asTrim").onclick=()=>{ if(asIn) asIn.abort(); else { asDinCamp(); if(!mobil()) $("asText").focus(); } };
+$("pAsistent").addEventListener("keydown",ev=>{ if(ev.key==="Escape"){ ev.stopPropagation(); inchidePanouri(); deseneaza(); } });
+function pretText(n){ return n?(n<.01?"sub un cent":String((Math.round(n*100)/100).toFixed(2)).replace(".",",")+" $"):"0 $"; }
+function deseneazaAsistSetari(){
+  const c=$("psAsist"), A=stare.asistent; if(!c) return; if(!syncActiv()){ c.innerHTML='<p class="nota-mica" style="margin:0">Un asistent care te ajută să-ți organizezi ziua. Întâi conectează sincronizarea, mai sus.</p>'; return; }
+  if(asStat.conectat===false){ c.innerHTML='<p class="nota-mica" style="margin:0 0 8px">Te ajută să-ți organizezi ziua, să estimezi cât ține ceva și ce e important. Îi trebuie o cheie de API de la Claude.</p><div class="chipuri" style="margin:0"><button type="button" id="aiPasi">Vezi pașii</button></div>'; $("aiPasi").onclick=()=>deschideAsist(); return; }
+  c.innerHTML='<div class="seg" id="aiMod"><button type="button" data-m="rapid">rapid, ieftin</button><button type="button" data-m="atent">mai atent</button></div><div class="sfat-mic">'+(A.model==="atent"?"Claude Sonnet 5.6. Un mesaj costă cam 2–5 cenți.":"Claude Haiku 5.5. Un mesaj costă sub un cent.")+' Luna asta: '+(asStat.mesaje===1?"un mesaj":cateText(asStat.mesaje,"mesaje"))+', '+pretText(asStat.cost)+'.</div><label class="mini ai-l">se oprește la <input type="text" id="aiLim" inputmode="decimal" autocomplete="off" aria-label="Limita pe lună, în dolari" value="'+String(A.limita).replace(".",",")+'"> $ pe lună</label><div class="nota-mica" style="margin:12px 0 6px">Ce vede, pe lângă teme, orar și evenimente:</div><div class="bife"><label><input type="checkbox" id="aiNote"'+(A.note?" checked":"")+'> note și absențe</label><label><input type="checkbox" id="aiStari"'+(A.stari?" checked":"")+'> cum m-am simțit</label></div><label class="lbl" for="aiDespre" style="margin-top:12px">Ce să știe despre mine</label><textarea id="aiDespre" maxlength="600" placeholder="ex. sunt mai bun dimineața, duminica nu învăț, am antrenament marți">'+esc(A.despre)+'</textarea><div class="sfat-mic">Ce îl întrebi și ce vede ajunge la Anthropic, firma care face Claude.</div>';
+  c.querySelectorAll("[data-m]").forEach(b=>{ b.setAttribute("aria-pressed",String(b.dataset.m===A.model)); b.onclick=()=>{ if(A.model===b.dataset.m) return; A.model=b.dataset.m; salveaza(); const avea=asC.v.length; asNoua(); deseneazaAsistSetari(); if(avea) arataToast("De acum începe o conversație nouă, cu modelul ales."); }; });
+  $("aiLim").onchange=()=>{ const n=parseFloat($("aiLim").value.replace(",",".")); if(n>=.5&&n<=50){ A.limita=Math.round(n*100)/100; salveaza(); } $("aiLim").value=String(A.limita).replace(".",","); }; $("aiNote").onchange=()=>{ A.note=$("aiNote").checked; salveaza(); }; $("aiStari").onchange=()=>{ A.stari=$("aiStari").checked; salveaza(); };
+  const d=$("aiDespre"); inaltimeAuto(d); d.oninput=()=>{ inaltimeAuto(d); A.despre=d.value.slice(0,600); salveaza(); };
+}
+$("peGc").onchange=()=>{ if(elementDeschis) puneGc(elementDeschis,false,$("peGc").checked); };
+$("pvGc").onchange=()=>{ const v=evCurent(), da=$("pvGc").checked; if(!v) return; if(evCiorna){ cuGc(v,true,da); aratGc(); } else puneGc(v.id,true,da); };
+$("peIntreaba").onclick=()=>{ const id=elementDeschis; if(id) intreabaDespre(id); };
 if("serviceWorker" in navigator&&location.protocol==="https:") window.addEventListener("load",()=>{ navigator.serviceWorker.register("sw.js").catch(()=>{}); });
 
-incarca(); incarcaSync(); incarcaGcal();
+incarca(); incarcaSync(); incarcaGcal(); incarcaCatalog(); incarcaGoog(); asIncarca(); aratAsist();
 if(faraDate&&syncActiv()){ sync.serverTs=0; sync.murdar=false; salveazaSync(); try{ localStorage.removeItem(BAZA); }catch(e){} }
 aplicaTema(); aplicaLatimi();
 vedere={tip:"azi",id:null,q:"",data:null};
@@ -5399,7 +5791,7 @@ contNativ();
 const dinAdresa=()=>{ const u=new URLSearchParams(location.search), a=u.get("act"), r=u.get("ref"); if(!a) return; try{ history.replaceState(null,"",location.pathname); }catch(e){} executaAct(a,r); };
 if(!syncActiv()||new URLSearchParams(location.search).get("act")==="adauga") dinAdresa();
 if(!faraDate||!syncActiv()) preiaAdaugari();
-if(syncActiv()){ stareSync("se încarcă…"); pull().then(()=>{ dinAdresa(); if(sync.serverTs) faraDate=false; preiaAdaugari(); }); citesteGcal(); }
+if(syncActiv()){ stareSync("se încarcă…"); pull().then(()=>{ dinAdresa(); if(sync.serverTs) faraDate=false; preiaAdaugari(); inceputCatalog(); }); citesteGcal(); citesteCatalog(); citesteGoog(); if(asStat.conectat===null||Date.now()-asStat.la>864e5) asVerifica(); }
 if(stareNotificari().pornite&&syncActiv()&&!nativ()&&(!dispozitiv.abonat||Date.now()-(dispozitiv.agendaLa||0)>432e5)) setTimeout(aboneaza,4000);
 </script>
 </body>
